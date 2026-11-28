@@ -1,0 +1,99 @@
+{
+  "fetchedAt": "2026-11-29T01:55:37+08:00",
+  "fetchedFor": "2026-11-29",
+  "gap": ["apac", "cis", "mena", "europe", "north-america", "latam", "africa"],
+  "cellGap": [],
+  "industryGap": ["banking", "telecom", "identity"],
+  "items": [
+    {
+      "title": "泉州鲤城公安 72.02 万元采购居民身份证自助拍照与受理终端",
+      "url": "https://www.ccgp.gov.cn/cggg/dfgg/cjgg/202611/t20261127_27773951.htm",
+      "publishedAt": "2026-11-27T17:45:00+08:00",
+      "industry": "identity",
+      "region": "apac",
+      "actionType": "授标",
+      "gateNote": "授标四要素（采购人、承接方、金额、型号数量）齐全，但缺部署网点数、启用时间与验收节点；与 11-28 已发贺兰 77.76 万元自助取证机属不同采购主体，主题相近，终审按是否同一事件线判重。",
+      "discoveredBy": "\"27 November 2026\" OR \"28 November 2026\" 身份证 制卡 采购 中标 公安",
+      "note": "落在身份证签发的申请受理环节。泉州市公安局鲤城分局 11-27 17:45 公告成交：福建天创高新科技以 720,210 元中标，标的是天创 TC-EPZ2000 居民身份证自助照相机 3 台（单价 109,570 元）与 TC-2000-SL 自助受理机 3 台（单价 130,500 元）。变化是把拍照与受理两类前台动作以自助终端方式采购，减少人工柜台依赖。原文只给型号、数量、单价与评审得分，未写部署地点、启用时间、采集项目或与此前设备的数量对比，写稿不要推断覆盖人口。"
+    },
+    {
+      "title": "德国 12 月中起在 i-Kfz App 展示数字驾照，早于 d-you 钱包上线",
+      "url": "https://www.biometricupdate.com/202611/digital-driving-license-to-debut-in-germanys-i-kfz-app-in-december",
+      "publishedAt": "2026-11-27T13:10:00-05:00",
+      "industry": "identity",
+      "region": "europe",
+      "actionType": "产品化节点",
+      "gateNote": "有上线窗口与承载 App，但缺正式公告日、法规或标准编号、签发量与受理方名单；d-you 要到 2027-01-02，终审可能按「排期表态」而非形态变化剔除。",
+      "discoveredBy": "biometricupdate \"27 November 2026\" national ID passport card issuance contract（命中 /202611 归档页）",
+      "note": "落在驾照这一证件的持有、出示与核验环节。联邦机动车运输管理局把数字驾照先放进既有 i-Kfz 车辆登记 App，12 月中起在德国境内可用，早于 EUDI 钱包 d-you 的 2027-01-02。变化是承载应用从通用身份钱包转到交通部门专用 App；当前版本还不能显示持证人照片，司机仍需携带身份证或护照。原文未给法规依据、标准编号、签发量、可受理的执法或商户名单，也未说能否跨境使用。"
+    },
+    {
+      "title": "希腊 GReID 完成 eIDAS 通知，LoA High 数字身份计划 2027 年初上线",
+      "url": "https://www.biometricupdate.com/202611/greece-plans-early-2027-launch-for-digital-id-that-works-across-eu-borders",
+      "publishedAt": "2026-11-27T12:45:00-05:00",
+      "industry": "identity",
+      "region": "europe",
+      "actionType": "标准与认证",
+      "gateNote": "最接近保证等级落地，但 LoA Substantial/High 是国家依 eIDAS 自我通知，无第三方发证方、证书编号或规范版本；公众上线在 2027 年初，终审可能按表态剔除。",
+      "discoveredBy": "biometricupdate /202611 归档页直读（R4）",
+      "note": "落在身份凭证的签发与核验。希腊 11-04 完成 GReID scheme 的 eIDAS 正式通知，保证等级为 Substantial 与 High；凭证硬件绑定手机、存于 GOV.GR Wallet，High 级再配远程 QSCD 与独立 PIN，登记时用希腊生物身份证或护照验明身份。变化是用密码学多因素凭证替代 TAXISnet 用户名密码，并可在其他欧盟公共服务中出示。原文未给发证机构名单、用户与钱包发行量、跨境依赖方清单；发布在 11-27，距通知日 23 天。"
+    },
+    {
+      "title": "Mastercard 与 CCAvenue 在阿联酋上线 Click to Pay 在线结账",
+      "url": "https://www.mastercard.com/news/eemea/en/newsroom/press-releases/en/2026/november/mastercard-and-ccavenue-introduce-faster-more-secure-online-checkout-with-click-to-pay/",
+      "publishedAt": "2026-11-27T00:00:00+04:00",
+      "industry": "banking",
+      "region": "mena",
+      "actionType": "产品化节点",
+      "gateNote": "产品名与技术标准明确（EMV SRC、网络令牌化、生物认证），但缺商户数、交易量、发卡行名单与市场时间表；与 11-10 巴林 CrediMax Click to Pay 同产品不同市场，终审可能按重复宣传剔除。官网只给日期未给时刻。",
+      "discoveredBy": "\"27 November 2026\" Saudi UAE Jordan bank card issuance Visa Mastercard launch（命中 Mastercard EEMEA 新闻室）",
+      "note": "落在支付凭证的在线受理环节。CCAvenue UAE 11-27 为其电商商户上线 Mastercard Click to Pay，消费者不再手输卡号、密码或 OTP；底层为 EMV Secure Remote Commerce、网络令牌化与生物认证，结账流程由 Unified Checkout Solutions 托管，Merchant Cloud 连接全球 240 多家收单机构。变化是把卡号表单换成网络令牌与设备认证。原文未给商户数量、发卡行名单、交易规模，也没说明是否覆盖 CCAvenue 全部商户或跨境范围。"
+    },
+    {
+      "title": "MobiKwik 旗下 Zaakpay 接入 Visa Payment Passkey，印度线上结账改用设备通行密钥",
+      "url": "https://idtechwire.com/mobikwiks-zaakpay-adds-visa-payment-passkey-for-online-checkout-in-india/",
+      "publishedAt": "2026-11-27T00:00:00+05:30",
+      "industry": "banking",
+      "region": "apac",
+      "actionType": "产品化节点",
+      "gateNote": "产品与标准明确（FIDO、公钥签名），但缺商户数、适用卡种与发卡行、交易规模；原文披露的 GMV 属公司季度数据，终审可能按财报或常规产品更新剔除。原文无精确时刻。",
+      "discoveredBy": "idtechwire / 首页归档直读（R4），基于 R1 卡受理词",
+      "note": "落在支付凭证的在线受理与持卡人验证。聚合支付商 Zaakpay 于 11 月完成 Visa Payment Passkey 接入，用户一次注册后用指纹、人脸、PIN 或图案在自有设备上签支付系统挑战，替代 SMS OTP；方案基于 FIDO 公钥，生物数据不离开设备。变化是把验证凭据从可截获的短信码换成设备持有的通行密钥。原文只给出公司 Q2 GMV 5970 亿卢比、商户支付 1330 亿卢比，未给接入商户数、卡种范围或具体上线日。"
+    },
+    {
+      "title": "印尼 BCA Syariah 发行两张 Visa 借记卡，绑定九币种钱包",
+      "url": "https://asiadaily.org/news/20594",
+      "publishedAt": "2026-11-27T09:24:00Z",
+      "industry": "banking",
+      "region": "apac",
+      "actionType": "产品化节点",
+      "gateNote": "有产品名、币种数与参与方，但来源为标注「Written with AI」的资讯站、无银行一手稿与发卡量；BTS 版主要是设计差异，终审可能按营销或渠道合作剔除。",
+      "discoveredBy": "\"27 de noviembre de 2026\" OR \"28 de noviembre de 2026\" tarjeta emisión personalización banco pago",
+      "note": "落在卡片载体与受理环节。BCA Syariah 11-27 在雅加达发布标准版与 BTS 巡演联名版两张 Visa 借记卡，均有实体与数字形态，接入 BSya App 的 Saku Valas 九币种余额（含 SAR），境外拍卡可直接扣外币；Visa 与 ALTO 参与系统建设与测试。变化是多币种钱包与借记卡绑定，受理走 Visa 网络。原文未给发卡量、芯片或卡体参数、手续费与完整发行时间表；联名版只说限量抢兑。"
+    },
+    {
+      "title": "佛州 DCF 12 月 17 日起强制 ID.me 证件拍照与视频自拍核验福利申请",
+      "url": "https://idtechwire.com/florida-to-require-id-me-verification-for-snap-medicaid-and-cash-assistance/",
+      "publishedAt": "2026-11-27T00:00:00-05:00",
+      "industry": "identity",
+      "region": "north-america",
+      "actionType": "无",
+      "gateNote": "有生效日与主管机构，但标的物是福利资格核验流程而非证件载体或核验终端；无授标方、覆盖人数与核验机制参数，终审很可能按范围门剔除。",
+      "discoveredBy": "\"November 27, 2026\" card issuance contract mobile ID launch bank credit union state（命中 idtechwire 归档页）",
+      "note": "落在身份核验的受理侧。佛州儿童与家庭事务部要求 12-17 起 SNAP、TANF、Medicaid 新申请与续期一律经 ID.me：创建账户需政府证件拍照、视频自拍与社保号，系统再追问信息完成核验，不能自助者有人工陪同通道。变化是把福利申请的身份证明从线下或纸面移到证件照＋活体视频核验。原文只提到州数据库中 ID.me 多份合同合计近 1500 万美元、一家社区组织月服务约 1200 人，未给覆盖人数或核验精度。"
+    }
+  ],
+  "verifiedButDropped": [
+    { "title": "埃及央行把支付卡令牌化扩到安卓手机", "reason": "已发 2026-11-24-banking-02，同事件线去重" },
+    { "title": "德国 d-you 与 i-Kfz 数字驾照背景稿", "reason": "d-you 主体已在此前已发稿覆盖，仅取 i-Kfz 新节点" },
+    { "title": "尼日利亚 7000 万美元电子护照手册制造中心", "reason": "奠基 11-20、Biometric Update 11-25 报道，事件超 72 小时且同线已于 11-22 发过" },
+    { "title": "康涅狄格州 IDEMIA 移动驾照（11-24）", "reason": "公告超窗" },
+    { "title": "Semtech SGP.32 Smart Connectivity Premium", "reason": "11-10 已投递且同线已发" },
+    { "title": "菲律宾 PDNI 2.48 亿比索招标延期、iProov 4500 万英镑 One Login、Equifax 520 万英镑 One Login、Amadeus×IDEMIA 反垄断", "reason": "均已发或已于 11-25/27/28 supplement 投递" },
+    { "title": "意大利 eID 卡 inlay 框架招标（TED 804007-2026，2160 万欧元）", "reason": "公告 11-19/20 超窗，只有截止日 11-27 在窗内，且无中标方" },
+    { "title": "智利 CMF 推迟信用卡免息分期计入最低还款额", "reason": "属信贷产品规则，不落载体/签发/分发/受理形态" },
+    { "title": "中国银联吉布提首发银联卡", "reason": "银联官网 11-24 发布，超窗" },
+    { "title": "mDL4EU 联盟（24 国）", "reason": "原文 2026-10-22 发布，超窗" },
+    { "title": "乌兹别克 my.gov.uz 银行卡与 SIM 查询注销计划", "reason": "原文 2026-02-19，超窗" }
+  ]
+}

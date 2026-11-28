@@ -1,0 +1,90 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-28T20:15:53.499Z",
+  "selected": [
+    {
+      "industry": "identity",
+      "slug": "quanzhou-licheng-id-card-self-service-photo-acceptance-terminals",
+      "score": 0.66,
+      "reason": "region-floor",
+      "region": "apac",
+      "sourceDate": "2026-11-29"
+    },
+    {
+      "industry": "banking",
+      "slug": "nib-mastercard-world-elite-virtual-prepaid-ethiopia",
+      "score": 0.55,
+      "reason": "region-floor",
+      "region": "africa",
+      "sourceDate": "2026-11-29"
+    }
+  ],
+  "alternates": [],
+  "expired": [
+    {
+      "slug": "prezzee-unionpay-digital-gift-card-australia",
+      "eventAt": "2026-11-25T13:00:00.000Z",
+      "hours": 79
+    },
+    {
+      "slug": "krak-usdc-secured-credit-cards-waitlist",
+      "eventAt": "2026-11-24T19:02:00.000Z",
+      "hours": 97
+    }
+  ],
+  "gaps": [
+    {
+      "region": "cis",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "mena",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "europe",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "north-america",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "latam",
+      "note": "池内 0 条"
+    }
+  ],
+  "unaccounted": [],
+  "conflicts": [
+    {
+      "kind": "undated",
+      "detail": "banking/frasers-plus-virtual-visa-card-uk 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/metamask-card-japan-thailand-vietnam 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/prezzee-unionpay-digital-gift-card-australia 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/basis-card-waitlist-same-asset-cashback 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/visa-nbx-flex-card-stablecoin-europe 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/krak-usdc-secured-credit-cards-waitlist 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true
+    }
+  ]
+}

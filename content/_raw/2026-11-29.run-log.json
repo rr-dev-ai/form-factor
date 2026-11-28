@@ -1,0 +1,79 @@
+{
+  "fetchedFor": "2026-11-29",
+  "matrix": {
+    "gap": ["apac", "cis", "mena", "europe", "north-america", "latam", "africa"],
+    "cellGap": [],
+    "industryGap": ["banking", "telecom", "identity"],
+    "note": "index 一次通过（fetchedFor=2026-11-29，42 条，01:50 前后落盘，无 fetchedAt 字段，全部条目无 publishedAt）。build-matrix 计入 0 条，剔除 低置信 42；21 格全空，cellGaps 为空是被 gaps 吸收而非有稿，industryGaps 三行业各 7/7。matrix.json 未落盘，以 stdout 为准。"
+  },
+  "timing": {
+    "startedAt": "2026-11-29T01:50:43+08:00",
+    "r1At": "2026-11-29T01:52:02+08:00",
+    "r2At": "2026-11-29T01:52:17+08:00",
+    "r3At": "2026-11-29T01:52:31+08:00",
+    "r4At": "2026-11-29T01:52:54+08:00",
+    "r5At": "2026-11-29T01:53:10+08:00",
+    "r6At": "2026-11-29T01:53:24+08:00",
+    "extraAt": "2026-11-29T01:54:18+08:00",
+    "writtenAt": "2026-11-29T01:55:37+08:00"
+  },
+  "phases": [
+    {
+      "phase": "R1-缺口驱动",
+      "queries": 7,
+      "at": "2026-11-29T01:52:02+08:00",
+      "basedOn": null,
+      "note": "七区全空，按区各发一条，均带 11-27/28 日期锚定，产品词避开被旅游站污染的「区域 + eSIM」。命中泉州鲤城身份证自助终端中标、BCA Syariah 双 Visa 借记卡、Mastercard×CCAvenue（经 EEMEA 新闻室反查）。贺兰同主题中标已于 11-28 投递，剔除。CIS 与 telecom 查询仍全部落到招标聚合站。"
+    },
+    {
+      "phase": "R2-机构驱动",
+      "queries": 5,
+      "at": "2026-11-29T01:52:17+08:00",
+      "basedOn": "R1 的区域词命中多为通稿转载，改按中国政府采购网、Mastercard/Visa 新闻室、发卡处理商（Velera/CorServ/Enfuce/Fiserv/Marqeta）与本地银行定向",
+      "note": "邮储池州社保卡中标（11-24 发布、11-25~27 公示）事件日偏早；吉布提银联卡官网 11-24 超窗；发卡处理商词全回产品说明页。确认 CCAvenue 稿为阿联酋市场而非印度。"
+    },
+    {
+      "phase": "R3-官方一手源",
+      "queries": 6,
+      "at": "2026-11-29T01:52:31+08:00",
+      "basedOn": "R2 的中国政府采购词出授标但多为超窗，改用葡/阿/西/俄/英采购术语并直查 TED 与邮政采购公告",
+      "note": "TED 意大利电子身份证 inlay 框架标（2160 万欧元）11-19/20 公告超窗，只有 11-27 截止日在窗内，弃；西语/葡语/阿语仍只回招标聚合站，但阿语轮顺带撞出意大利 inlay 标与巴西制证耗材标。中文轮仅回已发或已投递的贵阳、东信和平与贺兰。"
+    },
+    {
+      "phase": "R4-行业垂直媒体",
+      "queries": 3,
+      "at": "2026-11-29T01:52:54+08:00",
+      "basedOn": "R3 尚未补到 identity 与 banking 的可核事件，改直读 biometricupdate /202611、paymentsindustryintelligence 与 idtechwire 归档，找 11-26~28 独家或深度稿",
+      "note": "三次归档直读是全天最高效入口：biometricupdate 给出德国 i-Kfz 数字驾照与希腊 GReID 两条在窗内可用稿；idtechwire 给出 MobiKwik Zaakpay 与佛州 ID.me；paymentsindustryintelligence 仍停在 11-24 且三条全为已发/范围外。三条 query 只回已发稿与日期陷阱。"
+    },
+    {
+      "phase": "R5-新兴术语",
+      "queries": 3,
+      "at": "2026-11-29T01:53:10+08:00",
+      "basedOn": "R4 虽有两条 identity 线索但 telecom 与卡终端仍空，改用 SGP.32 eIM、softPOS EMVCo、mDL issuance 等尚未通用表述",
+      "note": "Semtech SGP.32 为 11-09 旧稿；softPOS 词全回标准科普页与 2026 年综述；mDL 词带出 mDL4EU 联盟，但原文 10-22 超窗。telecom 无可投递线索。"
+    },
+    {
+      "phase": "R6-区域补充",
+      "queries": 4,
+      "at": "2026-11-29T01:53:24+08:00",
+      "basedOn": "R5 后 cis、mena、latam、africa、north-america 仍无落点，改用俄/阿/葡语与本地机构名重试，不重发前面同义 query",
+      "note": "thepaypers 首页带出埃及央行安卓令牌化（11-24 已发）与 Safwa／TenPay 等旧线；俄语、葡语轮全为银行产品页与指南页。低于 6 条下限，记实，不用近义 query 凑数。"
+    },
+    {
+      "phase": "R7-定向深挖",
+      "queries": 4,
+      "at": "2026-11-29T01:54:18+08:00",
+      "basedOn": "R6 仍缺 NA/africa/latam/cis，改按具体机构与事件反查一手：佛州 DCF、尼日利亚护照厂、拉美证件局、哈萨克/乌兹别克发卡主体",
+      "note": "佛州 ID.me 核验（12-17 生效）可投；尼日利亚 7000 万美元护照厂奠基 11-20、同线 11-22 已发，弃；拉美只有智利 CMF 信用卡还款规则，不落三条链路；乌兹别克 my.gov.uz 万能卡/SIM 查询为 2 月旧文。另做 11 次原文 WebFetch 核验。"
+    }
+  ],
+  "result": {
+    "items": 7,
+    "regionsCovered": ["apac", "europe", "mena", "north-america"],
+    "regionsUnfilled": ["cis", "latam", "africa"],
+    "telecomFilled": 0,
+    "verifiedButDropped": 11,
+    "note": "fetchedAt 为落盘前实测时刻；7 条均已 WebFetch 打开原文核对标题、日期、事件时间与数字。原文无时刻的条目按 00:00 加当地时区占位并在 gateNote 说明。"
+  }
+}
