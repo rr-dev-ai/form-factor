@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-29T20:15:48.373Z",
+  "selected": [
+    {
+      "industry": "identity",
+      "slug": "indonesia-pasporingkas-dukcapil-ektp-passport-application",
+      "score": 0.62,
+      "reason": "region-floor",
+      "region": "apac",
+      "sourceDate": "2026-11-30"
+    }
+  ],
+  "alternates": [],
+  "expired": [
+    {
+      "slug": "prezzee-unionpay-digital-gift-card-australia",
+      "eventAt": "2026-11-25T13:00:00.000Z",
+      "hours": 103
+    },
+    {
+      "slug": "krak-usdc-secured-credit-cards-waitlist",
+      "eventAt": "2026-11-24T19:02:00.000Z",
+      "hours": 121
+    }
+  ],
+  "gaps": [
+    {
+      "region": "cis",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "mena",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "europe",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "north-america",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "latam",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "africa",
+      "note": "池内 0 条"
+    }
+  ],
+  "unaccounted": [],
+  "conflicts": [
+    {
+      "kind": "undated",
+      "detail": "banking/bank-of-beijing-3rd-gen-social-security-card-personalization-award 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/basis-card-waitlist-same-asset-cashback 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/frasers-plus-virtual-visa-card-uk 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/metamask-card-japan-thailand-vietnam 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/prezzee-unionpay-digital-gift-card-australia 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/basis-card-waitlist-same-asset-cashback 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true
+    }
+  ]
+}
