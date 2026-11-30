@@ -1,0 +1,394 @@
+{
+  "date": "2026-12-01",
+  "industry": "banking",
+  "startedAt": "2026-11-30T18:49:45+00:00",
+  "drafts": [],
+  "rejected": [
+    {
+      "title": "香港转数快下月中旬接入银联，9家银行首批参与",
+      "url": "https://www.mpaypass.com.cn/news/202611/30155202.html",
+      "reason": "超窗：转数快与银联互联由金管局11月初金融科技周已宣布，星岛11-27 17:36 首披12月中与9家名单，早于窗口下界11-28 02:30；且属A2A二维码互联，非卡栈机制"
+    },
+    {
+      "title": "Conferma 与方仓集团扩虚拟卡至中国3.2万家酒店",
+      "url": "https://www.conferma.com/resources/conferma-extends-virtual-card-payment-capability-for-inbound-international-hotel-bookings-in-mainland-china",
+      "reason": "超窗：Conferma 官网原文标注 2026-11-25，早于窗口下界11-28 02:30；The Paypers 11-30 仅为转载"
+    },
+    {
+      "title": "Unzer 在德国上线 Android Tap to Pay（SoftPOS）",
+      "url": "https://www.merchantseye.com/news/info-unzer-launches-tap-to-pay-smartphones-become-payment-terminals-and-cash-reg-17fe70f7",
+      "reason": "超窗：Merchant's Eye 原文标注 2026-11-26，早于窗口下界11-28 02:30；The Paypers 11-30 仅为转载"
+    },
+    {
+      "title": "Bank of America 延长与 Allegiant 联名信用卡协议",
+      "url": "https://www.atmmarketplace.com/news/bank-of-america-signs-travel-credit-card-agreement-with-allegiant/",
+      "reason": "共同限制第2条：原文为 extended / long-standing / decade-long，既有联名卡续约，无新卡形态或机制变化"
+    },
+    {
+      "title": "Zaggle 与 ICICI 银行5年 Zatix 虚拟卡平台协议",
+      "url": "https://www.business-standard.com/amp/markets/capital-market-news/zaggle-prepaid-gains-after-inking-zatix-service-agreement-with-tech-mahindra-125030600210_1.html",
+      "reason": "超窗且非本事件：可核的 Zatix 协议为2025年旧闻，Google News 11-30 标题为聚合重发，无11-28后新事件"
+    },
+    {
+      "title": "Zaggle 与 Infosys 签5年 Zaggle Save 费用平台合同",
+      "url": "https://www.globenewsinfo.com/news/infosys-signs-five-year-domestic-saas-and-expense-platform-contract-with-zaggle-dEJEbWtudWg3UkZRRVRlNGprTXZGQT09",
+      "reason": "范围门不过：标的是员工费用与福利 SaaS，非发卡或收单凭证链；公告事件日11-25超窗"
+    },
+    {
+      "title": "Standard Bank 客户黑五虚拟卡使用量大增",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORDM2NmszMC1QYTkwTnNkODA4cHlEVVhKVTBhTlNZZXBuWFVPRTVSWVpIODk5T2dTNHI0RGtBQWtjRWU0LUZFSmFYWTFTZkY1Q3BScW92M2h4RjlITDVyeU1scVZRQ3luc1R5UGNJZ0dENXhBWXR1UEN5NDFFeWV2aG50Ni0tdENSRHZBSTVjQTlWRDZtX0gtZ3J2aVlnQTJQU2tiV3JjWFNqZU5zT3VIbzd2N2FpUEJJWVpuSmt6SWpRZHFUc0VF?oc=5",
+      "reason": "动作门不过：黑五使用量统计稿，无新发卡或受理机制变化"
+    },
+    {
+      "title": "Isracard 洽谈收购数字银行 One Zero",
+      "url": "https://www.ctech.com/israel/isracard-in-talks-to-acquire-digital-bank-one-zero",
+      "reason": "范围门与动作门均不过：仍在洽谈(in talks)，无确定交易；标的是数字银行牌照，非凭证载体"
+    },
+    {
+      "title": "iwoca 与 Visa、Enfuce 推英国商业信用卡",
+      "url": "https://thepaypers.com/payments/news/iwoca-launches-uk-business-credit-card-with-visa-and-enfuce",
+      "reason": "动作门不过：仅 Visa/Enfuce 承接方与卡条款(1%返现、42天免息)，无卡体、令牌或受理端变化与发卡量；与11-26池同判据拦截一致"
+    },
+    {
+      "title": "Holvi 与 Triple 合作丰富卡交易数据",
+      "url": "https://thepaypers.com/payments/news/holvi-partners-with-triple-on-card-transaction-enrichment",
+      "reason": "范围门不过：卡交易数据丰富与营销服务，非卡片载体、签发或受理机制变化"
+    },
+    {
+      "title": "Klarna 为英国 Lakeland  shoppers 增加灵活支付",
+      "url": "https://thepaypers.com/payments/news/klarna-adds-flexible-payments-for-lakeland-shoppers-in-uk",
+      "reason": "共同限制第3条：把 Klarna 支付选项接入单一零售商，属销售渠道变化(分销)"
+    },
+    {
+      "title": "Papa John's 与 TrueLayer 测试 AI 主导的 Pay by Bank",
+      "url": "https://thepaypers.com/payments/news/papa-johns-truelayer-test-ai-led-pay-by-bank",
+      "reason": "范围门不过：A2A 即时支付，非卡栈；与11-11加拿大RTR等同判据拦截"
+    },
+    {
+      "title": "Turrón by Plazo 把 Wonderbox 加入西班牙 BNPL 卡网络",
+      "url": "https://www.finextra.com/pressarticle/111798/turrn-by-plazo-expands-card-based-bnpl-offering-in-spain",
+      "reason": "共同限制第2/3条：既有 BNPL 卡新增商户(渠道场景)，机制未变；事件日11-26超窗"
+    },
+    {
+      "title": "Verto 获马耳他支付机构牌照",
+      "url": "https://www.finextra.com/pressarticle/111803/verto-secures-malta-payments-licence",
+      "reason": "范围门不过：支付机构牌照，非凭证链；11-30池已按同判据拦"
+    },
+    {
+      "title": "Paribu 获土耳其资本市场牌照",
+      "url": "https://www.finextra.com/pressarticle/111804/paribu-receives-turkish-capital-markets-licence-to-expand-beyond-crypto",
+      "reason": "范围门不过：资本市场牌照与加密业务，非卡栈"
+    },
+    {
+      "title": "Deutsche Bank 接入 Elliptic 监控加密托管风险",
+      "url": "https://www.finextra.com/newsarticle/48833/deutsche-bank-wires-elliptic-blockchain-risk-monitoring-into-crypto-custody-controls",
+      "reason": "范围门不过：加密资产托管风控，非银行卡链"
+    },
+    {
+      "title": "加州对 Afterpay 罚款268万美元",
+      "url": "https://www.finextra.com/newsarticle/x-california-fines-afterpay",
+      "reason": "范围门不过：BNPL 信贷监管处罚，不在卡片载体或受理环节"
+    },
+    {
+      "title": "瑞典将加入欧元体系 T2 实时总额结算系统",
+      "url": "https://www.finextra.com/newsarticle/48829/sweden-to-join-eurosystems-t2-rtgs-system",
+      "reason": "范围门不过：银行间大额支付清算系统，不在卡栈；11-30池已按同判据拦"
+    },
+    {
+      "title": "Intermex 起诉 Western Union 终止合并协议",
+      "url": "https://www.finextra.com/newsarticle/48831/intermex-sues-western-union-over-merger-agreement-termination",
+      "reason": "范围门与动作门均不过：汇款公司诉讼，标的不在卡栈"
+    },
+    {
+      "title": "BBVA 采用 Finastra Universal Banking 现代化银行平台",
+      "url": "https://www.finextra.com/pressarticle/111801/bbva-modernises-its-banking-platform-with-fin",
+      "reason": "范围门不过：核心银行平台，非发卡或收单系统"
+    },
+    {
+      "title": "Deutsche Börse 获准完成收购 Allfunds",
+      "url": "https://www.finextra.com/pressarticle/111802/deutsche-brse-cleared-to-complete-allfunds-acquistion",
+      "reason": "范围门不过：标的是基金分销平台，不在卡栈"
+    },
+    {
+      "title": "Duco 与 AWS Quick 合作提升交易后处理效率",
+      "url": "https://www.finextra.com/pressarticle/111805/duco-partners-aws-quick-to-drive-post-trade-efficiency",
+      "reason": "范围门不过：证券交易后处理，非凭证链"
+    },
+    {
+      "title": "B3 与六家公司开发 Open BRL 锚定稳定币",
+      "url": "https://thepaypers.com/payments/news/b3-and-six-firms-develop-open-brl-real-pegged-stablecoin",
+      "reason": "范围门不过：稳定币发行，AGENTS.md 明确不收"
+    },
+    {
+      "title": "BVNK 为 AI 工具推出只读 MCP 接口",
+      "url": "https://thepaypers.com/payments/news/bvnk-rolls-out-read-only-mcp-link-for-ai-tools",
+      "reason": "范围门不过：AI 工具接口，非卡片载体或受理机制"
+    },
+    {
+      "title": "1Password 确认后端系统安全事件",
+      "url": "https://thepaypers.com/payments/news/1password-confirms-security-incident-in-backend-systems",
+      "reason": "范围门不过：通用密码管理器安全事件，非卡栈；按数据泄露类不收"
+    },
+    {
+      "title": "Sumsub 推出 Google 地址核验用于商户准入",
+      "url": "https://thepaypers.com/payments/news/sumsub-launches-google-address-verification-for-business-onboarding",
+      "reason": "范围门不过：KYC/商户准入核验，属身份核验场景，非银行卡链"
+    },
+    {
+      "title": "亚洲官员筹划数字支付组织",
+      "url": "https://thepaypers.com/payments/news/asian-officials-plan-digital-payments-group",
+      "reason": "动作门不过：筹划中的组织表态，无版本号、产品、市场与时间表"
+    },
+    {
+      "title": "AXIAN 采用华为现代化移动货币",
+      "url": "https://thepaypers.com/payments/news/axian-taps-huawei-to-modernise-mobile-money",
+      "reason": "范围门不过：移动货币核心系统，非卡片载体或受理终端"
+    },
+    {
+      "title": "Equiti Group 与 Botim 在阿联酋合作",
+      "url": "https://thepaypers.com/payments/news/equiti-group-partners-with-botim-in-the-uae",
+      "reason": "范围门不过：外汇/汇款合作，未落在卡栈；无可核卡片机制"
+    },
+    {
+      "title": "Rabobank 选用 nCino 现代化商业贷款",
+      "url": "https://thepaypers.com/payments/news/rabobank-selects-ncino-to-modernise-its-business-lending",
+      "reason": "范围门不过：贷款发放系统，非发卡或收单"
+    },
+    {
+      "title": "KakaoBank 与 Mistral AI 共建银行大模型",
+      "url": "https://thepaypers.com/payments/news/kakao-bank-mistral-ai-to-co-build-banking-llms",
+      "reason": "范围门不过：AI 大模型合作，非凭证链"
+    },
+    {
+      "title": "Paybis 任命 Tony Lees 为首席产品官",
+      "url": "https://www.finextra.com/pressarticle/111806/paybis-appoints-tony-lees-chief-product-officer",
+      "reason": "人事稿，七类动作均不贴"
+    },
+    {
+      "title": "AI 投资初创 Supertake 融资2000万美元",
+      "url": "https://www.finextra.com/newsarticle/48832/ai-investment-startup-supertake-raises-20m",
+      "reason": "融资稿，不在范围门"
+    },
+    {
+      "title": "UAE 金融科技公司 Ziina 融资5200万美元",
+      "url": "https://www.finextra.com/newsarticle/48835/uae-based-fintech-ziina-raises-52m",
+      "reason": "融资稿，不在范围门"
+    },
+    {
+      "title": "Briqs 融资150万欧元提供白标融资",
+      "url": "https://www.finextra.com/newsarticle/48830/briqs-raises-15m-to-let-payment-companies-offer-financing-under-their-own-brand",
+      "reason": "融资稿，不在范围门"
+    },
+    {
+      "title": "Ghana 因代理蜂群攻击限制银行取款",
+      "url": "https://www.finextra.com/newsarticle/48834/ghana-limits-bank-withdrawals-after-agent-swarm-cyber-attacks-on-banks",
+      "reason": "范围门不过：取款限额与网络安全事件，非卡片载体或受理终端"
+    },
+    {
+      "title": "Lloyds 银行 App 宕机",
+      "url": "https://www.finextra.com/newsarticle/48828/lloyds-app-goes-down",
+      "reason": "服务中断事件，非七类动作"
+    },
+    {
+      "title": "SAP 或裁员1万人以转向 AI",
+      "url": "https://www.finextra.com/newsarticle/48827/sap-may-cut-10000-jobs-to-make-room-for-ai",
+      "reason": "人事与AI稿，不在范围门"
+    },
+    {
+      "title": "Binance 在6300万美元损失后恢复提款",
+      "url": "https://www.finextra.com/newsarticle/48826/binance-withdrawals-back-online-after-63-bn-loss-in-cyberattack",
+      "reason": "范围门不过：加密交易所事件，非卡栈"
+    },
+    {
+      "title": "MoonPay 与 Highnote 申请美国国民银行牌照",
+      "url": "https://www.finextra.com/newsarticle/48823/moonpay-and-highnote-file-for-national-bank-charters",
+      "reason": "范围门不过：银行牌照申请，AGENTS.md 明确不收"
+    },
+    {
+      "title": "easyJet 把航班与假期接入 Meta Muse AI 代理",
+      "url": "https://thepaypers.com/payments/news/easyjet-connects-flights-and-holidays-to-metas-muse-ai-agent",
+      "reason": "范围门不过：AI 代理导购，非凭证链"
+    },
+    {
+      "title": "Aurora Intents 与 Haedal 在 Sui 上合作",
+      "url": "https://thepaypers.com/payments/news/aurora-intents-partners-with-haedal-on-sui",
+      "reason": "范围门不过：区块链项目，非卡栈"
+    },
+    {
+      "title": "Yuze 与 Zand 推出商业银行业务",
+      "url": "https://thepaypers.com/payments/news/yuze-and-zand-unveil-yuze-powered-by-zand-business-banking",
+      "reason": "范围门不过：商业银行业务，未落在发卡或收单机制"
+    },
+    {
+      "title": "英国央行提示 AI 借贷风险",
+      "url": "https://thepaypers.com/payments/news/bank-of-england-flags-ai-borrowing-risks",
+      "reason": "表态稿，非七类动作"
+    },
+    {
+      "title": "Mangopay 提示电商平台欺诈威胁",
+      "url": "https://thepaypers.com/payments/news/mangopay-flags-marketplace-fraud-threats",
+      "reason": "观点稿，非具体动作"
+    },
+    {
+      "title": "Boerse Stuttgart Digital 在法兰克福开设第二总部",
+      "url": "https://www.finextra.com/pressarticle/111799/boerse-stuttgart-digital-opens-second-hq-in-frankfurt-am-main",
+      "reason": "范围门不过：机构布局，非凭证链"
+    },
+    {
+      "title": "Paysafe 与 The5ers 合作扩展自营交易",
+      "url": "https://www.finextra.com/pressarticle/111800/paysafe-partners-with-the5ers-to-expand-presence-in-prop-trading-space",
+      "reason": "共同限制第3条：把钱包与卡支付接入交易平台，属渠道分销"
+    },
+    {
+      "title": "Visa 在亚太启动代理支付第二阶段测试（从发卡到受理）",
+      "url": "https://news.futunn.com/",
+      "reason": "共同限制第2条：Visa 代理支付计划多次扩员（3月欧洲、4月拉美亚太、11月受理侧），机制未变；中文聚合稿无一手产品细节"
+    },
+    {
+      "title": "Visa 重构 AI Agent 支付体系：银行卡验证身份、稳定币结算",
+      "url": "https://www.techflowpost.com/",
+      "reason": "观点/解读稿，非一手公告；稳定币结算不在卡栈"
+    },
+    {
+      "title": "Visa 中国区总裁尹小龙谈支付便利化专访",
+      "url": "https://m.yicai.com/",
+      "reason": "访谈稿，无具体动作与可核新节点"
+    },
+    {
+      "title": "金华银行统一收单系统国产化改造项目成交结果公告",
+      "url": "https://www.mpaypass.com.cn/news/202611/30155202.html",
+      "reason": "范围门不过：后台收单系统软件国产化采购，非受理终端或网关机制；且无可核卡片参数"
+    },
+    {
+      "title": "东山农信联社违反收单业务等管理规定被罚",
+      "url": "https://www.mpaypass.com.cn/news/202611/30155202.html",
+      "reason": "范围门不过：监管罚单，凭证链无关"
+    },
+    {
+      "title": "邮储银行、广发银行、贵阳银行违反收单管理规定被罚",
+      "url": "https://www.mpaypass.com.cn/news/202611/30155202.html",
+      "reason": "范围门不过：监管罚单，凭证链无关"
+    },
+    {
+      "title": "银联商务反向开票落地广西钦州",
+      "url": "https://www.sh.chinanews.com.cn/",
+      "reason": "范围门不过：发票/税务服务，非卡片受理机制"
+    },
+    {
+      "title": "交通银行江苏分行制造业Token贷发布",
+      "url": "https://cj.sina.cn/",
+      "reason": "范围门不过：信贷产品，非发卡或收单"
+    },
+    {
+      "title": "GoTyme Bank 跨境汇款扩至20种货币",
+      "url": "https://www.backendlive.ph/",
+      "reason": "范围门不过：汇款业务，非卡栈"
+    },
+    {
+      "title": "SBM Paisabazaar Paisa+ 信用卡发布",
+      "url": "https://www.fintechbiznews.com/",
+      "reason": "事件日11-29且为既有联名卡权益发布，无可核卡体或机制变化；一手细节不足"
+    },
+    {
+      "title": "mylo 与 Jumia 在埃及扩展电商数字融资",
+      "url": "https://www.merchantseye.com/news/mylo-partners-with-jumia-to-bring-buy-now-pay-later-to-online-shoppers-across-eg-14b5d334",
+      "reason": "范围门不过：BNPL 消费信贷，非银行卡链"
+    },
+    {
+      "title": "Blue Gold 与 Current 在黄金银行App合作代理支付",
+      "url": "https://www.merchantseye.com/news/blue-gold-and-current-technology-partner-to-bring-agentic-ai-payments-to-blue-go-21d7b685",
+      "reason": "范围门不过：代理支付与黄金银行业务，非卡片凭证链；机制细节不足"
+    },
+    {
+      "title": "AWS 推出 Payments Manager for Microsoft Teams",
+      "url": "https://www.merchantseye.com/news/aws-announces-payments-manager-aws-346f57d2",
+      "reason": "范围门不过：企业云账单管理，非发卡或收单"
+    },
+    {
+      "title": "2026-11-28 RBI 合并25份卡支付通函",
+      "url": "https://www.corplawupdates.in/updates/rbi-digital-payments-card-based-transaction-directions-2026",
+      "reason": "duplicate-of-2026-11-28-banking-01：同一份 RBI/DPSS/2026-27/477 通函合并"
+    },
+    {
+      "title": "NBX 与 Visa 稳定币挂钩 Flex Card",
+      "url": "https://www.finextra.com/pressarticle/111795/nbx-partners-visa-for-stablecoin-linked-card",
+      "reason": "duplicate-of-2026-11-28-banking-07：同一发卡事件"
+    },
+    {
+      "title": "Satispay 与 Adyen 多合一 Smart POS 终端",
+      "url": "https://thepaypers.com/payments/news/satispay-unveils-smart-pos-terminal-developed-with-adyen",
+      "reason": "duplicate-of-2026-11-26-banking-01：同一终端发布"
+    },
+    {
+      "title": "马尔代夫伊斯兰银行 Visa Ujrah 信用卡",
+      "url": "https://www.bpcbt.com/en/press/maldives-islamic-bank-launches-its-visa-islamic-credit-card-proposition-with-bpc",
+      "reason": "duplicate-of-2026-11-27-banking-02：同一发卡项目"
+    },
+    {
+      "title": "埃及央行安卓设备卡令牌化",
+      "url": "https://dailynewsegypt.com/2026/11/23/cbe-launches-payment-card-tokenisation-services-on-android-devices/",
+      "reason": "duplicate-of-2026-11-24-banking-01：同一央行令牌化发布"
+    },
+    {
+      "title": "东信和平中标建行内蒙古社保卡制卡机",
+      "url": "https://caifuhao.eastmoney.com/news/20261125163010594713830",
+      "reason": "duplicate-of-2026-11-27-banking-03：同一中标已发布"
+    },
+    {
+      "title": "Klarna 加拿大一次性虚拟 Visa 卡",
+      "url": "https://fintech.ca/2026/11/25/klarna-one-time-card-for-canadian-online-shoppers",
+      "reason": "duplicate-of-2026-11-28-banking-02：同一加拿大发卡发布"
+    },
+    {
+      "title": "Deel 稳定币消费卡26市场",
+      "url": "https://thedefiant.io/deel-launches-stablecoin-spending-card-in-26-markets",
+      "reason": "duplicate-of-2026-11-25-banking-03：同一稳定币卡发布"
+    },
+    {
+      "title": "Clapp Visa 加密卡抵押借贷额度",
+      "url": "https://www.financexmagazine.com/post/clapp-crypto-card-taps-credit-lines-so-holders-spend-without-selling",
+      "reason": "duplicate-of-2026-11-25-banking-05：同一加密卡发布"
+    },
+    {
+      "title": "MTN MoMo 贝宁虚拟 Mastercard",
+      "url": "https://saharawire.com/article/mtn-mobile-money-launches-virtual-momo-mastercard-for-online-payments-in-benin",
+      "reason": "duplicate-of-2026-11-28-banking-05：同一虚拟卡发布"
+    },
+    {
+      "title": "NIB 与 Mastercard 埃塞俄比亚两张国际卡",
+      "url": "https://capitalethiopia.com/2026/11/27/nib-international-bank-partners-with-mastercard-to-roll-out-two-new-international-payment-cards/",
+      "reason": "duplicate-of-2026-11-29-banking-01：同一发卡合作"
+    },
+    {
+      "title": "银联吉布提首发借记与预付卡",
+      "url": "https://www.163.com/dy/article/LCGMICGD0519BND1.html",
+      "reason": "duplicate-of-2026-11-25-banking-04：同一银联吉布提首发事件"
+    },
+    {
+      "title": "Mastercard Accept 让借记卡持卡人收款",
+      "url": "https://investor.mastercard.com/",
+      "reason": "事件日11-16超窗；11-27已按同一判据拦"
+    },
+    {
+      "title": "Google Wallet 重返 iOS",
+      "url": "https://www.paymentsdive.com/news/google-wallet-returns-to-apple/875182/",
+      "reason": "事件日11-17超窗，且11-20已处理"
+    },
+    {
+      "title": "OpenAI 钱包接入卡网络",
+      "url": "https://www.paymentsdive.com/news/openai-wallet-taps-card-networks/874769/",
+      "reason": "11-13事件已发布，重复"
+    },
+    {
+      "title": "Fiserv 准备出售借记网络",
+      "url": "https://www.paymentsdive.com/news/fiserv-preps-debit-network-sale/874395/",
+      "reason": "11-13已处理的旧事件"
+    }
+  ],
+  "stats": {
+    "candidates": 96,
+    "written": 2,
+    "skippedByDedup": 15
+  },
+  "finishedAt": "2026-11-30T20:17:21.684Z"
+}
