@@ -1897,7 +1897,7 @@
       },
       {
         "title": "St. Kitts and Nevis prepares to issue digital ID cards after Taiwan handover",
-        "reason": "duplicate-of-2026-11-28-identity-01：圣基茨和尼维斯台湾交付国家数字身份系统，换源重发",
+        "reason": "同一事件，原稿因涉台政治表述错误已撤稿；换源重发不收",
         "industry": "identity"
       },
       {
@@ -2157,7 +2157,7 @@
     "fetched": 121,
     "afterDedup": 415,
     "passed": 15,
-    "published": 10,
+    "published": 9,
     "industries": {
       "banking": {
         "fetched": 75,
@@ -2175,7 +2175,7 @@
         "fetched": 40,
         "afterDedup": 88,
         "passed": 4,
-        "published": 4
+        "published": 3
       }
     },
     "regions": [
@@ -2193,6 +2193,11 @@
     "pooled": 5,
     "fallback": false,
     "conflicts": [
+      {
+        "kind": "retraction",
+        "detail": "2026-11-28-identity-01 因涉台政治表述错误撤稿；新闻页、音频清单与远端音频已删除",
+        "resolved": true
+      },
       {
         "kind": "undated",
         "detail": "banking/rbi-card-transaction-directions-2026-477 的 sources 缺 publishedAt，无法判定时效",
