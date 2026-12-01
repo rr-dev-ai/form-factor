@@ -1,0 +1,72 @@
+{
+  "id": "2026-12-02-identity-02",
+  "slug": "oneproof-mdl-reader-auth-pki-rical",
+  "industry": "identity",
+  "region": "north-america",
+  "regions": [],
+  "tags": [
+    "mobile-id",
+    "pki",
+    "verification"
+  ],
+  "status": "published",
+  "publishedAt": "2026-12-02T04:19:33+08:00",
+  "ingestedAt": "2026-12-02T03:10:23+08:00",
+  "originalLang": "en",
+  "sources": [
+    {
+      "name": "PR Newswire",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261201ph07558/oneproof-launches-reader-trust-services-for-mobile-drivers-licenses-a-managed-reader-auth-pki-and-an-open-rical",
+      "lang": "en",
+      "publishedAt": "2026-12-01T17:34:00-05:00"
+    }
+  ],
+  "title": {
+    "zh": "ONEPROOF 推出 mDL 读卡器认证 PKI 与开放信任清单",
+    "en": "ONEPROOF launches reader authentication PKI and open RICAL for mDL",
+    "es": "ONEPROOF lanza una PKI de autenticación de lectores y una lista RICAL abierta para mDL"
+  },
+  "summary": {
+    "zh": "ONEPROOF 12 月 1 日发布 Reader Auth PKI 与 RICAL，向移动驾照读卡器签发认证证书，并建立对合格机构开放的签名信任清单。方案对齐 ISO/IEC 18013-5:2021 与第二版草案新增的 RICAL 机制；该公司已在 23 个州、逾 1 万处部署 2.5 万台 mDL 核验设备。",
+    "en": "ONEPROOF launched Reader Auth PKI and the RICAL on December 1, issuing authentication certificates to mobile driver's licence readers and running a signed trust list open to qualifying certificate authorities. The service aligns with ISO/IEC 18013-5:2021 and the RICAL introduced in the draft second edition; ONEPROOF already supports mDL verification on more than 25,000 devices across 23 US states.",
+    "es": "ONEPROOF lanzó el 1 de diciembre Reader Auth PKI y la RICAL, que emite certificados de autenticación a lectores de carné de conducir móvil y mantiene una lista de confianza abierta a autoridades certificadoras cualificadas. La solución se ajusta a ISO/IEC 18013-5:2021 y a la RICAL de la segunda edición en borrador; ONEPROOF ya opera más de 25.000 dispositivos de verificación en 23 estados de EE. UU."
+  },
+  "body": [
+    {
+      "kind": "p",
+      "text": {
+        "zh": "ONEPROOF 12 月 1 日在美国推出 Reader Auth PKI，这是一套为移动驾照（mDL）读卡器签发认证证书的托管公钥基础设施。每张证书标识实际操作读卡器的企业，而非 ONEPROOF 或中间方；读卡器通过支持的 SDK 与硬件自助注册，证书每年续期，违规可被吊销，证书机构私钥由硬件安全模块保护。",
+        "en": "ONEPROOF launched Reader Auth PKI in the United States on December 1, a managed public key infrastructure that issues authentication certificates to mobile driver's licence readers. Each certificate identifies the business operating the reader rather than ONEPROOF or an intermediary. Readers self-enroll through supported SDKs and hardware, certificates are renewed annually and can be revoked for noncompliance, and certificate authority private keys are held in hardware security modules.",
+        "es": "ONEPROOF lanzó el 1 de diciembre en EE. UU. Reader Auth PKI, una infraestructura de clave pública gestionada que emite certificados a lectores de carné de conducir móvil. Cada certificado identifica a la empresa que opera el lector, no a ONEPROOF ni a un intermediario. Los lectores se inscriben por sí solos mediante SDK y hardware, los certificados se renuevan cada año y pueden revocarse, y las claves privadas se guardan en módulos de seguridad hardware."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "与 PKI 同时发布的 ONEPROOF RICAL（读卡器身份证书颁发机构清单）是一份由独立 PKI 签名的信任清单，向符合条件的读卡器证书机构开放。ISO/IEC 18013-5 第二版草案在 VICAL 之外引入 RICAL 作为对应机制，让钱包在出示 mDL 前先确认读卡方证书可信；RICAL 可应钱包提供方请求获取，独立读卡器 PKI 也可按公开标准申请纳入。",
+        "en": "Launched alongside the PKI, the ONEPROOF RICAL (Reader Identity Certificate Authority List) is a signed trust list under a separate PKI and open to qualifying reader certificate authorities. The draft second edition of ISO/IEC 18013-5 introduces the RICAL as a counterpart to the VICAL, letting wallets establish trust in reader certificates before presenting an mDL. The RICAL is available to wallet providers on request, and independent reader PKIs can apply for inclusion under published criteria.",
+        "es": "Lanzada junto con la PKI, la ONEPROOF RICAL (lista de autoridades de certificación de identidad de lectores) es una lista de confianza firmada con una PKI separada y abierta a autoridades cualificadas. El borrador de la segunda edición de ISO/IEC 18013-5 introduce la RICAL como contrapartida de la VICAL, para que las carteras confíen en los certificados del lector antes de presentar un mDL. La RICAL está disponible a petición de los proveedores de carteras y otras PKI pueden solicitar su inclusión."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "ONEPROOF 称其读卡器认证支持已开展自 2021 年，目前在三大洲生产环境支撑 mDL 核验：美国 23 个州的 2.5 万余台设备、1 万余处地点，另有西班牙 300 余处与澳大利亚 120 处。Reader Auth PKI 与 RICAL 覆盖随有效软件许可一并提供，不额外收费；公司计划把 RICAL 治理移交会员制 Reader Trust Alliance。",
+        "en": "ONEPROOF says it has supported reader authentication since 2021 and now runs mDL verification in production on three continents: more than 25,000 devices across over 10,000 locations in 23 US states, plus more than 300 locations in Spain and 120 in Australia. Reader Auth PKI and RICAL coverage comes with active software licences at no extra cost. ONEPROOF intends to move RICAL governance to a member-led Reader Trust Alliance.",
+        "es": "ONEPROOF afirma que admite la autenticación de lectores desde 2021 y hoy opera verificación de mDL en tres continentes: más de 25.000 dispositivos en más de 10.000 puntos de 23 estados de EE. UU., además de más de 300 puntos en España y 120 en Australia. Reader Auth PKI y la RICAL se incluyen sin coste con las licencias de software activas. ONEPROOF prevé transferir la gobernanza de la RICAL a una alianza de miembros."
+      }
+    }
+  ],
+  "whyItMatters": {
+    "zh": "mDL 核验此前主要解决证件是否由可信机构签发，读卡器一侧的信任长期缺位。ONEPROOF 把 ISO/IEC 18013-5 第二版草案中的 RICAL 做成可商用信任清单，让钱包在出示数据前先验证索取方身份，并留下每日核验的审计轨迹，直接补上双向信任这一环。对美国各州交通管理部门与钱包运营方，这意味着不必各自建设读卡器 PKI；对商场、机场等依赖方，证书到期续期与违规吊销把读卡器管理变成可审计的流程。需要注意的是，RICAL 目前只是 ONEPROOF 建立、拟移交行业联盟的方案，第二版标准仍是草案，其他钱包是否接入尚未确定。",
+    "en": "mDL verification has mostly answered whether a credential came from a trusted issuer; trust on the reader side has remained thin. ONEPROOF turns the RICAL from the draft second edition of ISO/IEC 18013-5 into a commercial trust list, so a wallet can check who is asking before disclosing data and keep a daily-verified audit trail. State DMVs and wallet operators no longer need to build a reader PKI each, while relying parties such as retailers and airports get a revocable, renewable certificate process. The RICAL is still ONEPROOF's own scheme pending transfer to an industry alliance, the second edition remains a draft, and no other wallet has committed to join.",
+    "es": "La verificación de mDL ha respondido sobre todo si la credencial proviene de un emisor de confianza; la confianza del lector seguía débil. ONEPROOF convierte la RICAL del borrador de ISO/IEC 18013-5 en una lista de confianza comercial, de modo que la cartera puede comprobar quién solicita los datos antes de mostrarlos y conservar una pista de auditoría diaria. Las autoridades estatales y los operadores de carteras evitan construir una PKI propia, y los dependientes como comercios y aeropuertos obtienen un proceso de certificados renovables y revocables. La RICAL sigue siendo un esquema de ONEPROOF pendiente de transferir, la segunda edición es aún borrador y ninguna otra cartera se ha comprometido a adherirse."
+  },
+  "confidence": 0.74,
+  "ai": {
+    "model": "claude-opus-6",
+    "promptVersion": "identity-editor-2026-12-02",
+    "tokens": 0,
+    "costUsd": 0
+  }
+}

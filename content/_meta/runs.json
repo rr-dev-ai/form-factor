@@ -1,5 +1,1225 @@
 [
   {
+    "date": "2026-12-02",
+    "startedAt": "2026-12-02T02:41:55+08:00",
+    "durationMs": 5769838,
+    "fetched": 0,
+    "afterDedup": 224,
+    "passed": 12,
+    "published": 8,
+    "industries": {
+      "banking": {
+        "fetched": 0,
+        "afterDedup": 153,
+        "passed": 8,
+        "published": 4
+      },
+      "telecom": {
+        "fetched": 0,
+        "afterDedup": 13,
+        "passed": 0,
+        "published": 0
+      },
+      "identity": {
+        "fetched": 0,
+        "afterDedup": 58,
+        "passed": 4,
+        "published": 4
+      }
+    },
+    "regions": [
+      "apac",
+      "europe",
+      "north-america",
+      "africa"
+    ],
+    "missing": [
+      "cis",
+      "mena",
+      "latam"
+    ],
+    "candidates": 12,
+    "pooled": 4,
+    "fallback": false,
+    "conflicts": [
+      {
+        "kind": "undated",
+        "detail": "banking/rain-acquires-dipocket-euro-pound-issuing 的 sources 缺 publishedAt；原文 Wisevoter 标 Updated on Dec. 1, 2026、Timeline 记 December 1, 2026，补 2026-12-01T00:00:00+01:00 后 manual 调入（填 europe）",
+        "resolved": true
+      },
+      {
+        "kind": "undated",
+        "detail": "banking/block-earner-visa-principal-membership-credit-issuing 的 sources 缺 publishedAt；稿内三语正文载 11 月 30 日公告，在 72h 窗内，补 2026-11-30T00:00:00+11:00 后 manual 调入",
+        "resolved": true
+      },
+      {
+        "kind": "undated",
+        "detail": "banking/visa-dps-credit-arvest-bank-north-america 的 sources 缺 publishedAt；稿内三语正文载 Visa 12 月 1 日公告，在 72h 窗内，补 2026-12-01T00:00:00+00:00 后 manual 调入",
+        "resolved": true
+      },
+      {
+        "kind": "undated",
+        "detail": "banking/unionpay-chamsswitch-nigeria-ecommerce-acceptance 的 sources 缺 publishedAt；原文 The Paypers 标 01 Dec 2026，补 2026-12-01T00:00:00+01:00 后 manual 调入（填 africa）",
+        "resolved": true
+      },
+      {
+        "kind": "undated",
+        "detail": "banking/euronet-upgrade-onecard-corecard-issuing 的 sources 缺 publishedAt；稿内三语正文载 11 月 30 日公告、事件在窗内，但 banking 已补至 4 条且本区 north-america 已有入选，不调入",
+        "resolved": true
+      },
+      {
+        "kind": "undated",
+        "detail": "banking/zwipe-branded-mastercard-prepaid-restaurant-wallet 的 sources 缺 publishedAt；稿内三语正文载 12 月 1 日公告、事件在窗内，但置信度 0.45 且 north-america 已有入选，不调入",
+        "resolved": true
+      },
+      {
+        "kind": "undated",
+        "detail": "banking/fime-eval-flow-emv-l2-kernel-testing 的 sources 缺 publishedAt；原文 Finextra 显示 6 hours 前发布、事件在窗内，europe 已由 rain 保底，banking 已达 4 条，不调入",
+        "resolved": true
+      },
+      {
+        "kind": "undated",
+        "detail": "banking/caixabank-cards-back-to-parent-bpi-spinoff 的 sources 缺 publishedAt；稿内三语正文载 12 月 1 日公告，但属集团内部重组、不改变控股权，动作门不过，不调入",
+        "resolved": true
+      },
+      {
+        "kind": "undated",
+        "detail": "banking/bank-of-beijing-3rd-gen-social-security-card-personalization-award 的 sources 缺 publishedAt；11-30 终审已核公告 11-27，早于 72h 窗口下界，不调入",
+        "resolved": true
+      },
+      {
+        "kind": "undated",
+        "detail": "banking/basis-card-waitlist-same-asset-cashback 的 sources 缺 publishedAt；11-29/11-30 终审已判等待名单登记非产品化且超窗，不调入",
+        "resolved": true
+      }
+    ],
+    "supplement": {
+      "triggered": false,
+      "items": 0,
+      "sources": []
+    },
+    "rejected": [
+      {
+        "title": "Visa 车队卡 2.0 落地欧洲 Rally",
+        "reason": "duplicate-of-2026-12-01-banking-01：同一 Visa DPS/Rally 欧洲燃油车队卡合作，Finextra 11-30 稿是已发布事件的再报道",
+        "industry": "banking"
+      },
+      {
+        "title": "Sobha Realty 接入 NEOPAY 收单",
+        "reason": "duplicate-of-2026-12-01-banking-02：同一阿联酋 Sobha Realty 接入 NEOPAY 网关与 POS 项目",
+        "industry": "banking"
+      },
+      {
+        "title": "Klarna 加拿大一次性虚拟卡",
+        "reason": "duplicate-of-2026-11-28-banking-02：同一加拿大一次性 Visa 虚拟卡发布，Digital Transactions 11-30 稿为再报道",
+        "industry": "banking"
+      },
+      {
+        "title": "Thredd 为爱沙尼亚 Monefit 发万事达信用卡",
+        "reason": "duplicate-of-2026-11-14-banking-03：同一爱沙尼亚 Monefit 信用卡发卡项目，12-01 新闻稿是再发布",
+        "industry": "banking"
+      },
+      {
+        "title": "Miden 与 Visa 扩非洲虚拟商务卡",
+        "reason": "duplicate-of-2026-11-19-banking-01：同一 Miden×Visa 虚拟商务卡发卡，12-01 多语稿为换信源再报道",
+        "industry": "banking"
+      },
+      {
+        "title": "RBI 合并 25 份卡支付通函 477",
+        "reason": "duplicate-of-2026-11-28-banking-01：同一 RBI/DPSS/2026-27/477 主指示",
+        "industry": "banking"
+      },
+      {
+        "title": "NBX 与 Visa 稳定币挂钩 Flex Card",
+        "reason": "duplicate-of-2026-11-28-banking-07：同一 NBX Flex Card 发卡事件",
+        "industry": "banking"
+      },
+      {
+        "title": "Satispay 与 Adyen 多合一 Smart POS",
+        "reason": "duplicate-of-2026-11-26-banking-01：同一 Adyen 联合开发的智能 POS 终端",
+        "industry": "banking"
+      },
+      {
+        "title": "马尔代夫伊斯兰银行 Visa Ujrah 信用卡",
+        "reason": "duplicate-of-2026-11-27-banking-02：同一 MIB×BPC Visa Ujrah 发卡项目",
+        "industry": "banking"
+      },
+      {
+        "title": "埃及央行安卓设备卡令牌化",
+        "reason": "duplicate-of-2026-11-24-banking-01：同一埃及央行安卓令牌化发布",
+        "industry": "banking"
+      },
+      {
+        "title": "东信和平中标建行内蒙古社保卡制卡机",
+        "reason": "duplicate-of-2026-11-27-banking-03：同一制卡机中标",
+        "industry": "banking"
+      },
+      {
+        "title": "Deel 稳定币消费卡 26 市场",
+        "reason": "duplicate-of-2026-11-25-banking-03：同一 Deel Card×Stripe Issuing 发布",
+        "industry": "banking"
+      },
+      {
+        "title": "Clapp Visa 加密卡抵押借贷额度",
+        "reason": "duplicate-of-2026-11-25-banking-05：同一 Clapp 加密卡额度",
+        "industry": "banking"
+      },
+      {
+        "title": "MTN MoMo 贝宁虚拟 Mastercard",
+        "reason": "duplicate-of-2026-11-28-banking-05：同一 MTN 贝宁虚拟卡发布",
+        "industry": "banking"
+      },
+      {
+        "title": "NIB 与 Mastercard 埃塞俄比亚两张国际卡",
+        "reason": "duplicate-of-2026-11-29-banking-01：同一 NIB 发卡合作",
+        "industry": "banking"
+      },
+      {
+        "title": "银联吉布提首发借记与预付卡",
+        "reason": "duplicate-of-2026-11-25-banking-04：同一银联吉布提首发",
+        "industry": "banking"
+      },
+      {
+        "title": "Visa Recurrent 与 Kiwibank 订阅管理",
+        "reason": "duplicate-of-2026-11-21-banking-07：同一 Visa 订阅管理工具由 Kiwibank 首发接入",
+        "industry": "banking"
+      },
+      {
+        "title": "Prezzee×银联国际澳大利亚数字礼品卡",
+        "reason": "duplicate-of-2026-11-29-banking-02：同一 Prezzee 数字礼品卡",
+        "industry": "banking"
+      },
+      {
+        "title": "Apple Pay 进乌兹别克斯坦",
+        "reason": "duplicate-of-2026-11-06-banking-09：同一乌兹别克斯坦 Apple/Google Pay 上线",
+        "industry": "banking"
+      },
+      {
+        "title": "银联与 Visa 网络互联互通",
+        "reason": "duplicate-of-2026-11-17-banking-01：同一银联 Visa 受理网络互通，12-01 多语稿为再报道",
+        "industry": "banking"
+      },
+      {
+        "title": "Google Wallet 重返 iOS",
+        "reason": "duplicate-of-2026-11-20-banking-05：同一 Google Wallet 回到 iOS 事件",
+        "industry": "banking"
+      },
+      {
+        "title": "BASIS 同资产返现卡等待名单",
+        "reason": "duplicate-of-2026-11-30-banking-02：同一 BASIS Card 等待名单",
+        "industry": "banking"
+      },
+      {
+        "title": "北京银行三代社保卡制卡与个人化三家中标",
+        "reason": "duplicate-of-2026-11-30-banking-01：同一北京银行社保卡制卡与个人化中标",
+        "industry": "banking"
+      },
+      {
+        "title": "Visa 完成收购 BioCatch（24 亿美元）",
+        "reason": "范围门不过：标的是行为反欺诈软件商，不落在支付凭证载体、签发、分发或受理环节，按“与凭证载体无关的一般软件并购不收”拦",
+        "industry": "banking"
+      },
+      {
+        "title": "Visa Marketing 360 营销平台亚太上线",
+        "reason": "范围门不过：面向发卡行的生命周期营销与客群分析平台，未改变卡体、令牌或受理机制",
+        "industry": "banking"
+      },
+      {
+        "title": "Cashi 用稳定币余额扫 12 国本地 QR",
+        "reason": "范围门不过：USDT 余额直付 Pix/Bre-B/QRIS 等本地二维码网络，无卡、无卡组织令牌，属稳定币与 A2A 场景",
+        "industry": "banking"
+      },
+      {
+        "title": "CZR Pay 上架 iPhone 并提供免费虚拟卡",
+        "reason": "范围门与共同限制第 3 条：稳定币自托管钱包新增 iOS 渠道，虚拟卡为既有能力，属渠道扩张",
+        "industry": "banking"
+      },
+      {
+        "title": "银联摩洛哥全境开通非接触式支付",
+        "reason": "超窗：事件发生日 2026-11-26，早于窗口下界 11-29 02:30，银联官网 12-01 发布只是公告时间",
+        "industry": "banking"
+      },
+      {
+        "title": "EBank 与 Network International 续签支付合作",
+        "reason": "共同限制第 2 条：双方已有超过十五年合作，此次续约无金额、规模或新增卡产品，属既有关系再宣传",
+        "industry": "banking"
+      },
+      {
+        "title": "BNZ 新版银行卡延长有效期并加盲文缺口",
+        "reason": "不可核：Google News 只有标题，一手原文 404，无法核对事件日与具体参数",
+        "industry": "banking"
+      },
+      {
+        "title": "Fime 之外的 Amadis Agnos 内核采用",
+        "reason": "并入草稿 07：Fime Eval+ Flow 发布稿内的客户例证，不另立条",
+        "industry": "banking"
+      },
+      {
+        "title": "Holvi partners with Triple on card transaction enrichment",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Bitget expands Private Wealth Management offering for VIP clients",
+        "reason": "范围门不过：稳定币发行、加密资产或区块链项目，不在支付凭证载体与卡栈环节（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "ARACORE and Bloquo sign MoU on Pix-linked stablecoin payments",
+        "reason": "范围门不过：稳定币发行、加密资产或区块链项目，不在支付凭证载体与卡栈环节（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Finery Markets and LINK add African and LatAm FX liquidity",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "B3 and six firms develop Open BRL real-pegged stablecoin",
+        "reason": "范围门不过：稳定币发行、加密资产或区块链项目，不在支付凭证载体与卡栈环节（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Toss Bank tests USDC transfers with Zodia",
+        "reason": "范围门不过：稳定币发行、加密资产或区块链项目，不在支付凭证载体与卡栈环节（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Midas adds RedStone Settle as mTBILL exit path",
+        "reason": "范围门不过：稳定币发行、加密资产或区块链项目，不在支付凭证载体与卡栈环节（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Sumsub partners with Sphinx on AI compliance investigations",
+        "reason": "范围门不过：AI 能力、代理商务或工具接口，未改变卡体、令牌与受理机制（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "BVNK rolls out read-only MCP link for AI tools",
+        "reason": "范围门不过：AI 能力、代理商务或工具接口，未改变卡体、令牌与受理机制（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Yuze and Zand unveil Yuze Powered by Zand business banking",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Bank of England flags AI borrowing risks",
+        "reason": "范围门不过：AI 能力、代理商务或工具接口，未改变卡体、令牌与受理机制（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "California fines Afterpay USD 2.68 mln over underwriting",
+        "reason": "范围门不过：牌照、监管处罚或机构状态，不是发卡收单形态变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "AWS adds agent checkout via AgentCore payments",
+        "reason": "范围门不过：AI 能力、代理商务或工具接口，未改变卡体、令牌与受理机制（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Isracard reportedly in talks to buy One Zero",
+        "reason": "范围门或动作门不过：融资、估值、洽谈收购或标的不在卡栈（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Mangopay flags marketplace fraud threats",
+        "reason": "观点、访谈或研究报告，非七类动作（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Sobha Realty partners with NEOPAY on digital payments in the UAE",
+        "reason": "跨天重复或已在近 7 天发布，按同一事件不另立条（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Deutsche Bank picks Elliptic for custody risk",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "GoTyme Bank widens Wise-powered Send Money Abroad service",
+        "reason": "范围门不过：A2A 即时支付、汇款或账户转账，不在卡组织与清算规则范围（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Atlantic Partners Asia taps Nium for local payouts",
+        "reason": "范围门不过：A2A 即时支付、汇款或账户转账，不在卡组织与清算规则范围（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Veridox raises USD 6.5 mln seed round for AI fraud detection",
+        "reason": "范围门或动作门不过：融资、估值、洽谈收购或标的不在卡栈（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "easyJet connects flights and holidays to Meta's Muse AI agent",
+        "reason": "范围门不过：AI 能力、代理商务或工具接口，未改变卡体、令牌与受理机制（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "United Fidelity Bank closed by US regulators",
+        "reason": "范围门不过：牌照、监管处罚或机构状态，不是发卡收单形态变化（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Banco de la Nación Argentina taps ThetaRay for AML systems",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Ziina raises USD 52 mln Series B at reported USD 500 mln valuation",
+        "reason": "范围门或动作门不过：融资、估值、洽谈收购或标的不在卡栈（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Briqs raises EUR 1.5 mln for branded financing",
+        "reason": "范围门或动作门不过：融资、估值、洽谈收购或标的不在卡栈（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Aurora Intents partners with Haedal on Sui",
+        "reason": "范围门不过：稳定币发行、加密资产或区块链项目，不在支付凭证载体与卡栈环节（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "KakaoBank, Mistral AI to co-build banking LLMs",
+        "reason": "范围门不过：AI 能力、代理商务或工具接口，未改变卡体、令牌与受理机制（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Unzer launches Tap-to-Pay for Android phones",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "1Password confirms security incident in backend systems",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Conferma partners with Fang Cang Group",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Turrón by Plazo adds Wonderbox to card-based BNPL network in Spain",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Primark goes live with Affirm's Buy Now, Pay Later in the US",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Apple contests CMA's iPhone NFC access proposals",
+        "reason": "动作门不过：筹划、备忘录或测试表态，缺具体落地市场与产品（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Unlimit enables UPI payments across ChargeZone EV network",
+        "reason": "范围门不过：A2A 即时支付、汇款或账户转账，不在卡组织与清算规则范围（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Sumsub launches Google Address Verification for business onboarding",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Asian officials plan digital payments group",
+        "reason": "动作门不过：筹划、备忘录或测试表态，缺具体落地市场与产品（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "AXIAN taps Huawei to modernise mobile money",
+        "reason": "范围门不过：A2A 即时支付、汇款或账户转账，不在卡组织与清算规则范围（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "AMLA submits common EU format for suspicion reports to the Commission",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Klarna adds flexible payments for Lakeland shoppers in UK",
+        "reason": "跨天重复或已在近 7 天发布，按同一事件不另立条（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Buda says hacker accessed data of 190,000 crypto customers",
+        "reason": "范围门不过：稳定币发行、加密资产或区块链项目，不在支付凭证载体与卡栈环节（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Papa John's, TrueLayer test AI-led Pay by Bank",
+        "reason": "范围门不过：AI 能力、代理商务或工具接口，未改变卡体、令牌与受理机制（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "iwoca launches UK business credit card with Visa and Enfuce",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Equiti Group partners with Botim in the UAE",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Rabobank selects nCino to modernise its business lending",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "The Paypers",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "IndyGo launches tap to pay in partnership with Masabi",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Want to ride an IndyGo bus? Now you can tap your credit card",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Cashi Launches QR Pay: Pay Local QR Codes in 12 Countries in Latin America and Asia - markets.businessinsider.com",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Miden and Visa Partner to Expand Virtual Commercial Cards for African Businesses - TechAfrica News",
+        "reason": "跨天重复或已在近 7 天发布，按同一事件不另立条（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Mastercard looks beyond consumer cards to drive India growth - TradingView",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "CaixaBank Group reorganises its cards business to accelerate innovation in payments",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Best Credit Cards Of December 2026 - Forbes",
+        "reason": "常青内容或消费评测，无具体事件与可核动作（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Thredd and Creditstar Group Launch AI-Powered Mastercard Credit Card for Monefit in Estonia",
+        "reason": "跨天重复或已在近 7 天发布，按同一事件不另立条（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Who Earns Money Every Time You Swipe Your Debit Card in Curaçao? - Curaçao Chronicle",
+        "reason": "范围门不过：A2A 即时支付、汇款或账户转账，不在卡组织与清算规则范围（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Is Apple Cash the same as Apple Pay? No, which is why one failed on Cyber Monday and the other kept working - Nacionale",
+        "reason": "常青内容或消费评测，无具体事件与可核动作（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Miden and Visa bring virtual commercial cards to Africa - Portal ERP",
+        "reason": "跨天重复或已在近 7 天发布，按同一事件不另立条（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Klarna Launches Its One-Time Card for Online Payments in Canada - Digital Transactions",
+        "reason": "跨天重复或已在近 7 天发布，按同一事件不另立条（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Visa’s VM360 Lets Card Issuers Tap VisaNet Data to Personalise Marketing - Fintech Singapore",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Stripe and PayPal among 140-plus firms testing Visa's AI agent payments - PPC Land",
+        "reason": "范围门不过：AI 能力、代理商务或工具接口，未改变卡体、令牌与受理机制（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Apple Card | Interest Rates, Limits, Features, Perks - AppleInsider",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Foreign Bank Cards Could Make Tourism Transactions More Expensive for Curaçao Businesses - Curaçao Chronicle",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Card Issuers Weigh Apple Pay as NFC Network Expands - Seoul Economic Daily",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "His Card Wouldn’t Tap. A Pokémon Shop Helped Him Pay, Then Says It Lost $4,000 - AOL.com",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Google Pay - PPC Land",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Sun, 29 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "FTAC Finds No Concrete Evidence of Price-Fixing Among Curaçao Banks Over Card Payment Fees - Curaçao Chronicle",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Paybis accelerates card and payment infrastructure products with Chief Product Officer appointment - EIN News",
+        "reason": "人事稿，七类动作均不贴（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Nigeria’s Miden partners Visa to give African businesses virtual commercial cards with granular spend controls - - Disrupt Africa",
+        "reason": "跨天重复或已在近 7 天发布，按同一事件不另立条（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "UnionPay International and East Africa Bank Launch First Local Card Issuance in Djibouti - 巴士的報",
+        "reason": "跨天重复或已在近 7 天发布，按同一事件不另立条（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "BASIS Opens First-Round Applications for Card Offering Cashback in the Asset Spent - Coinpaper",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "IIT Bombay report questions NPCI’s authority to fix UPI merchant charges, flags hidden costs for consumers - Moneylife",
+        "reason": "范围门不过：A2A 即时支付、汇款或账户转账，不在卡组织与清算规则范围（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "YEIDEP Grant 2027: How to Collect and Activate Your ATM Card Before January Payments - MSME Africa",
+        "reason": "常青内容或消费评测，无具体事件与可核动作（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Business Debit Cards for UK Companies (2026) - OneSafe",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Best Credit Card Betting Sites & Sportsbooks (December 2026) - SportsHandle",
+        "reason": "常青内容或消费评测，无具体事件与可核动作（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Prepaid Business Cards for UK Companies (2026) - OneSafe",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "UPI users subsidising credit card customers by up to Rs 29,400 crore: Study - bfsi.economictimes.indiatimes.com",
+        "reason": "范围门不过：A2A 即时支付、汇款或账户转账，不在卡组织与清算规则范围（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "bKash users can now pay utility, edn fees with Visa cards - The Financial Express",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Spend Like a Local: Blink by O3, The Travel Card Making Detty December Easier for Nigerians Coming Home - THISDAYLIVE",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "​UPI Users Indirectly Subsidizing Credit Card Costs Worth Up to Rs 29,400 Crore: Study - The420",
+        "reason": "范围门不过：A2A 即时支付、汇款或账户转账，不在卡组织与清算规则范围（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Is using a virtual dollar card in Nigeria legal? - Pulse Nigeria",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "He tried to pay his maintenance fees with points. Why did Wyndham keep billing his credit card? - The Mercury News",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Stolen phone: how to block cards and accounts - NeoTeo",
+        "reason": "常青内容或消费评测，无具体事件与可核动作（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "International Payment Networks Behind Rising Debit Card Costs in Curaçao, FTAC Finds - Curaçao Chronicle",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Mendocino Transit Authority Celebrates 50 Years with One Simple Fare: $2 on Every Bus, Countywide - Redheaded Blackbelt",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "CZR Pay Launches on iPhone, Joining Android, With Free Virtual Cards for Eligible U.S. Customers - Digital Journal",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Visa Launches Visa Marketing 360 Platform - Wisevoter",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "UPI Users May Have Subsidised Credit Card Customers by Rs 29,400 Crore - Dainik Jagran MP CG",
+        "reason": "范围门不过：A2A 即时支付、汇款或账户转账，不在卡组织与清算规则范围（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "How to Use NFC on Your iPhone - Technobezz",
+        "reason": "常青内容或消费评测，无具体事件与可核动作（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Top 10 Best Corporate Card Providers In India In 2027 - Inventiva",
+        "reason": "常青内容或消费评测，无具体事件与可核动作（源标 Sun, 29 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Apple Pay Coming to Pakistan: PayPak Found in iOS 27 Code - TechJuice",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Bangkok Airport Rail Link starts mobile fare payments via Google Wallet and Samsung Pay - Thaiger",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "供应链金融迎合规转型窗口期，银联数据方案破解中小微融资难题 - 上观新闻",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "广西北部湾银行“AI+支付场景”联合收单入围项目中标候选人公示 - 移动支付网",
+        "reason": "范围门不过：AI 能力、代理商务或工具接口，未改变卡体、令牌与受理机制（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "劝阻快一步，警银联动筑起安全防线 - 凤凰网",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "上海地铁致歉|轨道交通|乘客|票价|银联卡|进站_新浪新闻 - 新浪财经",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Visa在瑞银科技与AI大会上表示：增长已超越核心支付业务 提供者 Investing.com - 英为财情 Investing.com",
+        "reason": "范围门不过：AI 能力、代理商务或工具接口，未改变卡体、令牌与受理机制（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Visa Completes Acquisition Of BioCatch &gt;V - Moomoo",
+        "reason": "范围门或动作门不过：融资、估值、洽谈收购或标的不在卡栈（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "132人！济南有岗！中国银联公开招聘了 - 济南市人民政府",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Sun, 29 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Visa(V.N)：DPS Credit将于2027年在北美全面推出。 - 富途牛牛",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "湖北启动社保卡惠民服务月 刷社保卡乘车5折起 - Sohu",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "警银联动筑防线反洗钱反诈护民生-中国吉林网 - 第一新闻",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "下山途中智驾模式遇金色理想Livis发卡弯后消失 - 手机新浪网",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "农行山西省分行2026-2029年商户收单业务外包采购项目招标公告 - 移动支付网",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Visa - Dps Credit将于2027年在北美全面上市 - Moomoo",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "兴业银行南宁分行信用卡中心自收单业务专业化服务外包项目招标公告 - 移动支付网",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "万事达卡与泰京银行通过银行账户支付拓展智能体商务 - 移动支付网",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "香港“转数快”下月中旬接入银联，9家银行首批参与 - 移动支付网",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "东山农信联社违反收单业务、数据安全等管理规定被罚 - 移动支付网",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "邮储银行违反收单业务管理规定、安全管理要求等被罚 - 移动支付网",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "\"下次见面 我送你一个发卡\" 她再也没有机会兑现这个约定 - 手机新浪网",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "广发银行违反收单业务、数据安全、反洗钱等管理规定被罚 - 移动支付网",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "贵阳银行违反收单业务管理规定等6项违法，被罚228.3万元 - 移动支付网",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "金华银行统一收单系统国产化改造项目成交结果公告 - 移动支付网",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "乘客反映上海地铁计次票无法激活、系统卡顿，官方：需银联卡在有效期内 - Sohu",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "涉违反收单业务管理规定等6项违法行为，贵阳银行被警告并罚款228.3万元 - 同花顺财经",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "“小票根”撬动“大经济”，银联助力解锁“电影+”消费新生态 - 手机新浪网",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Sun, 29 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "政银联动为“智改数转”注入金融活水 交通银行江苏省分行“制造业Token贷”在宁发布 - 新浪财经",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "古根海姆以中性评级启动对Visa(维萨）股票的覆盖 提供者 Investing.com - 英为财情 Investing.com",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "币安将直接与万事达合作发卡，支持美元余额消费 - TradingView",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Sun, 29 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Otto Chan 管理层简介 - Mastercard",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "防骗反诈共筑平安｜警银联动共筑金融安全防线|邢台市|银行|民警|中国人民银行|中国农业银行_新浪新闻 - 新浪财经_金融信息服务商",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Sun, 29 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "From card issuance to acceptance, Visa launches Phase 2 testing of agentic payments in the Asia-Pacific region. - 富途牛牛",
+        "reason": "范围门不过：AI 能力、代理商务或工具接口，未改变卡体、令牌与受理机制（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Visa 重构 AI Agent 支付体系：银行卡验证身份，稳定币负责结算 - 深潮TechFlow",
+        "reason": "范围门不过：AI 能力、代理商务或工具接口，未改变卡体、令牌与受理机制（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "银联国际与毛里求斯国民银行合作发行银联白金卡 - 电商派",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "老人执意取全部存款投“高息项目” 警银联动紧急劝阻 守住16万元养老钱 - 凤凰网",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Sun, 29 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "新西兰BNZ推出新版银行卡 有效期从三年延至六年 加盲文和缺口 - SKYKIWI",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "转数快与银联互联料下月中推 首批9银行参与 汇丰无份原因曝光 - 香港01",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Hana Bank将推G-DRAGON参与设计的“Nara Sarang Card G-DRAGON Edition” - 디지털투데이",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Tue, 01 Dec 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "沦UberEats外送员 万事达卡前副总裁下场曝光 - 万维读者网",
+        "reason": "范围门或动作门不过：标的不落在发卡、收单、令牌化或卡组织规则环节，或缺可核的具体物与首次变化（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "V 股票价格预测：Visa在关键移动平均线之上，分析师态度变得更加乐观 - blockchain.news",
+        "reason": "范围门不过：稳定币发行、加密资产或区块链项目，不在支付凭证载体与卡栈环节（源标 Mon, 30 Nov 2026）",
+        "industry": "banking"
+      },
+      {
+        "title": "Ульяновские супермаркеты и рестораны могут подключить эквайринг 1,4% в ПСБ",
+        "reason": "范围门与动作门不过：地方银行收单费率促销，无卡体、终端或令牌机制变化，属资费促销",
+        "industry": "banking"
+      },
+      {
+        "title": "Курские предприниматели могут пользоваться эквайрингом за 27 рублей",
+        "reason": "范围门与动作门不过：收单月费促销，无形态或机制变化",
+        "industry": "banking"
+      },
+      {
+        "title": "АТБ объявил о старте акции Кешбэк по эквайрингу",
+        "reason": "动作门不过：商户返现促销活动，无七类动作",
+        "industry": "banking"
+      },
+      {
+        "title": "Banorte 银行卡费率可能推高油价 / 福利卡激活指南等西语噪声",
+        "reason": "范围门不过： prepaid card 使用策略讨论与卡片挂失激活指南，非发卡收单机制变化；拉美方向本窗口无合格硬稿",
+        "industry": "banking"
+      },
+      {
+        "title": "Lenovo Watch Sport 2 上架，支持 eSIM 一号双终端独立通话",
+        "reason": "动作门不过：11-30 消费级手表上架，eSIM 一号双终端独立通话是既有能力，无新载体形态、RSP/profile 机制或鉴权变化，正文参数集中在屏幕、定位与续航，不构成立项节点。",
+        "industry": "telecom"
+      },
+      {
+        "title": "联想推出 Lenovo Watch Sport 2 智能手表，1199 元",
+        "reason": "与上一行同一款手表的中文换源报道，动作门同样不过：常规消费终端发布，eSIM 一号双终端为既有能力延伸。",
+        "industry": "telecom"
+      },
+      {
+        "title": "联想Watch Sport 2上架 支持eSIM独立通话与短信",
+        "reason": "Lenovo Watch Sport 2 第三次换源报道，内容相同，动作门不过；同一事件只记一次有效判据。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Uklon 与 Kyivstar 推出 Uklon Connect，乘车攒流量送 eSIM",
+        "reason": "范围门与动作门不过：打车 App 内嵌的套餐型 MVNO 产品，25 格里夫纳买 eSIM+28 天流量、按单程返流量，本质是渠道合作与资费促销，eSIM 仅在 App 内激活，无载体/RSP/鉴权机制变化。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Smart partners with Meta for WhatsApp eSIM initiative",
+        "reason": "范围门不过：Meta 旅行 eSIM 计划的应用内销售渠道合作，明确无上线时间表，且不改变 eSIM 载体、profile 下载或鉴权机制；此前多日已按渠道/资费口径拦下。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Philippine tourists can now buy an eSIM through WhatsApp",
+        "reason": "与上一条 Smart×Meta WhatsApp eSIM 同为应用内购买旅行 eSIM 的换源报道，渠道/资费促销，范围门不过。",
+        "industry": "telecom"
+      },
+      {
+        "title": "International visitors can use in-app WhatsApp eSIMs under Smart-Meta deal",
+        "reason": "Smart×Meta 应用内旅行 eSIM 的第三方转载，渠道/资费促销，范围门不过；无新机制、无具名上线日。",
+        "industry": "telecom"
+      },
+      {
+        "title": "SIM-binding rules can disrupt messaging for crores, industry warns",
+        "reason": "duplicate-of-2026-11-17-telecom-01：印度 DoT 消息应用 SIM 绑定规则的行业反弹，规则本身出自 2025-11-28 指令，本次只是 IAMAI/CUTS 等联名建议风险分级，无新规文本或机制变化。",
+        "industry": "telecom"
+      },
+      {
+        "title": "WhatsApp, Telegram 等应用 2027 年 1 月 1 日起无 SIM 不工作",
+        "reason": "duplicate-of-2026-11-17-telecom-01：同一 DoT SIM 绑定指令的解释性复盘，合规截止 12-31、生效 01-01-2027 均为既有安排，无首次或变化。",
+        "industry": "telecom"
+      },
+      {
+        "title": "India set to enforce SIM-binding for messaging apps from 2027",
+        "reason": "duplicate-of-2026-11-17-telecom-01：DoT SIM 绑定规则的又一篇换源解释稿，规则发布于 2025-11-28，动作门不过。",
+        "industry": "telecom"
+      },
+      {
+        "title": "SIM-binding takes effect on Jan 1, 2027: What changes for WhatsApp, Telegram users",
+        "reason": "duplicate-of-2026-11-17-telecom-01：同一 SIM 绑定生效日的换源解读，无新规或新机制。",
+        "industry": "telecom"
+      },
+      {
+        "title": "From Jan 1, WhatsApp, Telegram won't work without SIM cards",
+        "reason": "duplicate-of-2026-11-17-telecom-01：DoT SIM 绑定指令的英文换源稿，属旧规则的生效日执行，非首次或变化。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Italy's digital wallet made available to citizens",
+        "reason": "duplicate-of-2026-11-24-identity-01：同为 IT-Wallet 11 月 23 日起通过 IO 应用向全民开放、数字驾照可作身份证件，12-01 稿为换源重发",
+        "industry": "identity"
+      },
+      {
+        "title": "探访吉林机场公安智慧警务站：22 项高频业务就近办",
+        "reason": "范围门与动作门不过：综合警务站含临时乘机证明、车驾管与涉外服务，主体是便民服务窗口而非三类凭证的签发核验终端；无承建方与金额，属既成服务报道",
+        "industry": "identity"
+      },
+      {
+        "title": "Uzbekistan to introduce annual award and ID card for compatriots living abroad",
+        "reason": "动作门不过：总统 12-01 表态，Vatandosh 证件卡早在 2024 年 PQ-397 号决议已提出，无签发时间、载体参数或承建方",
+        "industry": "identity"
+      },
+      {
+        "title": "Australia opens its government digital ID system to businesses and private providers",
+        "reason": "duplicate-of-2026-11-11-identity-05：同为澳大利亚政府数字身份系统 12 月 1 日向企业与私营提供商开放、企业按笔付费、高风险服务不接私营商，12-01 稿为换源重发",
+        "industry": "identity"
+      },
+      {
+        "title": "Accenture 再拿 ATO 数字身份合同",
+        "reason": "duplicate-of-2026-11-11-identity-04：A$36.2M 续签同一合同，本文只是背景链接",
+        "industry": "identity"
+      },
+      {
+        "title": "Indonesia: Digital Identity Integration Simplifying Passport Applications",
+        "reason": "duplicate-of-2026-11-30-identity-01：PASPORINGKAS 接入 Dukcapil 事件，换信源重发",
+        "industry": "identity"
+      },
+      {
+        "title": "Tanzania unveils next-generation national eID and NIDA wallet",
+        "reason": "duplicate-of-2026-11-20-identity-03：同一 EMPTECH 制卡线与 NIDA 钱包，换源",
+        "industry": "identity"
+      },
+      {
+        "title": "Sweden's state e-ID opens for applications with few services connected",
+        "reason": "duplicate-of-2026-11-08-identity-01：SverigeID 12 月 1 日起受理，换源",
+        "industry": "identity"
+      },
+      {
+        "title": "Wultra-led consortium wins Czech government contract for EU digital identity wallet",
+        "reason": "duplicate-of-2026-11-25-identity-01：捷克 Valetka 特许权授标，换源",
+        "industry": "identity"
+      },
+      {
+        "title": "iProov Secures Up to £45M Deal for UK Government ID Checks",
+        "reason": "duplicate-of-2026-11-27-identity-01：GOV.UK One Login £45M 授标，换源",
+        "industry": "identity"
+      },
+      {
+        "title": "Equifax wins £5.2m Gov UK One Login fraud checks contract",
+        "reason": "duplicate-of-2026-11-27-identity-02：同一 GDS 授标，换源",
+        "industry": "identity"
+      },
+      {
+        "title": "China Issues Rules for Blockchain-Based Digital Identity, Effective March 2027",
+        "reason": "duplicate-of-2026-11-28-identity-02：十一部门分布式数字身份互通互认规定，英文换源",
+        "industry": "identity"
+      },
+      {
+        "title": "Nigeria Commences Construction of $70m Passport Manufacturing Plant",
+        "reason": "duplicate-of-2026-11-22-identity-01：阿布贾 7000 万美元护照厂奠基，换源",
+        "industry": "identity"
+      },
+      {
+        "title": "EU digital travel app coverage (travel industry repost)",
+        "reason": "duplicate-of-2026-12-02-identity-03：同一 12-01 临时协议，已用欧盟理事会一手写稿，此为换源",
+        "industry": "identity"
+      },
+      {
+        "title": "EU digital travel app coverage (analysis repost)",
+        "reason": "duplicate-of-2026-12-02-identity-03：同一临时协议换源",
+        "industry": "identity"
+      },
+      {
+        "title": "UK Opens Fourth Supplier Round for Passport Contract Worth Up to £575 Million",
+        "reason": "动作门不过：只是第四轮前期市场参与公告，采购预计 2027 年初才启动、招标公告定于 2027-01-18，非授标，现合同仍由 Thales 持有",
+        "industry": "identity"
+      },
+      {
+        "title": "ONEPROOF coverage repost",
+        "reason": "duplicate-of-2026-12-02-identity-02：同一产品发布，已用一手通稿全文写稿",
+        "industry": "identity"
+      },
+      {
+        "title": "North Carolina Delays NC Wallet Mobile ID Launch to Spring 2027",
+        "reason": "动作门不过：上线延期，非首次落地或形态变化；NC Wallet 的具体技术参数已在此前报道中出现",
+        "industry": "identity"
+      },
+      {
+        "title": "South Korea Approves Alternatives to Face Scans for Mobile Phone Activation",
+        "reason": "范围门不过：手机激活环节的实名核验，属电信 SIM 实名链路，非护照、身份证或 mDL 凭证形态",
+        "industry": "identity"
+      },
+      {
+        "title": "Met Police Awards Bedroq £263,000 Contract for Live Facial Recognition Cameras",
+        "reason": "范围门不过：执法实时人脸识别监控，非三类公民凭证的签发或核验",
+        "industry": "identity"
+      },
+      {
+        "title": "Bunnings to Roll Out Facial Recognition Across Most Australian Stores From February",
+        "reason": "范围门不过：零售门店防损监控，非证件核验链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Visa Completes $2.4 Billion Acquisition of BioCatch",
+        "reason": "范围门不过：行为生物识别反欺诈软件，服务支付风控，标的非证件链路供应商，归 banking",
+        "industry": "identity"
+      },
+      {
+        "title": "Bahrain parliament backs private role in delivering digital ID services",
+        "reason": "动作门不过：Shura Council 11-29 通过的是授权框架法案，允许内阁批准后委托私营机构，尚无承办方、金额或落地时间表",
+        "industry": "identity"
+      },
+      {
+        "title": "保加利亚议会一读通过欧洲数字身份钱包法案",
+        "reason": "动作门不过：仅议会一读，钱包分阶段铺排到 2027 年 1 至 3 月，无承建方与版本参数",
+        "industry": "identity"
+      },
+      {
+        "title": "Starting December 1, new rules for issuing passports and ID cards come into effect in Latvia",
+        "reason": "动作门不过：换发情形扩展属行政流程，远程电子签名属信任服务变更；eID 卡载体与核验机制未变，昨日已按同因处理同源规则",
+        "industry": "identity"
+      },
+      {
+        "title": "Cyprus Biometric Identity Cards: New Rules on Parents' Details and Free Replacement",
+        "reason": "动作门不过：11-25 生效的字段可选与免费换发属行政流程，卡片载体与核验机制未变化",
+        "industry": "identity"
+      },
+      {
+        "title": "新版公务护照制证设备激光器备件单一来源采购结果公示",
+        "reason": "动作门不过：24.5 万元激光器备件属设备耗材替换，无制证工艺或证件形态变化",
+        "industry": "identity"
+      },
+      {
+        "title": "杨凌示范区公安局自助拍照受理一体机采购项目成交公告",
+        "reason": "动作门偏弱：9.5 万元采购 1 套自助拍照受理一体机，公告未给出型号、证件类型或功能参数，与已发布的县级自助拍照终端同类且无形态变化，暂不收",
+        "industry": "identity"
+      },
+      {
+        "title": "宣城市公安局三警合一窗口一体化终端采购项目询价结果公示",
+        "reason": "动作门不过：仅公布中标单位，无金额、标的型号与证件受理机制说明，具体物不足",
+        "industry": "identity"
+      },
+      {
+        "title": "浙江公安厅居民身份证制作中心 UPS 蓄电池组购置合同",
+        "reason": "范围门不过：UPS 蓄电池属机房配套供电，非证件载体、签发或核验设备",
+        "industry": "identity"
+      },
+      {
+        "title": "山西安泽县公安局智慧自助车管所项目结果公告",
+        "reason": "范围门不过：95.27 万元主体为驾驶人考试与车驾管终端，身份证识别系统仅为配套，非三类凭证载体形态变化",
+        "industry": "identity"
+      },
+      {
+        "title": "山西省公安厅监察勤务局移动警务终端采购结果",
+        "reason": "范围门不过：华为 Mate 70 Pro 警务通信终端与 eSE 授权服务，属执法通信，非证件核验终端",
+        "industry": "identity"
+      },
+      {
+        "title": "National ID PPP enters comparative challenge phase; 28 firms join pre-bid",
+        "reason": "动作门不过：11-09 投标前会议，PDNI 项目仍在比较挑战阶段，截止 2027-01-11，未授标",
+        "industry": "identity"
+      },
+      {
+        "title": "Govt rules out Datasonic takeover despite MyKad and passport role",
+        "reason": "时效门与动作门不过：政府明确不收购，事件在 8 月，且无控制权易手",
+        "industry": "identity"
+      },
+      {
+        "title": "Ethiopia New Passport & ID Factory Nears Completion",
+        "reason": "时效门不过：文中完成时间写作 2026 年初且未给发布日期，事件时间无法核定在 72 小时窗口内",
+        "industry": "identity"
+      },
+      {
+        "title": "Facial Recognition to Streamline Boarding in Six Thai Airports",
+        "reason": "时效门与范围门不过：原文无发布日期，事件为年内分阶段上线；替代的是登机牌而非护照或身份证核验",
+        "industry": "identity"
+      },
+      {
+        "title": "UK facility closure signals shift or certification do-over for Idex Biometrics",
+        "reason": "范围门与时效门不过：涉及支付卡 EMVCo 认证，非三类公民凭证；工厂关闭在 10 月公告",
+        "industry": "identity"
+      },
+      {
+        "title": "National ID Linked Credit Card Initiative Targets 50 Lenders in Nigeria",
+        "reason": "范围门不过：NIN 用于信贷申请核验，属依赖方接入与支付信贷链路，无证件形态变化，亦无已签约的 50 家机构名单",
+        "industry": "identity"
+      },
+      {
+        "title": "Surge in Digital Life Certificates: Face Authentication Hits New High",
+        "reason": "动作门不过：1490 万份人脸认证生存证明是累计数据盘点，标的是养老金领取资格而非三类凭证",
+        "industry": "identity"
+      },
+      {
+        "title": "Maldives Opens Airport E-Gates to Foreigners",
+        "reason": "duplicate-of-2026-11-25-identity-03：维拉纳机场 35 台闸机向 46 国外籍电子护照开放，换源",
+        "industry": "identity"
+      },
+      {
+        "title": "Thailand Clarifies E-Gate Rules for First-Time Arrivals",
+        "reason": "时效门不过：对应 2026 年 9 月素万那普到达闸机扩至 33 国的旧事件，本文为规则解读",
+        "industry": "identity"
+      },
+      {
+        "title": "Neurotechnology to Rebuild Lithuanian Police Fingerprint Register on MegaMatcher",
+        "reason": "范围门不过：执法指纹登记库，非三类公民凭证的签发或核验",
+        "industry": "identity"
+      },
+      {
+        "title": "FG to enforce NIN-linked vPASS verification from January 1",
+        "reason": "时效门不过：vPASS 系统 11 月 16 日在拉各斯发布，事件已超 72 小时窗口；1 月 1 日为既定的国内航班强制执行日",
+        "industry": "identity"
+      },
+      {
+        "title": "Ghana Card 数字钱包与二维码核验指南",
+        "reason": "范围门与时效门不过：科普指南，NIA 官方数字钱包尚未启用，二维码核验源自既有 LI 2523 规定，非新事件",
+        "industry": "identity"
+      },
+      {
+        "title": "西安市民政局老年优待证办理中标公告",
+        "reason": "范围门不过：老年优待证非护照、身份证或 mDL 三类凭证；标的为制证耗材与软件维保，无形态变化",
+        "industry": "identity"
+      },
+      {
+        "title": "DSE 直印式证卡打印机上市",
+        "reason": "范围门不过：通用证卡打印机商业广告，面向人像卡与门禁卡，非三类公民凭证签发设备",
+        "industry": "identity"
+      },
+      {
+        "title": "Finnish Police introduces a digital identity document",
+        "reason": "无法核对：原文跳转登录墙，无法确认发布日期与事件细节，按不可核实处理",
+        "industry": "identity"
+      }
+    ],
+    "failedSources": [],
+    "costUsd": 0,
+    "migrated": false
+  },
+  {
     "date": "2026-12-01",
     "startedAt": "2026-11-30T18:49:45+00:00",
     "durationMs": 5256684,

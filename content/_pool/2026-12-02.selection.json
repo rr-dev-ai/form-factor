@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-01T20:15:27.804Z",
+  "selected": [
+    {
+      "industry": "identity",
+      "slug": "oneproof-mdl-reader-auth-pki-rical",
+      "score": 0.74,
+      "reason": "region-floor",
+      "region": "north-america",
+      "sourceDate": "2026-12-02"
+    },
+    {
+      "industry": "identity",
+      "slug": "datasonic-shah-alam-secure-document-plant",
+      "score": 0.78,
+      "reason": "region-floor",
+      "region": "apac",
+      "sourceDate": "2026-12-02"
+    },
+    {
+      "industry": "identity",
+      "slug": "eu-digital-travel-app-provisional-agreement",
+      "score": 0.66,
+      "reason": "industry-floor",
+      "region": "global",
+      "sourceDate": "2026-12-02"
+    },
+    {
+      "industry": "identity",
+      "slug": "malaysia-myniise-qr-clearance-ports",
+      "score": 0.56,
+      "reason": "fill",
+      "region": "apac",
+      "sourceDate": "2026-12-02"
+    },
+    {
+      "industry": "banking",
+      "slug": "rain-acquires-dipocket-euro-pound-issuing",
+      "score": 0.6,
+      "reason": "manual",
+      "region": "europe",
+      "sourceDate": "2026-12-02"
+    },
+    {
+      "industry": "banking",
+      "slug": "unionpay-chamsswitch-nigeria-ecommerce-acceptance",
+      "score": 0.55,
+      "reason": "manual",
+      "region": "africa",
+      "sourceDate": "2026-12-02"
+    },
+    {
+      "industry": "banking",
+      "slug": "visa-dps-credit-arvest-bank-north-america",
+      "score": 0.6,
+      "reason": "manual",
+      "region": "north-america",
+      "sourceDate": "2026-12-02"
+    },
+    {
+      "industry": "banking",
+      "slug": "block-earner-visa-principal-membership-credit-issuing",
+      "score": 0.55,
+      "reason": "manual",
+      "region": "apac",
+      "sourceDate": "2026-12-02"
+    }
+  ],
+  "alternates": [],
+  "expired": [],
+  "gaps": [
+    {
+      "region": "cis",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "mena",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "latam",
+      "note": "池内 0 条"
+    }
+  ],
+  "unaccounted": [],
+  "conflicts": [
+    {
+      "kind": "undated",
+      "detail": "banking/rain-acquires-dipocket-euro-pound-issuing 的 sources 缺 publishedAt；原文 Wisevoter 标 Updated on Dec. 1, 2026、Timeline 记 December 1, 2026，补 2026-12-01T00:00:00+01:00 后 manual 调入（填 europe）",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/block-earner-visa-principal-membership-credit-issuing 的 sources 缺 publishedAt；稿内三语正文载 11 月 30 日公告，在 72h 窗内，补 2026-11-30T00:00:00+11:00 后 manual 调入",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/visa-dps-credit-arvest-bank-north-america 的 sources 缺 publishedAt；稿内三语正文载 Visa 12 月 1 日公告，在 72h 窗内，补 2026-12-01T00:00:00+00:00 后 manual 调入",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/unionpay-chamsswitch-nigeria-ecommerce-acceptance 的 sources 缺 publishedAt；原文 The Paypers 标 01 Dec 2026，补 2026-12-01T00:00:00+01:00 后 manual 调入（填 africa）",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/euronet-upgrade-onecard-corecard-issuing 的 sources 缺 publishedAt；稿内三语正文载 11 月 30 日公告、事件在窗内，但 banking 已补至 4 条且本区 north-america 已有入选，不调入",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/zwipe-branded-mastercard-prepaid-restaurant-wallet 的 sources 缺 publishedAt；稿内三语正文载 12 月 1 日公告、事件在窗内，但置信度 0.45 且 north-america 已有入选，不调入",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/fime-eval-flow-emv-l2-kernel-testing 的 sources 缺 publishedAt；原文 Finextra 显示 6 hours 前发布、事件在窗内，europe 已由 rain 保底，banking 已达 4 条，不调入",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/caixabank-cards-back-to-parent-bpi-spinoff 的 sources 缺 publishedAt；稿内三语正文载 12 月 1 日公告，但属集团内部重组、不改变控股权，动作门不过，不调入",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/bank-of-beijing-3rd-gen-social-security-card-personalization-award 的 sources 缺 publishedAt；11-30 终审已核公告 11-27，早于 72h 窗口下界，不调入",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/basis-card-waitlist-same-asset-cashback 的 sources 缺 publishedAt；11-29/11-30 终审已判等待名单登记非产品化且超窗，不调入",
+      "resolved": true
+    }
+  ]
+}
