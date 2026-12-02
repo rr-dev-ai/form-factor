@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-03",
+  "industry": "banking",
+  "startedAt": "2026-12-03T02:31:27+08:00",
+  "drafts": [],
+  "rejected": [
+    {
+      "title": "主候选源 raw 抓取时刻不达标（整批取材停止）",
+      "url": "content/_raw/2026-12-03.json",
+      "reason": "fetchedAt 2026-12-02T13:16:45Z 换算 Asia/Shanghai 为 2026-12-02 21:16，早于今天 12-03 00:00，命中 prompt 第 1 步『换算后早于今天 00:00 就停止并写一个空池』硬规则；该批为 catchUp 补抓（前两夜抓取缺失）、windowHours=120，超出 72 小时时效门，不拿它冒充今晨主候选。"
+    },
+    {
+      "title": "Visa 在巴西新增 Infinite II 卡档，月入门槛 9 万雷亚尔",
+      "url": "https://exame.com/invest/mercados/depois-das-salas-vip-visa-aposta-em-wellness-e-luxo-silencioso-na-altissima-renda/",
+      "reason": "补位池唯一 banking 候选，gateNote 自标可能被刷、默认按刷处理；原文只改权益与收入分档（Infinite/Infinite II/Private 三档、Six/Bodytech 健身、180+ 餐厅、50 万美元医疗险），无卡体/令牌/受理机制变化，无发卡行与发行规模，按既有档位+权益包（World Legend 判据）在动作门拦；且来源于不新鲜抓取批次。"
+    }
+  ],
+  "stats": {
+    "candidates": 1,
+    "written": 0,
+    "skippedByDedup": 0
+  }
+}

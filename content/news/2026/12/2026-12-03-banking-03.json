@@ -1,0 +1,85 @@
+{
+  "id": "2026-12-02-banking-07",
+  "slug": "fime-eval-flow-emv-l2-kernel-testing",
+  "industry": "banking",
+  "region": "europe",
+  "regions": [],
+  "tags": [
+    "acquiring",
+    "scheme-rules"
+  ],
+  "status": "published",
+  "publishedAt": "2026-12-03T04:19:39+08:00",
+  "ingestedAt": "2026-12-02T02:41:55+08:00",
+  "originalLang": "en",
+  "sources": [
+    {
+      "name": "Finextra",
+      "url": "https://www.finextra.com/pressarticle/111811/fime-launches-payments-testing-tech",
+      "lang": "en",
+      "publishedAt": "2026-12-01T00:00:00+00:00"
+    }
+  ],
+  "title": {
+    "zh": "Fime 推出可进 CI/CD 的 EMV L2 内核自动测试",
+    "en": "Fime launches automated EMV L2 kernel testing for CI/CD",
+    "es": "Fime lanza pruebas automáticas de kernel EMV L2 para CI/CD"
+  },
+  "summary": {
+    "zh": "支付测试公司 Fime 12 月 1 日发布 Eval+ Flow，把 EMV Level 2 内核测试做成可直接嵌入持续集成与持续交付流程的自动化方案。它支持接触式与非接内核、国际与本地卡组织，并采用 EMVCo 新推出的 Common Automation Interface。内核方案商 Amadis 已把它接进 Agnos 开发环境。",
+    "en": "Payment testing firm Fime released on 1 December Eval+ Flow, an automated Level 2 kernel testing solution designed to plug directly into continuous integration and delivery pipelines. It covers contact and contactless kernels across international and domestic schemes and uses EMVCo's new Common Automation Interface. Kernel provider Amadis has integrated it into its Agnos development environment.",
+    "es": "La empresa de pruebas de pago Fime lanzó el 1 de diciembre Eval+ Flow, una solución automatizada de pruebas de kernel de Nivel 2 diseñada para integrarse en flujos de integración y entrega continuas. Cubre kernels contactless y de contacto de esquemas internacionales y locales y usa la nueva Common Automation Interface de EMVCo. El proveedor de kernels Amadis ya la integró en su entorno de desarrollo Agnos."
+  },
+  "body": [
+    {
+      "kind": "h",
+      "text": {
+        "zh": "把内核认证测试前移到开发流程",
+        "en": "Kernel certification testing moves into development",
+        "es": "Las pruebas de certificación pasan al desarrollo"
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "Fime 12 月 1 日发布 Eval+ Flow，建立在既有 Eval+ 测试平台之上，由 Fime Test Factory 提供云端测试套件。公告称这是首个 fully automated turnkey 的 Level 2 内核测试方案，可直接进入 CI/CD 流程，支持把测试左移、自动回归，并持续评估认证准备情况。它覆盖接触式和非接支付内核、国际与本地卡组织，并提供针对具体卡组织的测试逻辑。",
+        "en": "Fime released Eval+ Flow on 1 December, built on its existing Eval+ test platform and powered by cloud test suites from Fime Test Factory. The company calls it the first fully automated turnkey Level 2 kernel testing solution designed to plug into CI/CD pipelines, bringing shift-left and continuous testing, automated regression and continuous assessment of certification readiness. It supports contact and contactless kernels across international and domestic schemes with scheme-specific test logic.",
+        "es": "Fime lanzó el 1 de diciembre Eval+ Flow, basado en su plataforma de pruebas Eval+ y con suites en la nube de Fime Test Factory. La empresa lo presenta como la primera solución integral totalmente automatizada de pruebas de kernel de Nivel 2 para flujos CI/CD, con pruebas tempranas y continuas, regresión automatizada y evaluación continua de la preparación para certificación. Cubre kernels de contacto y contactless de esquemas internacionales y locales con lógica de prueba específica por esquema."
+      }
+    },
+    {
+      "kind": "h",
+      "text": {
+        "zh": "EMVCo 的新接口让测试可编排",
+        "en": "An EMVCo interface makes testing orchestratable",
+        "es": "Una interfaz de EMVCo permite orquestar las pruebas"
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "Fime 在公告中引用 EMVCo 于 2026 年 11 月 10 日在温哥华技术会议确认的 Common Automation Interface。Eval+ Flow 用 API 驱动的自动化把这套接口接进开发流水线，还提供可选的终端型式批准测试自动化。Fime 称内核方案商 Amadis 已把 Eval+ Flow 集成到其 Agnos 内核开发环境，用于持续验证。",
+        "en": "Fime cites the Common Automation Interface that EMVCo confirmed at its technical meeting in Vancouver on 10 November 2026. Eval+ Flow uses API-driven automation to bring that interface into development pipelines and offers optional automation of terminal type approval testing. Fime says kernel provider Amadis has integrated Eval+ Flow into its Agnos kernel development environment for continuous validation.",
+        "es": "Fime cita la Common Automation Interface que EMVCo confirmó en su reunión técnica de Vancouver el 10 de noviembre de 2026. Eval+ Flow usa automatización basada en API para llevar esa interfaz a las canalizaciones de desarrollo y ofrece automatización opcional de pruebas de aprobación de tipo de terminal. Fime afirma que el proveedor de kernels Amadis integró Eval+ Flow en su entorno Agnos para validación continua."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "这条发布针对的是终端厂商、SoftPOS 厂商、商户和支付受理方案商，公告未列出支持的具体卡组织名单、测试套件数量或价格，也未给出客户采用的规模。“首个”为 Fime 在发布稿中的自称，Finextra 标注该内容为外部作者提供、未经编辑核实。",
+        "en": "The release targets terminal vendors, SoftPOS vendors, merchants and payment acceptance providers. It does not list the specific schemes supported, the number of test suites or pricing, and gives no scale of customer adoption. The first-of-its-kind claim is Fime's own in the release; Finextra labels the content as supplied by an external author without editorial verification.",
+        "es": "El comunicado se dirige a fabricantes de terminales, proveedores de SoftPOS, comercios y proveedores de soluciones de aceptación. No enumera los esquemas admitidos, el número de suites de prueba ni precios, y no da escala de adopción. La afirmación de ser el primero es de Fime; Finextra etiqueta el contenido como aportado por un autor externo sin verificación editorial."
+      }
+    }
+  ],
+  "whyItMatters": {
+    "zh": "对终端和 SoftPOS 厂商而言，这条把 EMV L2 内核认证从交付前的一次性送检前移到日常开发：每次改动都能跑回归并看到认证准备状态，内核版本的迭代速度不再被测试排期卡住。技术上，关键是 EMVCo 的 Common Automation Interface 让不同测试工具可被同一流水线编排，接触式与非接内核共用一个自动化层。商业上，Fime 把一次性测试服务转成持续订阅式的云端套件，Amadis 这类内核方案商先接入。但支持哪些卡组织、套件数量和价格都没公布，“首个”也是发布方自述，实际覆盖面仍要核对。",
+    "en": "For terminal and SoftPOS vendors, the product moves EMV L2 kernel certification from a one-off submission before delivery into day-to-day development: each change can run regression and show certification readiness, so kernel iteration is no longer gated by testing schedules. Technically, EMVCo's Common Automation Interface is what lets different test tools be orchestrated by one pipeline, with contact and contactless kernels sharing an automation layer. Commercially, Fime turns one-off testing services into continuous cloud suites, with kernel providers such as Amadis integrating first. Supported schemes, suite counts and pricing are unpublished, and the first-of-its-kind claim is the vendor's own, so actual coverage needs checking.",
+    "es": "Para fabricantes de terminales y SoftPOS, el producto traslada la certificación de kernel EMV L2 de un envío único antes de la entrega al desarrollo diario: cada cambio puede ejecutar regresiones y mostrar la preparación para certificación, de modo que la iteración del kernel ya no depende de calendarios de pruebas. En lo técnico, la Common Automation Interface de EMVCo permite que distintas herramientas sean orquestadas por una sola canalización, con kernels de contacto y contactless compartiendo una capa de automatización. En lo comercial, Fime convierte pruebas puntuales en suites continuas en la nube, con proveedores de kernels como Amadis integrando primero. No se publican esquemas admitidos, número de suites ni precios, y la afirmación de ser el primero es del proveedor, así que la cobertura real debe verificarse."
+  },
+  "confidence": 0.5,
+  "ai": {
+    "model": "claude-opus-6",
+    "promptVersion": "2026-12-02-banking-v1"
+  }
+}

@@ -1,5 +1,265 @@
 [
   {
+    "date": "2026-12-03",
+    "startedAt": "2026-12-03T02:31:27+08:00",
+    "durationMs": 5045141,
+    "fetched": 184,
+    "afterDedup": 36,
+    "passed": 5,
+    "published": 5,
+    "industries": {
+      "banking": {
+        "fetched": 81,
+        "afterDedup": 1,
+        "passed": 3,
+        "published": 3
+      },
+      "telecom": {
+        "fetched": 138,
+        "afterDedup": 15,
+        "passed": 1,
+        "published": 1
+      },
+      "identity": {
+        "fetched": 52,
+        "afterDedup": 20,
+        "passed": 1,
+        "published": 1
+      }
+    },
+    "regions": [
+      "europe",
+      "north-america",
+      "latam"
+    ],
+    "missing": [
+      "apac",
+      "cis",
+      "mena",
+      "africa"
+    ],
+    "candidates": 0,
+    "pooled": 0,
+    "fallback": false,
+    "conflicts": [
+      {
+        "kind": "undated",
+        "detail": "banking/euronet-upgrade-onecard-corecard-issuing：原文 Euronet 新闻室标 LEAWOOD, Kan., Nov. 30, 2026，补 2026-11-30T09:00:00-05:00 后 manual 调入",
+        "resolved": true
+      },
+      {
+        "kind": "undated",
+        "detail": "banking/zwipe-branded-mastercard-prepaid-restaurant-wallet：PR Newswire 标 Dec 01, 2026, 08:44 ET，补 2026-12-01T08:44:00-05:00 后 manual 调入",
+        "resolved": true
+      },
+      {
+        "kind": "undated",
+        "detail": "banking/fime-eval-flow-emv-l2-kernel-testing：Finextra 标 01 December 2026，补 2026-12-01T00:00:00+00:00 后 manual 调入",
+        "resolved": true
+      },
+      {
+        "kind": "undated",
+        "detail": "banking/caixabank-cards-back-to-parent-bpi-spinoff：按 2026-12-02 终审判据，属母行内部发卡业务重组，无控制权变化或第三方承接，动作门不过，不调入",
+        "resolved": true
+      }
+    ],
+    "supplement": {
+      "triggered": true,
+      "items": 5,
+      "sources": [
+        "apac",
+        "cis",
+        "europe",
+        "north-america"
+      ]
+    },
+    "rejected": [
+      {
+        "title": "主候选源 raw 抓取时刻不达标（整批取材停止）",
+        "reason": "fetchedAt 2026-12-02T13:16:45Z 换算 Asia/Shanghai 为 2026-12-02 21:16，早于今天 12-03 00:00，命中 prompt 第 1 步『换算后早于今天 00:00 就停止并写一个空池』硬规则；该批为 catchUp 补抓（前两夜抓取缺失）、windowHours=120，超出 72 小时时效门，不拿它冒充今晨主候选。",
+        "industry": "banking"
+      },
+      {
+        "title": "Visa 在巴西新增 Infinite II 卡档，月入门槛 9 万雷亚尔",
+        "reason": "补位池唯一 banking 候选，gateNote 自标可能被刷、默认按刷处理；原文只改权益与收入分档（Infinite/Infinite II/Private 三档、Six/Bodytech 健身、180+ 餐厅、50 万美元医疗险），无卡体/令牌/受理机制变化，无发卡行与发行规模，按既有档位+权益包（World Legend 判据）在动作门拦；且来源于不新鲜抓取批次。",
+        "industry": "banking"
+      },
+      {
+        "title": "Millicom 完成 17.14 亿美元收购 Entel Peru，拉美版图扩至 13 个市场",
+        "reason": "gateNote 标注可能被终审刷掉，按 prompt 默认按刷处理；原文仅金额 17.14 亿美元与 12-01 交割两项可核，标的客户数、监管批准节点均未提供，并购门三项至少两项虽勉强满足但缺具体规模物，补不上缺口。",
+        "industry": "telecom"
+      },
+      {
+        "title": "荷兰 Sona 上线自有核心网 GoLinko 旅行 eSIM，PortaFlow 自动下发 profile",
+        "reason": "范围门与产品化节点门均不过：本质是旅行 eSIM 零售与资费，profile 由第三方 eSIM 平台下发，原文未点名 RSP 规范版本、发包方与可核认证；原文 2026-12-01 发布。",
+        "industry": "telecom"
+      },
+      {
+        "title": "IDEMIA 与非洲运营商通过 APOCa SIM 部署节省逾 45 吨塑料",
+        "reason": "动作门不过：环保成果统计，未改变 SIM 载体形态、RSP/profile 机制或鉴权方式；原文 2026-12-01，虽有具体数字但无七类动作可贴。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Smart 与 Elveo Mobile 在菲律宾海上航线测试卫星连接",
+        "reason": "既有 D2D/卫星短信测试的换源报道，未改变鉴权链或 SIM 载体机制，无新规范版本或可核落地合同；与 11-23 同类判据一致。",
+        "industry": "telecom"
+      },
+      {
+        "title": "eSIM activation challenge predicted",
+        "reason": "动作门不过：Holafly 委托 TeleSemana 做的市场预测（2025 年 3.2 亿增至 2031 年 17 亿），无具体产品、标准版本、交易或部署节点，属观点与预测稿。",
+        "industry": "telecom"
+      },
+      {
+        "title": "ANA Global eSIM 面向赴日游客上线，可用里程积分抵扣",
+        "reason": "范围门与动作门不过：航司/旅行 eSIM 销售渠道合作与里程促销，无载体形态、RSP 规范或鉴权机制变化；原文 2026-12-02。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Government gives WhatsApp December 31 deadline for SIM binding",
+        "reason": "duplicate-of-2026-11-17-telecom-01：印度 DoT SIM 绑定指令出自 2025-11-28，本次只是 12-31 合规截止与 WhatsApp 部分合规提案被否的换源报道，无新规文本或机制变化。",
+        "industry": "telecom"
+      },
+      {
+        "title": "WhatsApp resists India's new SIM card rules, setting up another standoff with New Delhi",
+        "reason": "duplicate-of-2026-11-17-telecom-01：同一印度 SIM 绑定指令的行业反弹换源稿，规则发布于 2025-11-28，无首次或变化。",
+        "industry": "telecom"
+      },
+      {
+        "title": "India wants WhatsApp to stop working without a SIM card, Meta pushes back",
+        "reason": "duplicate-of-2026-11-17-telecom-01：印度 SIM 绑定规则的解释性复盘，12-31 截止与 2027-01-01 生效均为既有安排。",
+        "industry": "telecom"
+      },
+      {
+        "title": "SIM-binding takes effect on Jan 1, 2027: What changes for WhatsApp, Telegram users in India?",
+        "reason": "duplicate-of-2026-11-17-telecom-01：同一 SIM 绑定生效日的换源解读，无新规或新机制。",
+        "industry": "telecom"
+      },
+      {
+        "title": "SIM-binding rules: WhatsApp, Telegram to require active SIM from Jan 2027",
+        "reason": "duplicate-of-2026-11-17-telecom-01：DoT SIM 绑定指令的又一次换源解释，属旧规则执行日，动作门不过。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Telecom absorbe a Telefónica，阿根廷最大电信合并于 12-01 生效",
+        "reason": "主 raw 的 fetchedAt 换算后早于今日零点，按 prompt 第 1 步规则停用主候选池、写空池，该条未纳入本轮取材。内容本身满足并购门（12.45 亿美元、TDC/CNV 批准、12-01 交割、3860 万移动用户），仅因取材流程原因放弃，供 04:15 终审复核是否补写。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Eurobites: Deutsche Telekom completes double-deal in Poland",
+        "reason": "范围门不过：德国电信在波兰的两笔收购标的是固网与宽带电视资产，不落 SIM/eSIM 载体、签发、分发、受理任一环节；补位 R0 阶段已核原文。",
+        "industry": "telecom"
+      },
+      {
+        "title": "主候选源 raw 抓取时刻不达标（整批取材停止）",
+        "reason": "fetchedAt 2026-12-02T13:16:45Z 换算 Asia/Shanghai 为 2026-12-02 21:16，早于今天 12-03 00:00，命中 prompt 第 1 步『换算后早于今天 00:00 就停止并写一个空池』硬规则；该批为 catchUp 补抓（前两夜抓取缺失）、windowHours=120，不拿它冒充今晨主候选。当日 banking 02:31、telecom 02:55 已按同一 raw 批次同口径写空池。",
+        "industry": "identity"
+      },
+      {
+        "title": "Spain's nationwide digital ID voting debut exposes the cost of tighter verification",
+        "reason": "duplicate-of-2026-11-07-identity-02：西班牙 MiDNI 放行用于 11-29 投票，主体、决定与 QR 核验机制均已发布，本次是 12 月换源复盘稿，无新机制；且来自不新鲜抓取批次。",
+        "industry": "identity"
+      },
+      {
+        "title": "Asia-Pacific Conference 2027",
+        "reason": "会议预告，无授标/部署/标准版本/产品发布等七类动作可核，动作门不过；且来自不新鲜抓取批次。",
+        "industry": "identity"
+      },
+      {
+        "title": "How Big Brother Watch turned an age check into a social media exodus",
+        "reason": "观点评论稿，标的是社媒账号年龄核验而非护照/身份证/mDL 三类凭证，范围门不过；且来自不新鲜抓取批次。",
+        "industry": "identity"
+      },
+      {
+        "title": "IBIA urges New York City to preserve opt-in biometric authentication",
+        "reason": "行业协会倡议与表态，无落地合同、版本号或认证等级，动作门不过；且来自不新鲜抓取批次。",
+        "industry": "identity"
+      },
+      {
+        "title": "US defense of CLOUD Act puts digital ID procurement in focus",
+        "reason": "分析稿，无具体采购标的、金额、承接方或版本，动作门不过；且来自不新鲜抓取批次。",
+        "industry": "identity"
+      },
+      {
+        "title": "Abu Dhabi launches biometric Smart Corridor powered by Paravision",
+        "reason": "阿布扎比智能走廊为 2025 年起 Smart Travel 既有能力的换源复述，无首次节点、版本号或客户参数，动作门不过；同因已在 11-29/12-01 多次刷；且来自不新鲜抓取批次。",
+        "industry": "identity"
+      },
+      {
+        "title": "Data Zoo promotes IDV veteran Jon Jones to CEO",
+        "reason": "人事任命，范围门明确不收；且来自不新鲜抓取批次。",
+        "industry": "identity"
+      },
+      {
+        "title": "UK performers seek right to challenge unauthorized deepfakes of their likeness",
+        "reason": "深伪内容治理诉求，标的是肖像内容而非证件载体或活体检测机制，范围门不过；且来自不新鲜抓取批次。",
+        "industry": "identity"
+      },
+      {
+        "title": "Andorra sets 16 years as minimum age for having a social media account",
+        "reason": "社媒账号最低年龄，标的是账号而非证件载体，范围门不过；且来自不新鲜抓取批次。",
+        "industry": "identity"
+      },
+      {
+        "title": "EU ban on AI ‘nudification' apps starts to apply",
+        "reason": "AI 应用治理规则，与凭证载体/签发/核验无关，范围门明确不收；且来自不新鲜抓取批次。",
+        "industry": "identity"
+      },
+      {
+        "title": "Consultation on the draft guidelines on prohibited practices for AI systems",
+        "reason": "AI 治理指南草案征求意见，与证件链路无关，范围门明确不收；且来自不新鲜抓取批次。",
+        "industry": "identity"
+      },
+      {
+        "title": "Carteira de identidade está presente em 46,3% dos smartphones brasileiros",
+        "reason": "巴西身份证装进手机的累计渗透率盘点，无首次或变化、无签发/核验机制变更，动作门不过；且来自不新鲜抓取批次。",
+        "industry": "identity"
+      },
+      {
+        "title": "Visa conclui aquisição da BioCatch por US$ 2,4 bilhões",
+        "reason": "Visa 收购 BioCatch 属支付反欺诈与行为生物识别，标的不在身份三类凭证链路，范围门不过（归 banking 口径）；且来自不新鲜抓取批次。",
+        "industry": "identity"
+      },
+      {
+        "title": "Банки и операторы связи будут платить МВД за проверку паспортов",
+        "reason": "俄罗斯银行与运营商付费给内务部核验护照，属依赖方费用安排，无新证件载体、核验机制或规范版本，动作门不过；且来自不新鲜抓取批次。",
+        "industry": "identity"
+      },
+      {
+        "title": "Questions surrounding Ghana Standards Authority’s flow measurement laboratory",
+        "reason": "流量计量实验室，与证件链路无关，范围门不收；且来自不新鲜抓取批次。",
+        "industry": "identity"
+      },
+      {
+        "title": "Bolgatanga records 232 new HIV cases in 10 months",
+        "reason": "公共卫生统计，与证件链路无关，范围门不收；且来自不新鲜抓取批次。",
+        "industry": "identity"
+      },
+      {
+        "title": "Alternative dispute resolution reduces court backlog by over 41,000 cases",
+        "reason": "司法案件积压统计，与证件链路无关，范围门不收；且来自不新鲜抓取批次。",
+        "industry": "identity"
+      },
+      {
+        "title": "eCitizen Data Leak Threatens Privacy of 32 Million Kenyans",
+        "reason": "数据泄露事件，范围门明确不收（同因已在 11-29/12-01 多次刷）；且事件 11-28、来自不新鲜抓取批次。",
+        "industry": "identity"
+      },
+      {
+        "title": "Sparkassen 与 Google 在德国上线钱包年龄核验凭证",
+        "reason": "补位池候选，gateNote 自标可能被终审刷掉、默认按刷处理；凭证由银行签发而非政府证件，年龄核验入口属分发渠道，无签发侧或核验侧机制变化；页面未给发布时刻，时效不可核；且来自不新鲜抓取批次。",
+        "industry": "identity"
+      },
+      {
+        "title": "巴西参议院委员会通过出生时采集母婴生物特征法案",
+        "reason": "补位池候选 actionType 为『无』，仅委员会表决日与采集物两项可核，法案未成法、无生效日、无预算与执行主体，动作门不过；且来自不新鲜抓取批次。",
+        "industry": "identity"
+      }
+    ],
+    "failedSources": [],
+    "costUsd": 0,
+    "migrated": false
+  },
+  {
     "date": "2026-12-02",
     "startedAt": "2026-12-02T02:41:55+08:00",
     "durationMs": 5769838,

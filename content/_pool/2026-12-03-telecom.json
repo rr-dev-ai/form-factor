@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-03",
+  "industry": "telecom",
+  "startedAt": "2026-12-03T02:55:29+08:00",
+  "drafts": [],
+  "rejected": [
+    {
+      "title": "Millicom 完成 17.14 亿美元收购 Entel Peru，拉美版图扩至 13 个市场",
+      "url": "https://www.morningstar.com/news/globe-newswire/1001316445/millicom-tigo-completes-acquisition-of-entel-peru-strengthening-its-regional-footprint-across-13-markets",
+      "reason": "gateNote 标注可能被终审刷掉，按 prompt 默认按刷处理；原文仅金额 17.14 亿美元与 12-01 交割两项可核，标的客户数、监管批准节点均未提供，并购门三项至少两项虽勉强满足但缺具体规模物，补不上缺口。"
+    },
+    {
+      "title": "荷兰 Sona 上线自有核心网 GoLinko 旅行 eSIM，PortaFlow 自动下发 profile",
+      "url": "https://www.portaone.com/latest-news/sona-business-golinko-travel-esim",
+      "reason": "范围门与产品化节点门均不过：本质是旅行 eSIM 零售与资费，profile 由第三方 eSIM 平台下发，原文未点名 RSP 规范版本、发包方与可核认证；原文 2026-12-01 发布。"
+    },
+    {
+      "title": "IDEMIA 与非洲运营商通过 APOCa SIM 部署节省逾 45 吨塑料",
+      "url": "https://www.idemia.com/press-release/idemia-secure-transactions-and-african-mobile-operators-save-more-45-tonnes-plastic-through-apoca-sim-card-deployments-2026-12-01",
+      "reason": "动作门不过：环保成果统计，未改变 SIM 载体形态、RSP/profile 机制或鉴权方式；原文 2026-12-01，虽有具体数字但无七类动作可贴。"
+    },
+    {
+      "title": "Smart 与 Elveo Mobile 在菲律宾海上航线测试卫星连接",
+      "url": "https://www.telecomreviewasia.com/news/service-news/30915-smart-elveo-mobile-test-satellite-connectivity-on-philippine-maritime-route/",
+      "reason": "既有 D2D/卫星短信测试的换源报道，未改变鉴权链或 SIM 载体机制，无新规范版本或可核落地合同；与 11-23 同类判据一致。"
+    },
+    {
+      "title": "eSIM activation challenge predicted",
+      "url": "https://www.mobileworldlive.com/industry/esim-activation-challenge-predicted/",
+      "reason": "动作门不过：Holafly 委托 TeleSemana 做的市场预测（2025 年 3.2 亿增至 2031 年 17 亿），无具体产品、标准版本、交易或部署节点，属观点与预测稿。"
+    },
+    {
+      "title": "ANA Global eSIM 面向赴日游客上线，可用里程积分抵扣",
+      "url": "https://finance.yahoo.com/technology/articles/ana-global-esim-travel-connectivity-180000119.html",
+      "reason": "范围门与动作门不过：航司/旅行 eSIM 销售渠道合作与里程促销，无载体形态、RSP 规范或鉴权机制变化；原文 2026-12-02。"
+    },
+    {
+      "title": "Government gives WhatsApp December 31 deadline for SIM binding",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/government-gives-whatsapp-december-31-deadline-for-sim-binding-rejects-offer-to-apply-it-only-to-high-risk-users-says-whatsapps-own-risk-assessments-may-not-/articleshow/136371720.cms",
+      "reason": "duplicate-of-2026-11-17-telecom-01：印度 DoT SIM 绑定指令出自 2025-11-28，本次只是 12-31 合规截止与 WhatsApp 部分合规提案被否的换源报道，无新规文本或机制变化。"
+    },
+    {
+      "title": "WhatsApp resists India's new SIM card rules, setting up another standoff with New Delhi",
+      "url": "https://www.moneycontrol.com/news/business/whatsapp-resists-india-s-new-sim-card-rules-setting-up-another-standoff-with-new-delhi-14094006.html",
+      "reason": "duplicate-of-2026-11-17-telecom-01：同一印度 SIM 绑定指令的行业反弹换源稿，规则发布于 2025-11-28，无首次或变化。"
+    },
+    {
+      "title": "India wants WhatsApp to stop working without a SIM card, Meta pushes back",
+      "url": "https://www.firstpost.com/tech/india-wants-whatsapp-to-stop-working-without-a-sim-card-meta-pushes-back-sim-binding-14064117.html",
+      "reason": "duplicate-of-2026-11-17-telecom-01：印度 SIM 绑定规则的解释性复盘，12-31 截止与 2027-01-01 生效均为既有安排。"
+    },
+    {
+      "title": "SIM-binding takes effect on Jan 1, 2027: What changes for WhatsApp, Telegram users in India?",
+      "url": "https://www.hindustantimes.com/business/simbinding-takes-effect-on-jan-1-2027-what-changes-for-whatsapp-telegram-users-in-india-101792739006248.html",
+      "reason": "duplicate-of-2026-11-17-telecom-01：同一 SIM 绑定生效日的换源解读，无新规或新机制。"
+    },
+    {
+      "title": "SIM-binding rules: WhatsApp, Telegram to require active SIM from Jan 2027",
+      "url": "https://www.business-standard.com/amp/industry/news/sim-binding-rules-whatsapp-telegram-to-require-active-sim-from-jan-2027-126102300121_1.html",
+      "reason": "duplicate-of-2026-11-17-telecom-01：DoT SIM 绑定指令的又一次换源解释，属旧规则执行日，动作门不过。"
+    },
+    {
+      "title": "Telecom absorbe a Telefónica，阿根廷最大电信合并于 12-01 生效",
+      "url": "https://www.telesemana.com/blog/2026/12/01/telecom-absorbe-a-telefonica-y-se-concreta-la-mayor-fusion-del-mercado-de-telecomunicaciones-de-la-argentina/",
+      "reason": "主 raw 的 fetchedAt 换算后早于今日零点，按 prompt 第 1 步规则停用主候选池、写空池，该条未纳入本轮取材。内容本身满足并购门（12.45 亿美元、TDC/CNV 批准、12-01 交割、3860 万移动用户），仅因取材流程原因放弃，供 04:15 终审复核是否补写。"
+    },
+    {
+      "title": "Eurobites: Deutsche Telekom completes double-deal in Poland",
+      "url": "https://www.lightreading.com/operations/eurobites-deutsche-telekom-completes-double-deal-in-poland",
+      "reason": "范围门不过：德国电信在波兰的两笔收购标的是固网与宽带电视资产，不落 SIM/eSIM 载体、签发、分发、受理任一环节；补位 R0 阶段已核原文。"
+    }
+  ],
+  "stats": {
+    "candidates": 20,
+    "written": 0,
+    "skippedByDedup": 5
+  },
+  "finishedAt": "2026-12-02T20:19:34.141Z"
+}

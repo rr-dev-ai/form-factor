@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-02T20:19:28.593Z",
+  "selected": [
+    {
+      "industry": "banking",
+      "slug": "euronet-upgrade-onecard-corecard-issuing",
+      "score": 0.55,
+      "reason": "manual",
+      "region": "north-america",
+      "sourceDate": "2026-12-02"
+    },
+    {
+      "industry": "banking",
+      "slug": "zwipe-branded-mastercard-prepaid-restaurant-wallet",
+      "score": 0.45,
+      "reason": "manual",
+      "region": "north-america",
+      "sourceDate": "2026-12-02"
+    },
+    {
+      "industry": "banking",
+      "slug": "fime-eval-flow-emv-l2-kernel-testing",
+      "score": 0.5,
+      "reason": "manual",
+      "region": "europe",
+      "sourceDate": "2026-12-02"
+    },
+    {
+      "industry": "identity",
+      "slug": "uk-home-office-biometric-passport-tender-480m",
+      "score": 0.72,
+      "reason": "manual",
+      "region": "europe",
+      "sourceDate": "2026-12-03"
+    },
+    {
+      "industry": "telecom",
+      "slug": "telecom-telefonica-argentina-merger-effective",
+      "score": 0.62,
+      "reason": "manual",
+      "region": "latam",
+      "sourceDate": "2026-12-03"
+    }
+  ],
+  "alternates": [],
+  "expired": [],
+  "gaps": [
+    {
+      "region": "apac",
+      "note": "池内无在窗且过两道门的候选"
+    },
+    {
+      "region": "cis",
+      "note": "池内无在窗且过两道门的候选"
+    },
+    {
+      "region": "mena",
+      "note": "池内无在窗且过两道门的候选"
+    },
+    {
+      "region": "africa",
+      "note": "池内无在窗且过两道门的候选"
+    }
+  ],
+  "unaccounted": [
+    {
+      "title": "Más consolidación regional: Millicom completó la compra de Entel Perú por US$ 1.714 millones",
+      "url": "https://www.telesemana.com/blog/2026/12/01/mas-consolidacion-regional-millicom-completo-la-compra-de-entel-peru-por-us-1-714-millones/",
+      "confidence": 0.65,
+      "note": "已在当日 telecom 池 rejected 记录：并购门三项仅金额与交割日可核，缺客户规模等具体物"
+    }
+  ],
+  "conflicts": [
+    {
+      "kind": "undated",
+      "detail": "banking/euronet-upgrade-onecard-corecard-issuing：原文 Euronet 新闻室标 LEAWOOD, Kan., Nov. 30, 2026，补 2026-11-30T09:00:00-05:00 后 manual 调入",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/zwipe-branded-mastercard-prepaid-restaurant-wallet：PR Newswire 标 Dec 01, 2026, 08:44 ET，补 2026-12-01T08:44:00-05:00 后 manual 调入",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/fime-eval-flow-emv-l2-kernel-testing：Finextra 标 01 December 2026，补 2026-12-01T00:00:00+00:00 后 manual 调入",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/caixabank-cards-back-to-parent-bpi-spinoff：按 2026-12-02 终审判据，属母行内部发卡业务重组，无控制权变化或第三方承接，动作门不过，不调入",
+      "resolved": true
+    }
+  ]
+}
