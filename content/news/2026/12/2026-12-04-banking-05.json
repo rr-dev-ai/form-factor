@@ -1,0 +1,74 @@
+{
+  "id": "2026-12-04-banking-04",
+  "slug": "stripe-managed-stablecoin-card-programme-branded-virtual-cards",
+  "industry": "banking",
+  "region": "global",
+  "regions": [],
+  "tags": [
+    "issuing",
+    "tokenization"
+  ],
+  "status": "published",
+  "publishedAt": "2026-12-04T04:22:10+08:00",
+  "ingestedAt": "2026-12-04T02:30:40+08:00",
+  "originalLang": "en",
+  "sources": [
+    {
+      "name": "Stripe",
+      "url": "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program",
+      "lang": "en"
+    },
+    {
+      "name": "Finextra",
+      "url": "https://www.finextra.com/newsarticle/48851/stripe-launches-managed-stablecoin-card-programme",
+      "lang": "en",
+      "publishedAt": "2026-12-03T15:25:00Z"
+    }
+  ],
+  "title": {
+    "zh": "Stripe 推托管稳定币卡计划，企业可发品牌虚拟卡",
+    "en": "Stripe launches managed stablecoin card programme for branded virtual cards",
+    "es": "Stripe lanza un programa gestionado de tarjetas de stablecoin con marca propia"
+  },
+  "summary": {
+    "zh": "Stripe 12 月 3 日推出托管稳定币卡计划，让企业在数周内发行与客户稳定币余额挂钩的自有品牌虚拟卡。卡片在 30 多个市场可用，支持 Apple Pay 与 Google Pay；Stripe 负责发卡、KYC、授权、货币转换、结算、反欺诈与持卡人支持，发卡企业获得合格消费的全部交换费收入。",
+    "en": "Stripe launched a managed stablecoin card programme on 3 December, letting businesses issue branded virtual cards linked to customer stablecoin balances within weeks. Cards work in more than 30 markets and with Apple Pay and Google Pay. Stripe handles issuing, KYC, authorisation, currency conversion, settlement, fraud and cardholder support, while issuing businesses keep all interchange on eligible purchases.",
+    "es": "Stripe lanzó el 3 de diciembre un programa gestionado de tarjetas de stablecoin que permite a las empresas emitir tarjetas virtuales de marca propia vinculadas al saldo en stablecoin de sus clientes en pocas semanas. Las tarjetas funcionan en más de 30 mercados y con Apple Pay y Google Pay. Stripe gestiona emisión, KYC, autorización, conversión de divisa, liquidación, fraude y atención al titular, mientras la empresa emisora conserva todo el interchange de las compras elegibles."
+  },
+  "body": [
+    {
+      "kind": "h",
+      "text": {
+        "zh": "托管模式把发卡运营收归 Stripe",
+        "en": "Managed model puts issuing operations under Stripe",
+        "es": "El modelo gestionado centraliza la emisión en Stripe"
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "Stripe 12 月 3 日宣布推出托管稳定币卡计划。企业设计客户体验并发放与客户稳定币余额挂钩的品牌虚拟卡，Stripe 则负责上线后的发卡运营：内置身份验证、卡片访问、交易历史与余额查询等预置流程，以及 Stripe 的 KYC 身份核验。Stripe 称企业可在数周内上线，而不再需要数月自建发卡的技术、合规和运营体系。",
+        "en": "Stripe announced a managed stablecoin card programme on 3 December. Businesses design the customer experience and issue branded virtual cards linked to customer stablecoin balances, while Stripe runs post-launch issuing operations: prebuilt flows for identity verification, card access, transaction history and balances, plus Stripe KYC. Stripe says firms can go live in weeks instead of spending months building the technology, compliance and operations for issuing.",
+        "es": "Stripe anunció el 3 de diciembre un programa gestionado de tarjetas de stablecoin. Las empresas diseñan la experiencia y emiten tarjetas virtuales de marca vinculadas al saldo en stablecoin de sus clientes, mientras Stripe gestiona la operación posterior al lanzamiento: flujos preconfigurados de verificación de identidad, acceso a la tarjeta, historial y saldos, además del KYC de Stripe. Según Stripe, las empresas pueden lanzar en semanas en lugar de dedicar meses a construir emisión propia."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "卡片运行在 Stripe Issuing 之上，Stripe 称该平台累计已发行超过 4 亿张卡。交易在结账时把稳定币自动换成法币，商户无需处理加密货币；卡片可在 30 多个市场日常消费，并支持 Apple Pay 与 Google Pay。Stripe 用 Radar 对每笔授权评分、拦截测试卡，用 Managed Support 处理挂失、争议和持卡人问询，发卡企业获得合格消费的全部交换费。Stripe 点名 Artisan Cash 与自由职业平台 Contra 为使用该计划的企业。",
+        "en": "The cards run on Stripe Issuing, which Stripe says has issued over 400 million cards. At checkout, stablecoins convert to fiat automatically so merchants need not handle crypto. Cards work for everyday spending in more than 30 markets and support Apple Pay and Google Pay. Stripe uses Radar to score authorisations and flag card testing, and Managed Support for lost cards, disputes and cardholder questions; issuing businesses keep all interchange on eligible spending. Stripe names neobank Artisan Cash and freelance platform Contra as businesses using the programme.",
+        "es": "Las tarjetas funcionan sobre Stripe Issuing, que según Stripe ha emitido más de 400 millones de tarjetas. En el pago, las stablecoins se convierten automáticamente a fiat y el comercio no maneja cripto. Las tarjetas sirven para compras diarias en más de 30 mercados y admiten Apple Pay y Google Pay. Stripe usa Radar para puntuar autorizaciones y detectar pruebas de tarjeta, y Managed Support para pérdidas, disputas y consultas; la empresa emisora conserva todo el interchange. Stripe menciona al neobanco Artisan Cash y a la plataforma freelance Contra como usuarios del programa."
+      }
+    }
+  ],
+  "whyItMatters": {
+    "zh": "Stripe 把稳定币卡的发卡运营打包成托管服务，改变的是谁来承担发卡后台：以往平台要自己接 KYC、授权、结算、反欺诈和持卡人支持，现在这些环节由 Stripe 一体承接，平台只做客户体验和品牌。对发行稳定币卡的新银行和平台，这降低了上线门槛，并把 100% 交换费留给发卡方，直接影响这类卡的单位经济模型。值得注意的是，它与 11 月已报道的 Deel、Pine Labs Staq 等稳定币卡不同：那些是具体企业发卡，这次是面向所有企业的托管基础设施，意味着稳定币卡可能从少数试点走向批量复制。",
+    "en": "Stripe is packaging the back office of stablecoin cards as a managed service, changing who carries the issuing burden: platforms previously had to integrate KYC, authorisation, settlement, fraud and cardholder support themselves; now Stripe takes those steps in one service and the platform owns only customer experience and brand. For neobanks and platforms issuing stablecoin cards, this lowers the launch bar and leaves 100% of interchange with the issuer, directly affecting unit economics. Unlike the Deel and Pine Labs Staq stablecoin cards reported in November, which were specific corporate issuers, this is managed infrastructure offered to any business, suggesting stablecoin cards may move from isolated pilots to repeatable deployment.",
+    "es": "Stripe empaqueta la operación back office de las tarjetas de stablecoin como servicio gestionado, cambiando quién asume la emisión: antes las plataformas integraban por su cuenta KYC, autorización, liquidación, fraude y atención al titular; ahora Stripe asume esos pasos en un solo servicio y la plataforma solo aporta experiencia de cliente y marca. Para neobancos y plataformas que emiten tarjetas de stablecoin, esto reduce la barrera de entrada y deja el 100% del interchange al emisor, afectando directamente la economía unitaria. A diferencia de las tarjetas de Deel y Pine Labs Staq reportadas en noviembre, que eran emisores corporativos concretos, esta es infraestructura gestionada ofrecida a cualquier empresa, lo que sugiere que las tarjetas de stablecoin podrían pasar de pilotos aislados a despliegue repetible."
+  },
+  "confidence": 0.6,
+  "ai": {
+    "model": "claude-opus-6",
+    "promptVersion": "banking-editor-2026-12"
+  }
+}

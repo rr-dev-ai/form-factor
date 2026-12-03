@@ -1,0 +1,89 @@
+{
+  "fetchedFor": "2026-12-04",
+  "matrix": {
+    "counted": 2,
+    "excluded": {
+      "published": 0,
+      "outOfWindow": 0,
+      "noDate": 6,
+      "lowConfidence": 157
+    },
+    "gaps": ["apac", "cis", "mena", "north-america", "latam", "africa"],
+    "cellGaps": ["europe/banking", "europe/telecom"],
+    "industryGaps": ["banking", "telecom", "identity"]
+  },
+  "timing": {
+    "startedAt": "2026-12-04T01:50:59+08:00",
+    "finishedAt": "2026-12-04T01:56:21+08:00",
+    "budgetMinutes": 30
+  },
+  "phases": [
+    {
+      "phase": "R0-固定轮",
+      "queries": 8,
+      "at": null,
+      "basedOn": null,
+      "note": "fetch-gnews 6 组 query 全成功，parsed 75 / kept 31 / pruned 11，落 30 条线索；另发 2 组电信主题清单 query。Telecom Argentina–TMA 与 12-03 已发稿同线、IDEMIA APOCa SIM 已在今日 index，均去重；Deutsche Telekom Fiberhost/INEA 是固网标的按范围门砍。gnewsLink 未写入任何 url。本轮结束时未单独执行 date -Iseconds。"
+    },
+    {
+      "phase": "R1-缺口驱动",
+      "queries": 6,
+      "at": "2026-12-04T01:52:11+08:00",
+      "basedOn": null,
+      "note": "按 gaps 逐区发「区域+产品词+日期锚定」：亚太 SIM 采购、CIS 证件签发、阿语采购、北美 mDL、西语卡个人化、非洲 SIM 授标。命中广州社保卡招标、巴基斯坦 SCOM SIM 更正、乌兹别克 Vatandosh ID；其余为旅游 eSIM 与招标聚合页。telecom 关键词仍被旅游站占满。"
+    },
+    {
+      "phase": "R2-机构驱动",
+      "queries": 5,
+      "at": null,
+      "basedOn": "R1 的日期锚定一半落在旅游 eSIM 站；改用发卡处理商、制卡厂、护照个性化厂与 idtechwire 归档定位具名主体。",
+      "note": "命中芬兰 PRH 选定 Procivis（12-03 授标）与英国护照第四轮市场征询（12-03 已发，去重）；Velera/CorServ/Marqeta 与 SIM 供货 query 全为文档页和旅游站。本轮结束时未单独执行 date -Iseconds。"
+    },
+    {
+      "phase": "R3-官方一手源",
+      "queries": 6,
+      "at": "2026-12-04T01:52:53+08:00",
+      "basedOn": "R2 的官方案例集中在欧洲身份线，R1 的中国采购词有正向产出；改用西/葡/阿/中/俄多语采购术语找一手公告。",
+      "note": "中文采购词给出广州招标、清远中标与邮储山西招标（后者只给日期不给时分，未采用）；葡语 edital 撞出同批中文公告；西语、阿语、俄语大多回招标聚合站和促销页。清远中标单项给出三家承接方与 8.80 元/张单价。"
+    },
+    {
+      "phase": "R4-行业垂直媒体",
+      "queries": 0,
+      "at": null,
+      "basedOn": "R3 多语采购词对欧盟与北美事件无效；改为归档页直读，只取 12-02/12-03 的独家或深度稿。",
+      "note": "3 次归档直读：idtechwire 首页给出 12-03 九条（CBP Verify My Exit、欧盟车辆登记证、Costa Rica IDC 等）、biometricupdate /202612（多为观点稿，UK 护照招标已发）、paymentsindustryintelligence 首页停在 12-01 且无三条链路标的。Costa Rica IDC 强制受理已由 11-16 已发稿覆盖，去重。本轮 query 为 0，以归档直读替代，结束时未单独执行 date -Iseconds。"
+    },
+    {
+      "phase": "R5-新兴术语",
+      "queries": 3,
+      "at": "2026-12-04T01:53:27+08:00",
+      "basedOn": "R4 身份线命中但支付与电信线为空；用 SGP.32 eIM、verifiable credential/mDL issuance、paper-based SIM/softPOS certification 找尚未通用化的表述。",
+      "note": "SGP.32 全为知识库与访谈页；mDL/VC 命中 AU10TIX×Microsoft Entra（员工入职身份核验，弱候选，未采用）与已发中国 DID 规定；softPOS 命中 Mypinpad×Commtec MOU（12-02，无部署与商户，未采用）。telecom 零产出。"
+    },
+    {
+      "phase": "R6-区域补充",
+      "queries": 3,
+      "at": null,
+      "basedOn": "六轮里 cis/mena/africa 仍零产出，改用本地语言与具体主体，并避免复述 R1 的通用区域词。",
+      "note": "俄语/乌兹别克语主体轮给出 Vatandosh ID 与哈萨克 IIN 新规（后者只改号码生成核查流程，未采用）；MENA 轮只回 Jaywan 机场贵宾厅权益（按促销剔除）；非洲轮回尼日利亚 NIMC×CREDICORP（事件 11-30 出窗）与旅游 eSIM。本轮结束时未单独执行 date -Iseconds。"
+    },
+    {
+      "phase": "尾轮-定向补搜",
+      "queries": 3,
+      "at": "2026-12-04T01:55:04+08:00",
+      "basedOn": "R6 的 latam、mena、africa 三条仍为空，换葡语/西语日期锚定与英文非洲卡项目词做最后补搜。",
+      "note": "葡语与西语只回信用卡开卡优惠与旅游促销；英文非洲词命中吉布提银联首发（无确日且 11-24 已处理）与埃塞 TOPPAN 证件厂（正文写 2026 年初完工，超窗）。三条均未采用。"
+    }
+  ],
+  "verifiedButDropped": [
+    { "title": "Telecom Argentina–TMA 并购获批", "reason": "12-03-telecom-01 已发同线" },
+    { "title": "IDEMIA APOCa 可持续 SIM 在非洲扩产", "reason": "今日 index 已标注 url" },
+    { "title": "Deutsche Telekom 完成 Fiberhost/INEA 收购", "reason": "标的为固网与宽带，范围门不过" },
+    { "title": "英国护照制造与个性化第四轮市场征询", "reason": "12-03-identity-03 已发同线" },
+    { "title": "Costa Rica 数字身份证 1 月 1 日起强制受理", "reason": "11-16-identity-01 已发同线；90 家机构获核验许可属新进展但不单列" },
+    { "title": "Visa 完成 24 亿美元收购 BioCatch", "reason": "标的行为反欺诈分析，不落凭证载体环节" },
+    { "title": "邮储银行山西第三代社保卡制卡招标", "reason": "公告只给 12-01 无时分，无法核时效" },
+    { "title": "尼日利亚 NIMC×CREDICORP 国民 ID 关联信用卡", "reason": "事件 11-30，超出 72 小时窗" },
+    { "title": "Jaywan Royal 接入 Priority Pass 贵宾厅", "reason": "仅权益变化，按促销剔除" }
+  ]
+}

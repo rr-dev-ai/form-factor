@@ -1,0 +1,86 @@
+{
+  "fetchedAt": "2026-12-04T01:55:04+08:00",
+  "fetchedFor": "2026-12-04",
+  "gap": ["apac", "cis", "mena", "north-america", "latam", "africa"],
+  "cellGap": ["europe/banking", "europe/telecom"],
+  "industryGap": ["banking", "telecom", "identity"],
+  "items": [
+    {
+      "title": "广州 440.98 万元招标第三代社保卡制作与发行，分两个制卡包和一个发行包",
+      "url": "https://www.ccgp.gov.cn/cggg/dfgg/gkzb/202612/t20261203_27812413.htm",
+      "publishedAt": "2026-12-03T19:31:00+08:00",
+      "industry": "banking",
+      "region": "apac",
+      "actionType": "授标",
+      "gateNote": "最接近授标，但当前只是招标公告，无承接方、无卡量；终审若要求授标三要素齐全，本条只剩采购方与金额两项，可能被收紧。",
+      "discoveredBy": "R3-中文采购词: 社保卡 制卡 个人化 招标公告 2026年12月3日",
+      "note": "落在支付链路的制卡与发行环节：广州人社数据服务中心把 2026 年度第三代社保卡拆成两个制卡包和一个发行包，预算合计 440.98 万元，标的含预制卡、加载全国交通一卡通与羊城通功能的卡种，投标截止 12 月 24 日。变化在于把实体卡制作与发行重新打包招采。公告未披露卡量与中标方，也未说明卡体材料或结构有改动，不能据此推断发卡规模。"
+    },
+    {
+      "title": "清远第三代社保卡个性化服务定标，东信和平、广东德生、楚天龙各中一包",
+      "url": "https://www.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261203_27805201.htm",
+      "publishedAt": "2026-12-03T10:08:00+08:00",
+      "industry": "banking",
+      "region": "apac",
+      "actionType": "授标",
+      "gateNote": "授标三要素中采购方、承接方、单价与期限均可核，缺总卡量；终审若要求规模数字，本条可能被视为只有单价的常规续标。",
+      "discoveredBy": "R3-中文采购词: 社保卡 制卡 个人化 招标公告 2026年12月3日",
+      "note": "落在支付链路的制卡与个性化环节：清远市人社局为 2027–2029 年第三代社保卡生产制造与个性化服务分三个包定标，东信和平、广东德生、楚天龙各中一包，中标单价均为 8.80 元/张，服务期三年。变化是三家供应商同时承接同一城市的制卡个性化业务。公告给出单价与期限但未公布卡量，也未说明卡体材料、芯片或工艺有任何调整。"
+    },
+    {
+      "title": "巴基斯坦 SCOM 4G SIM 采购更正，投标与开标顺延至 12 月 7 日",
+      "url": "https://pakistantenders.pk/tender/4143-supply-of-scom-sims-4g-by-headquarters-special-communications-organization-rawalpindi",
+      "publishedAt": "2026-12-01T00:00:00+05:00",
+      "industry": "telecom",
+      "region": "apac",
+      "actionType": "授标",
+      "gateNote": "最接近授标，但只走到招标更正，无承接方、无数量金额；终审按授标口径可能刷掉，补位阶段留作电信分发环节的信号。",
+      "discoveredBy": "R1-缺口驱动: \"مناقصة\" بطاقة الهوية أو SIM 2026 ديسمبر مناقصة ترسية",
+      "note": "落在电信链路的实体 SIM 分发环节：拉瓦尔品第特别通信组织总部为 SCOM 4G SIM 采购发更正公告，因 GSR 调整把投标截止与技术标开标顺延至 12 月 7 日 10:00/10:30，11 月 13 日与 20 日公告的其余条款不变，报纸版面和 PPRA 均可查。原文未给数量、预算与中标方，也未披露供货卡商；报纸只载日期不载时刻，publishedAt 以当地零点占位。"
+    },
+    {
+      "title": "芬兰专利与注册局选定 Procivis 建设 EUDI 钱包中的法人数字身份签发系统",
+      "url": "https://www.eqs-news.com/news/corporate/procivis-selected-by-finlands-patent-and-registration-office-to-deliver-its-national-legal-person-identification-data-solution/ad77407e-8ca8-4a95-bce8-3873e10b8be6_en",
+      "publishedAt": "2026-12-03T08:00:00+01:00",
+      "industry": "identity",
+      "region": "europe",
+      "actionType": "授标",
+      "gateNote": "授标有具名采购方、承接方与具体产品，但缺金额与期限；与 11-04 已发新西兰企业身份钱包属同类机制的欧盟落地，终审需判断是否重复。",
+      "discoveredBy": "R2-机构驱动: site:idtechwire.com December 2026 digital ID wallet contract award",
+      "note": "落在身份链路的签发环节：芬兰专利与注册局经公开采购选定 Procivis，基于 Procivis One 为欧洲数字身份钱包建设法人身份数据（LPID）体系，包含法人申请门户、PRH 内部签发/更新/撤销后台，以及对接 Suomi.fi 与 DVV 签名的证书后端。变化是工商登记机构从维护登记数据转为签发可验证凭证。公告未给金额、合同期与上线时间。"
+    },
+    {
+      "title": "欧盟临时协议：车辆登记证与适航证默认经数字身份钱包签发",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/02/roadworthiness-package-council-and-parliament-agree-on-updated-eu-rules-on-inspections-of-vehicles-and-their-registration/",
+      "publishedAt": "2026-12-02T23:50:00+01:00",
+      "industry": "identity",
+      "region": "global",
+      "actionType": "无",
+      "gateNote": "最接近标准与认证或产品化节点，实际是立法临时协议，没有版本号与发证方；与 12-02 已发的欧盟数字旅行应用是同周内不同证件线，需终审区分。",
+      "discoveredBy": "R4-行业垂直媒体: idtechwire 归档页直读 → Council of the EU 一手公告",
+      "note": "落在身份链路的证件签发与受理环节：欧盟理事会与欧洲议会 12 月 2 日晚就适航性一揽子规则达成临时协议，移动车辆登记证与适航证书默认以电子形式经欧洲数字身份钱包签发，成员国还须互通登记与暂停数据、跨国互认临时适航证六个月。原文只写临时协议，仍需两机构正式批准与法务校订，未给实施日期、钱包厂商和证件技术标准。"
+    },
+    {
+      "title": "美国 CBP 上线 Verify My Exit，离境者用自拍加定位核验出境",
+      "url": "https://idtechwire.com/cbp-lets-visa-holders-confirm-their-departure-by-selfie-after-crossing-the-southwest-border/",
+      "publishedAt": "2026-12-03T00:00:00-05:00",
+      "industry": "identity",
+      "region": "north-america",
+      "actionType": "产品化节点",
+      "gateNote": "最接近产品化节点，有功能与执行机构但无版本号、规模与承建方；若终审认定属边检流程优化而非凭证形态变化，可能按范围门或营销稿刷掉。",
+      "discoveredBy": "R4-行业垂直媒体: idtechwire 归档页直读",
+      "note": "落在身份链路的核验与受理侧：美国海关与边境保护局在 CBP Link App 内上线 Verify My Exit，持签证者经西南陆路离境时自拍并提交定位，人脸与定位经 CBP 云端服务比对，须在美国境外至少三英里处提交，支持英西语、自愿使用。原文未给试点口岸、用户量与上线具体日，也未说明与既有口岸人脸闸机的分工；页面只给日期，publishedAt 以美东零点占位。"
+    },
+    {
+      "title": "乌兹别克斯坦宣布推出 Vatandosh ID，面向海外同胞的居留与开户凭证",
+      "url": "https://www.gazeta.uz/en/2026/12/02/vatandosh-id",
+      "publishedAt": "2026-12-02T07:14:00+05:00",
+      "industry": "identity",
+      "region": "cis",
+      "actionType": "无",
+      "gateNote": "九类动作都不贴，记无；只是总统表态，无受理机构、时间表与承建方，终审若要求首次落地或可核新增物，本条可能被视作政策宣示剔除。",
+      "discoveredBy": "R6-区域补充: \"3 декабря 2026\" карта персонализация банк контракт Казахстан Узбекистан",
+      "note": "落在身份链路的证件签发环节：乌兹别克斯坦总统 12 月 1 日在新塔什干投资会上宣布推出 Vatandosh ID，面向海外同胞，持卡可免签与免内务部门登记居留、开银行账户、参与电子拍卖并办执照，报道 12 月 2 日 07:14 见报。现行 Vatandosh 卡依据 2024 年第 PQ-397 号决议签发；新卡未给上线日、申请条件、供应商和技术标准。"
+    }
+  ]
+}
