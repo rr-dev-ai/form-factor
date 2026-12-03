@@ -29,6 +29,7 @@ export const tags: Tag[] = [
   { slug: 'scheme-rules', name: { zh: '卡组织规则', en: 'Scheme rules', es: 'Reglas de esquema' }, industry: 'banking' },
   { slug: 'clearing', name: { zh: '清算与结算', en: 'Clearing', es: 'Compensación' }, industry: 'banking' },
   { slug: 'tokenization', name: { zh: '令牌化', en: 'Tokenization', es: 'Tokenización' }, industry: 'banking' },
+  { slug: 'sim-card', name: { zh: '实体 SIM', en: 'SIM card', es: 'Tarjeta SIM' }, industry: 'telecom' },
   { slug: 'esim', name: { zh: 'eSIM', en: 'eSIM', es: 'eSIM' }, industry: 'telecom' },
   { slug: 'rsp', name: { zh: 'RSP', en: 'RSP', es: 'RSP' }, industry: 'telecom' },
   { slug: '5g', name: { zh: '5G', en: '5G', es: '5G' }, industry: 'telecom' },
