@@ -1,0 +1,76 @@
+{
+  "id": "2026-12-05-banking-04",
+  "slug": "mexico-acquiring-interchange-interoperability-rules",
+  "industry": "banking",
+  "region": "latam",
+  "regions": [],
+  "tags": [
+    "acquiring",
+    "clearing",
+    "scheme-rules"
+  ],
+  "status": "published",
+  "publishedAt": "2026-12-05T04:19:37+08:00",
+  "ingestedAt": "2026-12-05T02:37:29+08:00",
+  "originalLang": "es",
+  "sources": [
+    {
+      "name": "DPL News",
+      "url": "https://dplnews.com/mexico-regula-cuotas-de-intercambio-pagos-con-tarjeta/",
+      "lang": "es",
+      "publishedAt": "2026-12-03T00:00:00-06:00"
+    },
+    {
+      "name": "Mobile Time Latinoamérica",
+      "url": "https://www.mobiletime.com.br/noticias/04/12/2026/mexico-adquirencia/"
+    }
+  ],
+  "title": {
+    "zh": "墨西哥新规限定交换费并要求终端跨网络受理",
+    "en": "Mexico caps card interchange and requires terminals to accept cards across networks",
+    "es": "México limita las comisiones de intercambio y exige terminales que acepten tarjetas de cualquier red"
+  },
+  "summary": {
+    "zh": "墨西哥财政部、央行与银行证券委员会12月2日发布支付网络新规，12月3日生效：借记卡单笔交换费上限到2030年降至10.8比索、信用卡降至交易额的1.3%，并要求终端不区分发卡方或卡组织受理，接受按ISO/IEC 7812分配的BIN，跨清算所处理交易。",
+    "en": "Mexico's finance ministry, central bank and banking regulator published new payment-network rules on December 2, in force on December 3. Interchange caps fall to 10.8 pesos per debit transaction and 1.3 percent of credit transactions by 2030. Terminals must accept cards regardless of issuer or network, recognize BINs assigned under ISO/IEC 7812 and process transactions across clearing houses.",
+    "es": "La Secretaría de Hacienda, el Banco de México y la CNBV publicaron el 2 de diciembre nuevas reglas para las redes de pago, vigentes desde el 3. Los topes de intercambio bajarán a 10,8 pesos por operación de débito y al 1,3 % en crédito para 2030. Las terminales deberán aceptar tarjetas sin importar emisor o red, reconocer BIN asignados conforme a ISO/IEC 7812 y procesar operaciones entre cámaras de compensación distintas."
+  },
+  "body": [
+    {
+      "kind": "p",
+      "text": {
+        "zh": "墨西哥财政部（SHCP）、墨西哥央行与银行证券委员会（CNBV）12月2日在联邦官方公报发布支付手段网络新规，12月3日生效。规定覆盖发卡方、卡组织与清算所、收单机构及支付聚合商，并给出发卡方至少接入一家清算所、收单机构公开与聚合商的合同关系等义务。",
+        "en": "Mexico's finance ministry (SHCP), Banco de México and the banking securities commission (CNBV) published the new rules for payment method networks in the federal official gazette on December 2; they took effect on December 3. The rules cover issuers, card brands and clearing houses, acquirers and payment aggregators, and require issuers to connect to at least one clearing house and acquirers to disclose their contractual terms with aggregators.",
+        "es": "La Secretaría de Hacienda, el Banco de México y la CNBV publicaron el 2 de diciembre en el Diario Oficial las nuevas disposiciones para las redes de medios de pago, vigentes desde el 3. Las reglas abarcan emisores, marcas y cámaras de compensación, adquirentes y agregadores, y exigen a los emisores conectarse al menos a una cámara y a los adquirentes transparentar sus contratos con los agregadores."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "交换费按阶梯下调：非信用卡单笔上限自2027年7月为12.80比索，2028年和2029年7月分别降至11.80和10.80比索；信用卡单笔上限同期从1.65%降至1.40%和1.30%。到2030年6月，两类卡12个月累计费用上限分别降至0.30%和1.00%。",
+        "en": "Interchange falls in steps. The per-transaction cap for non-credit cards starts at 12.80 pesos in July 2027 and drops to 11.80 and 10.80 pesos in July 2028 and 2029. Credit card caps move from 1.65 percent to 1.40 and 1.30 percent over the same dates. By June 2030, 12-month cumulative caps reach 0.30 percent for non-credit cards and 1.00 percent for credit cards.",
+        "es": "Las comisiones bajan por etapas. El tope por operación de tarjetas no crediticias arranca en 12,80 pesos en julio de 2027 y baja a 11,80 y 10,80 pesos en julio de 2028 y 2029. El límite de crédito pasa de 1,65 % a 1,40 % y 1,30 % en las mismas fechas. Para junio de 2030, los topes acumulados de 12 meses quedan en 0,30 % y 1,00 %."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "受理侧要求终端接受任何发卡方与网络的卡片，识别按ISO/IEC 7812分配的BIN，并在收单方与发卡方使用不同清算所时照常处理交易。新条款须在2027年6月1日前落实，互操作要求截止2028年3月31日，新的费率登记制度自2028年7月3日起运行。",
+        "en": "On acceptance, terminals must take cards from any issuer or network, recognize BINs assigned under ISO/IEC 7812, and process transactions when the acquirer and issuer use different clearing houses. The new terms must be implemented by June 1, 2027, interoperability obligations by March 31, 2028, and the new fee registry starts operating on July 3, 2028.",
+        "es": "En materia de aceptación, las terminales deben tomar tarjetas de cualquier emisor o red, reconocer BIN asignados según ISO/IEC 7812 y procesar operaciones aunque adquirente y emisor usen cámaras distintas. Las nuevas condiciones deben aplicarse antes del 1 de junio de 2027, la interoperabilidad antes del 31 de marzo de 2028 y el nuevo registro de tarifas entra en operación el 3 de julio de 2028."
+      }
+    }
+  ],
+  "whyItMatters": {
+    "zh": "规则把受理侧从按卡组织分别接通推向必须跨网络、跨清算所处理交易，收单机构与终端厂商的验收清单需要增加ISO/IEC 7812的BIN识别和跨清算路由测试，不能只依赖既有单一网络认证。交换费从2027年起分四年下调，发卡行要重算每张卡的成本与收入曲线，非信贷卡单笔10.8比索的上限会挤压小额交易空间。卡组织还被要求公布西语价目表并对部分清算违约承担连带责任，Visa、Mastercard等在墨西哥的商务条款与聚合商合同都需要在2027年6月前重新调整。",
+    "en": "The rules move acceptance from network-by-network connections to mandatory cross-network and cross-clearing processing. Acquirers and terminal vendors now need BIN recognition under ISO/IEC 7812 and routing tests across clearing houses in their acceptance checklists, not just certification with a single scheme. Interchange steps down over four years from 2027, forcing issuers to recalculate per-card economics; the 10.8-peso debit cap is especially tight for small tickets. Card brands must also publish Spanish price lists and share liability for certain settlement failures, so commercial terms and aggregator contracts in Mexico need renegotiation before June 2027.",
+    "es": "Las reglas llevan la aceptación de conexiones red por red a un procesamiento obligatorio entre redes y cámaras. Adquirentes y fabricantes de terminales deberán añadir el reconocimiento de BIN conforme a ISO/IEC 7812 y pruebas de enrutamiento entre cámaras, no solo certificaciones de un esquema. El intercambio baja en etapas desde 2027 y obliga a los emisores a recalcular la economía por tarjeta; el tope de 10,8 pesos para débito aprieta las operaciones pequeñas. Las marcas deben publicar listas de precios en español y asumir responsabilidad solidaria en ciertos incumplimientos de liquidación, por lo que los contratos y condiciones comerciales en México necesitan ajustes antes de junio de 2027."
+  },
+  "confidence": 0.7,
+  "ai": {
+    "model": "claude-opus-6",
+    "promptVersion": "final-review-2026-12-05",
+    "tokens": 0,
+    "costUsd": 0
+  }
+}
