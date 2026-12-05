@@ -1,0 +1,77 @@
+{
+  "id": "2026-12-06-identity-01",
+  "slug": "vida-passes-bixelab-level-3-pad",
+  "industry": "identity",
+  "region": "apac",
+  "regions": [],
+  "tags": [
+    "liveness",
+    "verification",
+    "biometrics"
+  ],
+  "status": "published",
+  "publishedAt": "2026-12-06T04:18:27+08:00",
+  "ingestedAt": "2026-12-06T03:10:29+08:00",
+  "originalLang": "en",
+  "sources": [
+    {
+      "name": "Biometric Update",
+      "url": "https://www.biometricupdate.com/202612/vida-passes-bixelabs-level-3-biometric-spoof-detection-test",
+      "lang": "en",
+      "publishedAt": "2026-12-04T19:48:59Z"
+    },
+    {
+      "name": "BixeLab",
+      "url": "https://bixelab.com/wp-content/uploads/2026/11/26-BXL0751-LOC-00_PAD_L3_v11.pdf",
+      "lang": "en"
+    }
+  ],
+  "title": {
+    "zh": "印尼 Vida 活体检测通过 BixeLab 三级呈现攻击测试",
+    "en": "Indonesia's Vida passes BixeLab Level 3 presentation attack test",
+    "es": "Vida de Indonesia supera la prueba de ataque de presentación nivel 3 de BixeLab"
+  },
+  "summary": {
+    "zh": "印尼身份验证公司 Vida 的 Verify 软件通过澳大利亚 BixeLab 的三级呈现攻击检测（PAD）评估，125 次攻击中分类错误率为零。这是继 2024 年、2025 年通过 iBeta 一、二级测试后，Vida 首次拿到最高等级 PAD 结果，公司计划继续送检 CEN/TS 18099 注入攻击检测。",
+    "en": "Vida's Verify software passed a Level 3 presentation attack detection (PAD) assessment by Australia's BixeLab, with zero classification errors across 125 attacks. The Indonesian identity company had previously passed iBeta Level 1 and Level 2 in 2024 and 2025; Level 3 is the highest PAD grade. Vida says it will next seek CEN/TS 18099 injection attack certification.",
+    "es": "El software Verify de Vida superó una evaluación de detección de ataques de presentación (PAD) nivel 3 del australiano BixeLab, con cero errores de clasificación en 125 ataques. La empresa indonesia había superado los niveles 1 y 2 de iBeta en 2024 y 2025; el nivel 3 es el grado PAD más alto. Vida planea solicitar después la certificación de ataque de inyección CEN/TS 18099."
+  },
+  "body": [
+    {
+      "kind": "p",
+      "text": {
+        "zh": "印尼身份验证公司 Vida 的 Verify 软件通过澳大利亚实验室 BixeLab 的三级（Level 3）人脸呈现攻击检测评估。BixeLab 的报告显示，125 次攻击呈现与真实用户样本的分类错误率为 0%，另有 38 次攻击没有触发响应或超时，占 30.4%。该结果于 12 月 4 日由 Biometric Update 报道，测试报告编号为 26-BXL0751。",
+        "en": "The Verify software of Indonesian identity company Vida passed a Level 3 facial presentation attack detection (PAD) assessment by Australian laboratory BixeLab. BixeLab's report records a 0 percent classification error rate across 125 attack presentations and genuine users, with 38 of 125 attempts producing no response or a timeout. Biometric Update reported the result on December 4; the test report is numbered 26-BXL0751.",
+        "es": "El software Verify de la empresa indonesia de identidad Vida superó una evaluación de detección de ataques de presentación (PAD) facial nivel 3 del laboratorio australiano BixeLab. El informe de BixeLab registra un 0 por ciento de errores de clasificación en 125 presentaciones de ataque y usuarios reales, con 38 de 125 intentos sin respuesta o con tiempo agotado. Biometric Update publicó el resultado el 4 de diciembre; el informe lleva el número 26-BXL0751."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "三级 PAD 评估针对最精密的一类欺诈手法，测试样本包括硅胶面具、3D 微缩头模、视频屏幕上播放的实时换脸、实时深度伪造以及手机端播放的预录深度伪造视频。BixeLab 报告的 30.4% 无响应率，衡量的是攻击未能诱导系统放行或返回结果的比例，与分类错误率分开统计。",
+        "en": "Level 3 PAD testing targets the most sophisticated fraud class, with 125 presentation attacks using silicone masks, 3D miniature heads, real-time face swaps shown on a video screen, live deepfakes and prerecorded deepfake videos played on a phone. The 30.4 percent non-response rate in BixeLab's report measures attacks that failed to elicit a pass or a result from the system, counted separately from classification errors.",
+        "es": "La evaluación PAD nivel 3 apunta a la clase de fraude más sofisticada, con 125 ataques de presentación que usan máscaras de silicona, cabezas tridimensionales en miniatura, intercambios faciales en tiempo real en pantalla de vídeo, deepfakes en vivo y deepfakes grabados reproducidos en un teléfono. La tasa de no respuesta del 30,4 por ciento del informe de BixeLab mide los ataques que no lograron que el sistema diera un pase o un resultado, contabilizados aparte de los errores de clasificación."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "Vida 的活体检测能力此前已通过 iBeta 的一级和二级 PAD 测试，分别在 2024 年和 2025 年完成。公司创始人兼集团首席执行官 Niki Luhur 表示，东南亚的欺诈已越过临界点，攻击者可用面具、被篡改的人脸或深度伪造替代被盗密码。Vida 称下一步会把技术提交基于 CEN/TS 18099 欧洲技术规范的独立注入攻击检测评估。",
+        "en": "Vida's liveness detection had previously passed iBeta Level 1 and Level 2 PAD testing, in 2024 and 2025 respectively. Founder and group CEO Niki Luhur said fraud in Southeast Asia had passed a tipping point, where attackers can use a mask, manipulated face or deepfake in place of a stolen password. Vida says it will next submit the technology for an independent injection attack detection assessment based on the CEN/TS 18099 European technical specification.",
+        "es": "La detección de vida de Vida ya había superado las pruebas PAD nivel 1 y 2 de iBeta, en 2024 y 2025. El fundador y consejero delegado del grupo, Niki Luhur, afirmó que el fraude en el sudeste asiático ha superado un punto de inflexión, en el que los atacantes usan máscaras, rostros manipulados o deepfakes en lugar de una contraseña robada. Vida señala que después someterá la tecnología a una evaluación independiente de detección de ataques de inyección basada en la especificación técnica europea CEN/TS 18099."
+      }
+    }
+  ],
+  "whyItMatters": {
+    "zh": "三级 PAD 结果把活体检测供应商的测试门槛推到了当前最高一档，对做证件核验和远程开户的集成商有直接影响：采购方在比选活体引擎时，开始能按等级区分谁能挡住硅胶面具和实时深度伪造，而不只是看实验室是否通过。Vida 此前只有 iBeta 一、二级结果，这次换到 BixeLab 并直接送三级，说明供应商在按攻击强度分级补齐证据链。公司同时预告 CEN/TS 18099 注入攻击评估，意味着两条主流测试体系（PAD 与 IAD）会被同一家厂商先后覆盖，集成商据此可评估其在欧洲合规框架下的适配进度。BixeLab 报告未公开完整样本构成，等级结果的可比性仍需看第三方复测。",
+    "en": "A Level 3 PAD result pushes liveness vendors to the highest currently available test grade, with direct consequences for integrators doing document verification and remote onboarding. Buyers comparing liveness engines can now distinguish by grade which ones resist silicone masks and real-time deepfakes, rather than only whether a lab passed them. Vida previously held only iBeta Level 1 and 2 results; moving to BixeLab and going straight to Level 3 shows a vendor building its evidence chain by attack sophistication. The company also flagged a CEN/TS 18099 injection attack assessment, meaning one vendor will cover both major test tracks—PAD and IAD—in sequence, giving integrators a measure of its progress under European compliance frameworks. BixeLab's report does not publish the full sample composition, so comparability across grades still depends on third-party retesting.",
+    "es": "Un resultado PAD nivel 3 eleva a los proveedores de detección de vida al grado de prueba más alto disponible, con efecto directo en los integradores que hacen verificación de documentos y alta remota de clientes. Los compradores que comparan motores de vida pueden distinguir por grado cuáles resisten máscaras de silicona y deepfakes en tiempo real, en lugar de mirar solo si un laboratorio los aprobó. Vida solo tenía resultados iBeta niveles 1 y 2; pasar a BixeLab y directo al nivel 3 muestra a un proveedor construyendo su cadena de evidencia según la sofisticación del ataque. La empresa también anunció una evaluación de ataques de inyección CEN/TS 18099, de modo que un mismo proveedor cubrirá sucesivamente las dos vías principales de prueba, PAD e IAD, lo que da a los integradores una medida de su avance en marcos europeos de cumplimiento. El informe de BixeLab no publica la composición completa de la muestra, por lo que la comparabilidad entre grados sigue dependiendo de pruebas de terceros."
+  },
+  "confidence": 0.6,
+  "ai": {
+    "model": "claude-opus-6",
+    "promptVersion": "identity-editor-2026-12-06",
+    "tokens": 0,
+    "costUsd": 0
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-05T20:15:42.302Z",
+  "selected": [
+    {
+      "industry": "identity",
+      "slug": "vida-passes-bixelab-level-3-pad",
+      "score": 0.6,
+      "reason": "region-floor",
+      "region": "apac",
+      "sourceDate": "2026-12-06"
+    },
+    {
+      "industry": "banking",
+      "slug": "indygo-open-payments-contactless-bus-validators",
+      "score": 0.6,
+      "reason": "manual",
+      "region": "north-america",
+      "sourceDate": "2026-12-06"
+    },
+    {
+      "industry": "banking",
+      "slug": "shopline-payments-canada-local-acquiring",
+      "score": 0.5,
+      "reason": "manual",
+      "region": "north-america",
+      "sourceDate": "2026-12-06"
+    }
+  ],
+  "alternates": [],
+  "expired": [
+    {
+      "slug": "alliance-bank-visa-business-virtual-credit-card-malaysia",
+      "eventAt": "2026-12-01T16:00:00.000Z",
+      "hours": 100
+    },
+    {
+      "slug": "alliance-bank-visa-business-virtual-credit-card-malaysia",
+      "eventAt": "2026-12-01T16:00:00.000Z",
+      "hours": 100
+    }
+  ],
+  "gaps": [
+    {
+      "region": "cis",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "mena",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "europe",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "latam",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "africa",
+      "note": "池内 0 条"
+    }
+  ],
+  "unaccounted": [],
+  "conflicts": [
+    {
+      "kind": "undated",
+      "detail": "banking/indygo-open-payments-contactless-bus-validators 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/shopline-payments-canada-local-acquiring 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true
+    }
+  ]
+}
