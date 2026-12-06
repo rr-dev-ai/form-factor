@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-06T20:15:38.665Z",
+  "selected": [
+    {
+      "industry": "banking",
+      "slug": "brac-bank-international-debit-card-offshore-banking-unit",
+      "score": 0.5,
+      "reason": "region-floor",
+      "region": "apac",
+      "sourceDate": "2026-12-07"
+    },
+    {
+      "industry": "banking",
+      "slug": "bermuda-shorelink-phase-3-contactless-fare-validators",
+      "score": 0.45,
+      "reason": "manual",
+      "region": "north-america",
+      "sourceDate": "2026-12-07"
+    },
+    {
+      "industry": "identity",
+      "slug": "uk-contactless-egates-gatwick-manchester",
+      "score": 0.72,
+      "reason": "manual",
+      "region": "europe",
+      "sourceDate": "2026-12-07"
+    },
+    {
+      "industry": "identity",
+      "slug": "uk-section-45-information-gateway-live",
+      "score": 0.68,
+      "reason": "manual",
+      "region": "europe",
+      "sourceDate": "2026-12-07"
+    }
+  ],
+  "alternates": [],
+  "expired": [
+    {
+      "slug": "alliance-bank-visa-business-virtual-credit-card-malaysia",
+      "eventAt": "2026-12-01T16:00:00.000Z",
+      "hours": 124
+    }
+  ],
+  "gaps": [
+    {
+      "region": "cis",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "mena",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "latam",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "africa",
+      "note": "池内 0 条"
+    }
+  ],
+  "unaccounted": [],
+  "conflicts": [
+    {
+      "kind": "undated",
+      "detail": "banking/yaan-rural-bank-social-security-card-issuance-award 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true,
+      "resolution": "公告日期仅 12-04，按本地零点折算已超 72 小时；apac 已有入选稿，不调入"
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/bermuda-shorelink-phase-3-contactless-fare-validators 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true,
+      "resolution": "原文 Published December 4 2026，补 publishedAt 2026-12-04T00:00:00.000Z 后 manual 调入"
+    },
+    {
+      "kind": "undated",
+      "detail": "identity/uk-contactless-egates-gatwick-manchester 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true,
+      "resolution": "GOV.UK 页面 Updated 4 December 2026，补 publishedAt 2026-12-04T00:00:00.000Z 后 manual 调入"
+    },
+    {
+      "kind": "undated",
+      "detail": "identity/uk-section-45-information-gateway-live 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true,
+      "resolution": "官方博客 Posted on 4 December 2026，补 publishedAt 2026-12-04T00:00:00.000Z 后 manual 调入"
+    }
+  ]
+}
