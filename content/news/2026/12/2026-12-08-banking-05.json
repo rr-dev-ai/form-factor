@@ -1,0 +1,75 @@
+{
+  "id": "2026-12-08-banking-03",
+  "slug": "qatar-qcb-qpay-recurring-payments",
+  "industry": "banking",
+  "region": "mena",
+  "regions": [],
+  "tags": [
+    "acquiring",
+    "payment-gateway",
+    "tokenization"
+  ],
+  "status": "published",
+  "publishedAt": "2026-12-08T04:24:55+08:00",
+  "ingestedAt": "2026-12-08T02:30:30+08:00",
+  "originalLang": "en",
+  "sources": [
+    {
+      "name": "Qatar News Agency",
+      "url": "https://qna.org.qa/en/News-Area/News/2026-12/7/qcb-launches-recurring-payment-service-through-qpay",
+      "lang": "en",
+      "publishedAt": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "name": "Zawya",
+      "url": "https://www.zawya.com/en/business/qatar-central-bank-introduces-recurring-payments-through-qpay-2826131",
+      "lang": "en"
+    }
+  ],
+  "title": {
+    "zh": "卡塔尔央行在 QPay 网关上线银行卡定期支付",
+    "en": "Qatar Central Bank adds recurring card payments to QPay gateway",
+    "es": "El Banco Central de Catar añade pagos recurrentes con tarjeta a la pasarela QPay"
+  },
+  "summary": {
+    "zh": "卡塔尔央行 12 月 7 日宣布在国家电子支付网关 QPay 上线定期支付服务，允许订阅费、周期性服务费等场景保存银行卡信息后自动扣款，无需每笔重新输入卡号。官方公告称数据在符合最高保密与防护标准下处理，服务属该国第三个金融业战略的一部分。",
+    "en": "Qatar Central Bank announced on 7 December that recurring payments are now available on the national electronic payment gateway QPay, allowing subscription fees and periodic service payments to be charged automatically from stored bank card details without re-entering them each time. The official notice says data is handled under the highest confidentiality and protection standards and frames the service as part of the country's third financial sector strategy.",
+    "es": "El Banco Central de Catar anunció el 7 de diciembre que los pagos recurrentes ya están disponibles en la pasarela nacional de pago electrónico QPay, lo que permite cargar suscripciones y servicios periódicos automáticamente con datos de tarjeta almacenados sin volver a introducirlos en cada operación. El aviso oficial indica que los datos se tratan con los más altos estándares de confidencialidad y protección y presenta el servicio como parte de la tercera estrategia del sector financiero del país."
+  },
+  "body": [
+    {
+      "kind": "p",
+      "text": {
+        "zh": "卡塔尔央行 12 月 7 日宣布，在国家电子支付网关 QPay 上引入定期支付服务。该服务面向订阅费、周期性服务费及类似场景，用户在首次提供银行卡信息后，后续扣款可自动完成，不必在每一笔交易重新输入卡片信息。",
+        "en": "Qatar Central Bank announced on 7 December the introduction of recurring payments on the national electronic payment gateway QPay. The service targets subscription fees, periodic service payments and similar cases: after a user provides bank card details once, subsequent charges can be processed automatically without re-entering the card details for each transaction.",
+        "es": "El Banco Central de Catar anunció el 7 de diciembre la introducción de pagos recurrentes en la pasarela nacional de pago electrónico QPay. El servicio cubre suscripciones, pagos periódicos de servicios y casos similares: una vez que el usuario facilita los datos de su tarjeta, los cargos posteriores se procesan automáticamente sin volver a introducirlos en cada operación."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "央行公告把数据保密与保护作为该机制的明确条件，称卡信息在处理过程中维持在最高保密与防护标准下。公告没有披露具体要求商户或收单机构做哪些技术改造，也没有说明是否采用令牌替代卡号存储，因此实际实现方式仍以 QPay 网关的接入规范为准。",
+        "en": "The central bank's notice makes data confidentiality and protection an explicit condition of the mechanism, stating that card information is handled under the highest confidentiality and protection standards. It does not specify which technical changes merchants or acquirers must make, nor whether a token replaces stored card numbers, so the actual implementation depends on QPay's integration specifications.",
+        "es": "El aviso del banco central establece la confidencialidad y protección de datos como condición explícita del mecanismo y afirma que la información de la tarjeta se maneja bajo los más altos estándares de confidencialidad y protección. No detalla qué cambios técnicos deben realizar comercios o adquirentes, ni si un token sustituye el almacenamiento del número de tarjeta, por lo que la implementación real dependerá de las especificaciones de integración de QPay."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "QPay 是卡塔尔央行的国家电商支付网关，此前已接入国内 NAPS 借记卡网络以及 Fawran 即时支付服务。本次上线定期支付，把网关的能力从一次性线上结账扩展到留存卡片信息的循环扣款。公告将该服务置于卡塔尔第三个金融业战略框架下。",
+        "en": "QPay is the Qatar Central Bank's national e-commerce payment gateway and already connects to the domestic NAPS debit card network and the Fawran instant payment service. Adding recurring payments extends the gateway from one-off online checkout to repeat charges against stored card credentials. The notice places the service within Qatar's third financial sector strategy.",
+        "es": "QPay es la pasarela nacional de comercio electrónico del Banco Central de Catar y ya está conectada a la red nacional de tarjetas de débito NAPS y al servicio de pagos instantáneos Fawran. La incorporación de pagos recurrentes amplía la pasarela del pago único en línea a cargos repetidos con credenciales de tarjeta almacenadas. El aviso sitúa el servicio dentro de la tercera estrategia del sector financiero de Catar."
+      }
+    }
+  ],
+  "whyItMatters": {
+    "zh": "定期支付把 QPay 从一次性结账网关变成可持续扣款的受理基础设施，直接影响卡塔尔订阅类商户与收单机构：过去需要自行保存卡号或引导用户逐笔确认的场景，现在有了央行网关层的统一入口。对收单侧，卡片信息是否以令牌形式留存、由谁承担合规义务，是接入规范落地时最实质的技术问题；公告把保密与防护列为条件，但没有给出令牌化细节，留下了实现差异。对卡组织与钱包，这类央行网关扩展意味着线上 recurring 场景的受理入口进一步向本国基础设施集中。",
+    "en": "Recurring payments turn QPay from a one-off checkout gateway into acceptance infrastructure for continuing charges, directly affecting subscription merchants and acquirers in Qatar: cases that previously required merchants to store card numbers or prompt users for each payment now have a unified entry point at the central bank gateway. For the acquiring side, whether card credentials are stored as tokens and who carries the compliance obligation are the substantive technical questions when integration rules are published. The notice names confidentiality and protection as conditions but gives no tokenization detail, leaving room for different implementations. For schemes and wallets, this expansion concentrates online recurring acceptance further into domestic infrastructure.",
+    "es": "Los pagos recurrentes convierten a QPay de una pasarela de pago único en infraestructura de aceptación de cargos continuos, con efecto directo en los comercios de suscripción y adquirentes de Catar: lo que antes exigía almacenar el número de tarjeta o pedir confirmación en cada pago ahora tiene una entrada única en la pasarela del banco central. Para el lado adquirente, si las credenciales se guardan como tokens y quién asume la obligación de cumplimiento son las cuestiones técnicas sustanciales al publicar las reglas de integración. El aviso nombra la confidencialidad y la protección como condiciones, pero no detalla la tokenización, dejando margen a distintas implementaciones. Para esquemas y monederos, esta ampliación concentra aún más la aceptación recurrente en línea en infraestructura nacional."
+  },
+  "confidence": 0.55,
+  "ai": {
+    "model": "claude-opus-6",
+    "promptVersion": "banking-editor-2026-12"
+  }
+}
