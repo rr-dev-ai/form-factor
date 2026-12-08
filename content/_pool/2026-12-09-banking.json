@@ -1,0 +1,279 @@
+{
+  "date": "2026-12-09",
+  "industry": "banking",
+  "startedAt": "2026-12-09T02:30:28+08:00",
+  "drafts": [
+    {
+      "id": "2026-12-09-banking-06",
+      "slug": "mastercard-agent-pay-integrates-getnet-api",
+      "industry": "banking",
+      "region": "latam",
+      "regions": [],
+      "tags": [
+        "tokenization",
+        "acquiring"
+      ],
+      "originalLang": "es",
+      "sources": [
+        {
+          "name": "Mobile Time",
+          "url": "https://www.mobiletime.com.br/noticias/07/12/2026/mastercard-getnet-agente/",
+          "lang": "es",
+          "publishedAt": "2026-12-07T22:02:00-03:00"
+        }
+      ],
+      "title": {
+        "zh": "万事达 Agent Pay 接入 Getnet 收单平台",
+        "en": "Mastercard Agent Pay integrates with Getnet platform",
+        "es": "Mastercard Agent Pay se integra a la plataforma Getnet"
+      },
+      "summary": {
+        "zh": "12月7日，Mastercard 宣布把其智能体支付方案 Agent Pay 集成到 Getnet 的全球 API 平台，让商户把 AI 智能体接入结账流程。该方案在交易中负责识别智能体、验证消费者意图、令牌化与身份认证，并用 passkey 由消费者在手机上确认购买授权。Getnet 为桑坦德旗下收单机构。",
+        "en": "On 7 December Mastercard said it had integrated its agentic payment solution Agent Pay into Getnet's global API platform, letting merchants connect AI agents to checkout. During a transaction the solution recognises the agent, validates consumer intent, handles tokenisation and authentication, and uses passkeys for the consumer to confirm purchase authorisation on a device. Getnet is Santander's acquiring arm.",
+        "es": "El 7 de diciembre Mastercard anunció la integración de su solución de pago agéntico Agent Pay en la plataforma global de API de Getnet, permitiendo a los comercios conectar agentes de IA al proceso de pago. Durante la transacción, la solución reconoce al agente, valida la intención del consumidor, gestiona la tokenización y autenticación, y usa passkeys para confirmar la autorización en el dispositivo. Getnet es la filial de adquisición de Santander."
+      },
+      "body": [
+        {
+          "kind": "h",
+          "text": {
+            "zh": "集成内容与交易流程",
+            "en": "What the integration does",
+            "es": "Qué hace la integración"
+          }
+        },
+        {
+          "kind": "p",
+          "text": {
+            "zh": "Mastercard 在 12 月 7 日宣布将其智能体支付方案 Agent Pay 接入 Getnet 的全球 API 平台，商户由此可把 AI 智能体连接到自己的结账环节。在交易过程中，Agent Pay 负责识别发起支付的智能体、校验消费者意图、完成令牌化与身份认证，相关能力运行在 Getnet 面向商户的电商基础设施上。",
+            "en": "Mastercard announced on 7 December that it had integrated its agentic payment solution Agent Pay into Getnet's global API platform, allowing merchants to connect AI agents to their checkout. During a transaction, Agent Pay recognises the agent initiating payment, validates consumer intent, and handles tokenisation and authentication, with the capability running on Getnet's e-commerce infrastructure for merchants.",
+            "es": "Mastercard anunció el 7 de diciembre la integración de su solución de pago agéntico Agent Pay en la plataforma global de API de Getnet, permitiendo conectar agentes de IA al checkout. Durante la transacción, Agent Pay reconoce al agente que inicia el pago, valida la intención del consumidor y gestiona la tokenización y autenticación, con la funcionalidad funcionando sobre la infraestructura de comercio electrónico de Getnet."
+          }
+        },
+        {
+          "kind": "h",
+          "text": {
+            "zh": "认证方式与既有布局",
+            "en": "Authentication and prior moves",
+            "es": "Autenticación y antecedentes"
+          }
+        },
+        {
+          "kind": "p",
+          "text": {
+            "zh": "安全环节采用 passkey：消费者在手机、笔记本或平板上确认身份，系统据此核验支付是否获得本人授权。Mastercard 在 2026 年 6 月推出面向机器交易的 Agent Pay for Machines，用于处理高频、小额、低延迟的程序化交易；Getnet 则在 3 月参与了 Mastercard 在拉美与欧洲完成的首批实时智能体交易。",
+            "en": "Security relies on passkeys: the consumer confirms identity on a phone, laptop or tablet, letting the system verify that the payment is authorised. Mastercard launched Agent Pay for Machines in June 2026 for high-frequency, low-value, low-latency programmatic transactions. Getnet took part in the first real-time agentic transactions Mastercard completed in Latin America and Europe in March.",
+            "es": "La seguridad se apoya en passkeys: el consumidor confirma su identidad en un teléfono, portátil o tableta, lo que permite verificar que el pago está autorizado. Mastercard lanzó Agent Pay for Machines en junio de 2026 para transacciones programáticas de alta frecuencia, bajo valor y baja latencia. Getnet participó en marzo en las primeras transacciones agénticas en tiempo real que Mastercard completó en América Latina y Europa."
+          }
+        }
+      ],
+      "whyItMatters": {
+        "zh": "对收单机构与商户而言，这次集成把智能体支付从卡组织方案推进到可调用的收单 API：商户无需自建智能体身份与意图验证逻辑，令牌化、认证与授权确认由 Mastercard 与 Getnet 分担，接入门槛随之下降。passkey 被用作消费者授权的确认手段，意味着设备端身份认证能力会成为智能体支付普及的前提，钱包与身份供应商需要跟进适配。从竞争格局看，Getnet 在拉美与欧洲的商户基础为这套方案提供了落地场景，但智能体交易的实际规模与消费者接受度仍需观察；对卡组织，谁先完成收单侧集成，谁就更可能成为智能体结账的默认清算通道。",
+        "en": "For acquirers and merchants, the integration moves agentic payments from a card scheme concept into a callable acquiring API. Merchants no longer need to build agent identity and intent validation themselves, as tokenisation, authentication and authorisation confirmation are split between Mastercard and Getnet, lowering the barrier to entry. Passkeys serve as the consumer authorisation step, which makes on-device identity capability a prerequisite for agentic payments to scale and pushes wallet and identity vendors to adapt. Getnet's merchant base in Latin America and Europe gives the scheme a deployment path, though transaction volumes and consumer acceptance remain unproven. For schemes, completing acquiring-side integration early increases the chance of becoming the default settlement rail for agentic checkout.",
+        "es": "Para adquirentes y comercios, la integración lleva el pago agéntico de un concepto de marca a una API de adquisición invocable. Los comercios no necesitan construir su propia identidad de agente ni validación de intención: tokenización, autenticación y confirmación de autorización se reparten entre Mastercard y Getnet, bajando la barrera de entrada. Las passkeys sirven como paso de autorización del consumidor, lo que convierte la identidad en el dispositivo en requisito para escalar estos pagos y obliga a adaptarse a proveedores de monederos e identidad. La base de comercios de Getnet en América Latina y Europa ofrece una vía de despliegue, aunque los volúmenes y la aceptación aún están por verificarse. Para las marcas, integrarse pronto en el lado adquirente incrementa la probabilidad de ser la vía de liquidación por defecto."
+      },
+      "confidence": 0.55,
+      "ai": {
+        "model": "claude-opus-6",
+        "promptVersion": "banking-editor-2026-12-09"
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "title": "Mypinpad 与 Commtec 在 Android POS 上推 SoftPOS",
+      "url": "https://mypinpad.com/news/mypinpad-and-commtec-join-forces-to-bring-softpos-to-purpose-built-android-pos-devices-worldwide",
+      "reason": "事件日 12-02，早于窗口下界 12-06 02:30，超窗；且仅为 MOU，无数量、期限或已签约商户"
+    },
+    {
+      "title": "PhotonPay 经万事达 Fast Funds 推七天结算",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70291775-eqs-newswire-photonpay-photonpay-to-introduce-seven-day-settlement-capability-through-mastercard-fast-funds-023.htm",
+      "reason": "事件日 12-03，超窗；The Paypers 12-07 为换源转载"
+    },
+    {
+      "title": "Revolut 在新西兰发行开放银行信用卡",
+      "url": "https://techday.co.nz/story/revolut-launches-its-first-credit-card-in-new-zealand",
+      "reason": "事件日 12-03 至 12-04，超窗；The Paypers 12-07 为转载"
+    },
+    {
+      "title": "Solidgate 为 Ovoko 提供 EEA 支付处理",
+      "url": "https://solidgate-pay.tech/blog/solidgate-ovoko-partnership",
+      "reason": "动作门不过：支付编排平台接入新商户，既有能力重复，无卡体或受理机制变化"
+    },
+    {
+      "title": "Mastercard 力求留住 Capital One 卡片业务",
+      "url": "https://www.paymentsdive.com/news/mastercard-clutches-cap-one-cards/876576/",
+      "reason": "动作门不过：分析师推测信用卡可能迁往 Discover，无确定交易、无可核具体物"
+    },
+    {
+      "title": "EMVCo Update: What We Are Watching",
+      "url": "https://www.atmmarketplace.com/news/emvco-update-what-we-are-watching/",
+      "reason": "综述 11 月技术会议，所述 3DS 2.4、DPC、令牌化 2.4 均为 6 至 10 月旧稿，窗口内无新规范发布"
+    },
+    {
+      "title": "Belize Bank 采用 Aqua Global 与 StoneX 迁移 ISO 20022",
+      "url": "https://thepaypers.com/payments/news/belize-bank-selects-aqua-global-and-stonex-payments-for-iso-20022-shift",
+      "reason": "范围门不过：银行 SWIFT 报文与核心系统升级，不落发卡、收单或令牌化链路"
+    },
+    {
+      "title": "Thames Technology 为 Golden Suisse 制 18K 金卡",
+      "url": "https://ffnews.com/news/thames-technology-creates-solid-gold-payment-card-for-golden-suisse-e3fb3976",
+      "reason": "事件为 2025 年 1 月首批生产完成，FF News 12-08 为旧产品回顾，超窗"
+    },
+    {
+      "title": "Transactpay 推出 Payment Profiles 与商户目录",
+      "url": "https://www.nigeriacommunicationsweek.com.ng/2026/12/06/transactpay-unveils-digital-payment-profiles-to-connect-shoppers-with-small-businesses",
+      "reason": "事件日 12-02，超窗；且为商户目录与银行转账，非卡载体形态变化"
+    },
+    {
+      "title": "Vistra 与 PingPong 结合公司注册与跨境支付",
+      "url": "https://thepaypers.com/payments/news/vistra-and-pingpong-partner-on-company-formation-and-payments",
+      "reason": "范围门不过：公司注册与企业服务合作，不属发卡收单链路"
+    },
+    {
+      "title": "中国邮政湖南省分公司社保卡制卡设备中标候选人公示",
+      "url": "https://www.chinapost.com.cn/cn/report/2612/0665-1.htm",
+      "reason": "公示自 12-02 起，事件日早于窗口下界，超窗"
+    },
+    {
+      "title": "邮储银行山西省分行三代社保卡制卡招标",
+      "url": "https://cg.psbc.com/cms/default/webfile/1ywgg2/20261201/1312477614866169856.html",
+      "reason": "招标文件获取起始 12-01，早于窗口下界，超窗"
+    },
+    {
+      "title": "保定市社保卡一卡通特色民生服务项目招标",
+      "url": "https://szj.hebei.gov.cn/zbtbfwpt/infogk/detail.do?bdcodes=I1300000001152377001001&categoryid=101101&infoid=I1300000001152377001001",
+      "reason": "范围门不过：标的主要是民生服务场景，发卡技术服务为附属，且未披露明确标的规模"
+    },
+    {
+      "title": "光大银行南昌分行三代社保卡发卡系统信创改造招标",
+      "url": "https://www.xinecai.com/markerswebnotice/899001657657345826.html",
+      "reason": "页面未显示公告发布日期，无法核实时效，按不可核处理"
+    },
+    {
+      "title": "Pliant 与 Sabre 合作为美国旅游企业推虚拟卡",
+      "url": "https://www.merchantseye.com/news/pliant-expands-u-s-travel-payments-capabilities-through-integration-with-sabre-p-ba041fa0",
+      "reason": "原文无法读取，事件日与具体条款无法核对，按不可核处理"
+    },
+    {
+      "title": "Lithic 接入 Visa Intelligent Commerce 支持 AI 智能体支付",
+      "url": "https://finance.yahoo.com/news/lithic-enables-ai-agent-payments-powered-153000000.html",
+      "reason": "原文无法读取，只能得到标题，无发布日期与可核细节"
+    },
+    {
+      "title": "GoCardless 与 helloBill 在英国推出家庭账单智能体支付",
+      "url": "https://www.merchantseye.com/news/gocardless-and-hellobill-launch-uks-first-consumer-agentic-payments-for-household-bills",
+      "reason": "原文无法读取；标题所指属直接借记与 A2A，范围门存疑"
+    },
+    {
+      "title": "迪拜 nol 卡接入 Apple Wallet 与 2027 公交银行卡支付",
+      "url": "https://gulfnews.com/uae/dubai-digital-nol-cards-coming-to-apple-wallet-bank-card-payments-on-public-transport-in-2027-1.500123456",
+      "reason": "原文 404；所述银行卡受理为 2027 年计划，尚无可核上线事实"
+    },
+    {
+      "title": "DCS 与 ONEstore 在 122 国上线稳定币支付",
+      "url": "https://ffspotlight.com/payments",
+      "reason": "范围门不过：稳定币支付，非发卡收单链路"
+    },
+    {
+      "title": "Qivalis 分阶段推出欧元稳定币 EURqi",
+      "url": "https://thepaypers.com/payments/news/qivalis-starts-phased-rollout-of-eurqi-euro-stablecoin",
+      "reason": "范围门不过：稳定币发行，非发卡收单链路"
+    },
+    {
+      "title": "英国央行授权 ClearToken 成为新清算所",
+      "url": "https://www.merchantseye.com/news/bank-of-england-authorises-cleartoken-ccp-as-first-new-uk-clearing-house-since-2014",
+      "reason": "范围门不过：证券清算所，非卡组织或支付卡清算规则"
+    },
+    {
+      "title": "Mastercard 与 NELFUND 签署数字学生融资备忘录",
+      "url": "https://thepaypers.com/payments/news/mastercard-and-nelfund-sign-mou-on-digital-student-financing",
+      "reason": "动作门不过：MoU 无数量、无产品、无期限"
+    },
+    {
+      "title": "AKH Group 在四个中欧网店上线 Klarna",
+      "url": "https://thepaypers.com/payments/news/akh-group-goes-live-with-klarna-across-four-central-european-webshops",
+      "reason": "范围门不过：BNPL 渠道上线，无卡体或受理机制变化"
+    },
+    {
+      "title": "GCash 推出 GTourist 供游客在菲律宾扫码支付",
+      "url": "https://thefastmode.com/gcash-launches-gtourist-to-enable-international-visitors-to-make-qr-payments-across-the-philippines/",
+      "reason": "事件日 12-02，超窗；且为二维码支付，非卡形态变化"
+    },
+    {
+      "title": "HSBC India 为信用卡客户上线 Apple Pay",
+      "url": "https://thepaypers.com/payments/news/hsbc-india-launches-apple-pay-for-credit-card-customers",
+      "reason": "事件日 12-02，超窗"
+    },
+    {
+      "title": "Banque du Caire 与 Mastercard 扩大埃及卡合作",
+      "url": "https://thepaypers.com/payments/news/mastercard-banque-ducaire-expand-card-deal-in-egypt",
+      "reason": "官网标注事件日 12-02，The Paypers 12-07 为转载，超窗"
+    },
+    {
+      "title": "Payce Digital 把 Visa 信用卡迁至 BPC SmartVista",
+      "url": "https://thepaypers.com/payments/news/payce-digital-migrates-credit-card-business-to-bpcs-smartvista",
+      "reason": "duplicate-of-2026-12-04-banking-03：同一发卡平台迁移事件已发布"
+    },
+    {
+      "title": "ACI Worldwide 与 Aevi 打通门店与线上收单编排",
+      "url": "https://thepaypers.com/payments/news/aci-worldwide-and-aevi-link-in-store-and-online-payment-orchestration",
+      "reason": "duplicate-of-2026-12-05-banking-01：同一全渠道令牌合作已发布"
+    },
+    {
+      "title": "Total Wine 选择 Adyen 统一门店与线上支付",
+      "url": "https://thepaypers.com/payments/news/total-wine-more-selects-adyen-for-in-store-and-online-payments",
+      "reason": "duplicate-of-2026-12-08-banking-05：同一收单替换事件已发布"
+    },
+    {
+      "title": "Ooredoo Fintech 与 Alizz 在阿曼发行 walletii 卡",
+      "url": "https://ffnews.com/news/ooredoo-fintech-and-alizz-islamic-bank-launch-walletii-card-in-oman-071dc1fa",
+      "reason": "duplicate-of-2026-12-08-banking-01：同一发卡事件已发布"
+    },
+    {
+      "title": "KakaoBank 与 Visa 发行支持 18 种货币的旅行借记卡",
+      "url": "https://www.ajupress.com/view/20261207093270534",
+      "reason": "duplicate-of-2026-12-08-banking-02：同一借记卡发行已发布"
+    },
+    {
+      "title": "卡塔尔央行在 QPay 网关上线银行卡定期支付",
+      "url": "https://qna.org.qa/en/News-Area/News/2026-12/7/qcb-launches-recurring-payment-service-through-qpay",
+      "reason": "duplicate-of-2026-12-08-banking-03：同一网关上线事件已发布"
+    },
+    {
+      "title": "阿尔及利亚国有银行上调 CIB 卡限额并铺 18 万台 POS",
+      "url": "https://eng.madar.mr/maghreb/algeria/algeria-public-banks-raise-cib-card-payment-limits-180000-pos-terminals-by-january-20261206",
+      "reason": "duplicate-of-2026-12-08-banking-04：同一限额与终端部署事件已发布"
+    },
+    {
+      "title": "Rain 收购 DiPocket 整合欧元英镑发卡牌照",
+      "url": "https://ibsintelligence.com/ibs-intelligence-article/rain-acquires-dipocket-to-expand-payment-services-across-europe/",
+      "reason": "duplicate-of-2026-12-02-banking-01：同一并购事件已发布"
+    },
+    {
+      "title": "银联国际借 ChamsSwitch 打通尼日利亚线上受理",
+      "url": "https://www.thepaypers.com/payments/news/unionpay-partners-with-chamsswitch-on-online-acceptance-in-nigeria",
+      "reason": "duplicate-of-2026-12-02-banking-04：同一线上受理合作已发布"
+    },
+    {
+      "title": "Stripe 推出托管稳定币卡计划",
+      "url": "https://stripe.com/blog/launch-global-cards-faster-with-stripes-managed-stablecoin-card-program",
+      "reason": "duplicate-of-2026-12-04-banking-04：同一稳定币卡计划已发布"
+    },
+    {
+      "title": "SBPS 与 Nomupay 平台互联打开日本支付方式",
+      "url": "https://thepaypers.com/payments/news/sbps-and-nomupay-link-platforms-to-open-japanese-payment-methods",
+      "reason": "12-08 池未采用件，事件日 12-07，窗口内但本轮优先取硬事件，未写"
+    },
+    {
+      "title": "Mastercard 与 Krungthai Bank 在泰国上线实时 AI 智能体支付",
+      "url": "https://www.merchantseye.com/news/mastercard-and-krungthai-bank-expand-agentic-commerce-with-bank-account-payments-63676ec7",
+      "reason": "事件日早于窗口下界，超窗；且为银行账户支付，范围门存疑"
+    }
+  ],
+  "stats": {
+    "candidates": 132,
+    "written": 6,
+    "skippedByDedup": 11
+  },
+  "finishedAt": "2026-12-08T18:40:38.692Z"
+}

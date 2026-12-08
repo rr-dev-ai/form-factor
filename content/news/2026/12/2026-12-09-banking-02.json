@@ -1,0 +1,89 @@
+{
+  "id": "2026-12-09-banking-02",
+  "slug": "pingpong-mastercard-card-to-account-commercial",
+  "industry": "banking",
+  "region": "global",
+  "regions": [],
+  "tags": [
+    "scheme-rules",
+    "payment-gateway"
+  ],
+  "status": "published",
+  "publishedAt": "2026-12-09T04:21:50+08:00",
+  "ingestedAt": "2026-12-09T02:30:28+08:00",
+  "originalLang": "en",
+  "sources": [
+    {
+      "name": "FF News",
+      "url": "https://ffnews.com/news/mastercard-partners-with-pingpong-to-extend-pingpong-card-to-account-payments-to-eefbd097",
+      "lang": "en",
+      "publishedAt": "2026-12-08T00:00:00+00:00"
+    },
+    {
+      "name": "PingPong",
+      "url": "https://www.pingpongx.com/global/news/pingpong-partners-with-mastercard-to-extend-pingpong-card-to-account-payments-to-commercial-card-holders",
+      "lang": "en",
+      "publishedAt": "2026-12-08T00:00:00+00:00"
+    },
+    {
+      "name": "The Paypers",
+      "url": "https://thepaypers.com/payments/news/pingpong-brings-card-to-account-to-mastercard-cards",
+      "lang": "en",
+      "publishedAt": "2026-12-08T16:08:01+00:00"
+    }
+  ],
+  "title": {
+    "zh": "PingPong 把卡对账户支付扩至万事达商业卡",
+    "en": "PingPong extends card-to-account to Mastercard commercial cards",
+    "es": "PingPong amplía el pago tarjeta a cuenta a tarjetas comerciales Mastercard"
+  },
+  "summary": {
+    "zh": "12月8日，PingPong 宣布其卡对账户支付方案向符合条件的万事达商业卡持卡人开放，纳入万事达 BPSP（企业支付服务商）框架。企业用商业卡向不接受卡的供应商付款，PingPong 以银行转账在一至两个工作日内完成结算；方案已在欧盟、英国、新加坡和香港上线，覆盖170多个国家、25种以上货币。",
+    "en": "On 8 December PingPong opened its card-to-account solution to eligible Mastercard commercial card holders under Mastercard's Business Payment Service Provider framework. Buyers pay suppliers that do not accept cards, and PingPong settles by bank transfer within one to two business days. The service is live in the EU, UK, Singapore and Hong Kong, with reach across more than 170 countries and 25 currencies.",
+    "es": "El 8 de diciembre PingPong abrió su solución de pago tarjeta a cuenta a titulares elegibles de tarjetas comerciales Mastercard, bajo el marco BPSP de Mastercard. Los compradores pagan a proveedores que no aceptan tarjetas y PingPong liquida por transferencia en uno o dos días hábiles. El servicio opera en la UE, Reino Unido, Singapur y Hong Kong, con cobertura de más de 170 países y 25 divisas."
+  },
+  "body": [
+    {
+      "kind": "h",
+      "text": {
+        "zh": "结算路径绕过供应商受理端",
+        "en": "Settlement bypasses supplier acceptance",
+        "es": "La liquidación evita la aceptación del proveedor"
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "PingPong 的卡对账户方案在 12 月 8 日扩展至万事达商业卡。买方用符合条件的商业卡发起付款，PingPong 以银行转账向供应商结算，通常在一至两个工作日内到账，供应商无需开通卡受理，也不必改变现有的对账流程。该方案运行在万事达 BPSP 框架下，PingPong 持有牌照并承担从卡收单到供应商出款的整条支付链。",
+        "en": "PingPong's card-to-account solution expanded to Mastercard commercial cards on 8 December. Buyers initiate payment with an eligible commercial card and PingPong settles the supplier by bank transfer, usually within one to two business days. Suppliers need no card acceptance and no change to existing reconciliation. The service runs under Mastercard's BPSP framework, with PingPong holding the licences and operating the full flow from card acquiring to supplier payout.",
+        "es": "La solución tarjeta a cuenta de PingPong se amplió el 8 de diciembre a tarjetas comerciales Mastercard. El comprador inicia el pago con una tarjeta comercial elegible y PingPong liquida al proveedor por transferencia, normalmente en uno o dos días hábiles. Los proveedores no necesitan aceptar tarjetas ni modificar su conciliación. El servicio opera bajo el marco BPSP de Mastercard, con PingPong poseyendo las licencias y gestionando todo el flujo, desde la adquisición de la tarjeta hasta el pago al proveedor."
+      }
+    },
+    {
+      "kind": "h",
+      "text": {
+        "zh": "覆盖市场与流动资金安排",
+        "en": "Live markets and working capital",
+        "es": "Mercados activos y capital de trabajo"
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "该方案目前面向英国、欧盟、新加坡和香港的企业开放，PingPong 表示将在 2026 至 2027 年增加更多市场。供应商收款覆盖 170 多个国家和 25 种以上货币且无需注册；买方按约定的商业卡账期平均可多保留 45 天以上流动资金。企业可通过 PingPong 网页门户直接使用，也可通过 API 接入 ERP 与资金管理系统。",
+        "en": "The service is currently available to businesses in the UK, EU, Singapore and Hong Kong, with further markets scheduled across 2026 and 2027. Suppliers can be paid in more than 170 countries and 25 currencies without enrolling, while buyers can preserve liquidity for an additional 45 days or more on average under agreed card terms. Finance teams can use the web portal with no build or connect it by API into ERP and treasury systems.",
+        "es": "El servicio está disponible para empresas del Reino Unido, la UE, Singapur y Hong Kong, con más mercados previstos en 2026 y 2027. Los proveedores pueden cobrar en más de 170 países y 25 divisas sin inscribirse, mientras los compradores conservan liquidez 45 días o más en promedio según sus condiciones de tarjeta. Los equipos financieros usan el portal web sin desarrollo o lo conectan por API a sistemas ERP y de tesorería."
+      }
+    }
+  ],
+  "whyItMatters": {
+    "zh": "对商业卡发卡行和企业支付平台而言，这次扩展把原本卡受理覆盖不到的企业供应商付款纳入卡生态：万事达 BPSP 框架允许持牌服务商把卡交易与银行转账结算拼接，发卡行得以在不要求商户布设受理终端的前提下扩大刷卡量。对财务团队，45 天以上的账期延长改变的是营运资金占用结构，而非支付通道本身。需要留意的是，这类方案的竞争对象是银行转账与实时支付轨道，卡组织需要靠返利和账期而非受理便利性争取份额；对收单侧则几乎没有新增终端改造需求。四个市场同步上线意味着这是区域扩张而非单点试点，后续市场名单值得跟进。",
+    "en": "For commercial card issuers and business payment platforms, the expansion brings supplier payments that fell outside card acceptance into the card ecosystem. Mastercard's BPSP framework lets a licensed provider stitch a card transaction to a bank transfer settlement, so issuers grow card volume without requiring merchants to install acceptance terminals. For finance teams the 45-day liquidity extension changes working capital structure rather than the payment rail itself. The competing options remain bank transfer and real-time payment rails, so schemes must compete on rebates and terms rather than acceptance convenience. Acquirers face almost no terminal work. Four markets going live at once signals regional expansion rather than a single pilot, and the next tranche of markets is worth tracking.",
+    "es": "Para los emisores de tarjetas comerciales y las plataformas de pago empresarial, la ampliación incorpora al ecosistema de tarjeta pagos a proveedores que antes quedaban fuera de la aceptación. El marco BPSP de Mastercard permite a un proveedor con licencia unir una transacción de tarjeta con una liquidación por transferencia, de modo que los emisores aumentan el volumen sin exigir terminales a los comercios. Para los equipos financieros, la extensión de 45 días cambia la estructura de capital de trabajo, no la vía de pago. La competencia siguen siendo las transferencias y los pagos instantáneos, así que las marcas deben competir por reintegros y plazos. Los adquirentes apenas tienen trabajo en terminales. Cuatro mercados a la vez indican expansión regional, no un piloto aislado."
+  },
+  "confidence": 0.6,
+  "ai": {
+    "model": "claude-opus-6",
+    "promptVersion": "banking-editor-2026-12-09"
+  }
+}

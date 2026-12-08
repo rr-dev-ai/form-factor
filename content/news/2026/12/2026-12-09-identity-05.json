@@ -1,0 +1,70 @@
+{
+  "id": "2026-12-09-identity-04",
+  "slug": "regula-eudi-wallet-credential-verification",
+  "industry": "identity",
+  "region": "europe",
+  "regions": [],
+  "tags": [
+    "mobile-id",
+    "verification",
+    "pki"
+  ],
+  "status": "published",
+  "publishedAt": "2026-12-09T04:21:50+08:00",
+  "ingestedAt": "2026-12-09T03:10:00+08:00",
+  "originalLang": "en",
+  "sources": [
+    {
+      "name": "Regula Forensics",
+      "url": "https://regulaforensics.com/news/regula-adds-eudi-wallet-credential-support-to-its-identity-verification-solutions",
+      "lang": "en",
+      "publishedAt": "2026-12-08T00:00:00Z"
+    }
+  ],
+  "title": {
+    "zh": "Regula核验平台接入欧盟数字身份钱包凭证",
+    "en": "Regula adds EUDI Wallet credential verification to its IDV platform",
+    "es": "Regula incorpora verificación de credenciales EUDI a su plataforma"
+  },
+  "summary": {
+    "zh": "Regula在12月8日宣布，其身份验证平台与证件读取SDK已支持核验欧盟数字身份钱包出示的凭证，覆盖个人身份数据与属性证明。实现采用SD-JWT VC与mdoc远程格式、OpenID4VP协议及ISO/IEC 18013-5近距离格式，并已在欧盟参考钱包、德国d-you、法国Identité与奥地利A-SIT Valera上测试。",
+    "en": "Regula announced on December 8 that its IDV Platform and Document Reader SDK now verify credentials presented from European Digital Identity Wallets, covering Person Identification Data and Electronic Attestations of Attributes. The implementation uses SD-JWT VC and mdoc for remote presentation over OpenID4VP and ISO/IEC 18013-5 for proximity, and was tested against the EU reference wallet plus German, French and Austrian implementations.",
+    "es": "Regula anunció el 8 de diciembre que su plataforma IDV y su SDK de lectura ya verifican credenciales presentadas desde carteras digitales europeas, incluidos datos de identidad personal y atributos. La implementación usa SD-JWT VC y mdoc remotos con OpenID4VP e ISO/IEC 18013-5 para proximidad, y se probó con la cartera de referencia de la UE y las versiones alemana, francesa y austríaca."
+  },
+  "body": [
+    {
+      "kind": "p",
+      "text": {
+        "zh": "Regula在12月8日宣布，Regula IDV Platform与Regula Document Reader SDK新增对欧盟数字身份钱包凭证的核验支持，企业可把钱包凭证与实体证件、生物识别核验放在同一套流程里。功能覆盖个人身份数据PID与电子属性证明EAA的核验，遵循eIDAS 2.0的技术要求。",
+        "en": "Regula said on December 8 that its IDV Platform and Document Reader SDK now verify credentials presented from European Digital Identity Wallets, letting businesses handle wallet credentials alongside physical documents and biometrics in one workflow. The feature covers Person Identification Data and Electronic Attestations of Attributes under the eIDAS 2.0 technical requirements.",
+        "es": "Regula anunció el 8 de diciembre que su plataforma IDV y su SDK de lectura verifican credenciales de carteras digitales europeas, lo que permite gestionarlas junto a documentos físicos y biometría en un mismo flujo. Cubre los datos de identidad personal y las declaraciones electrónicas de atributos conforme a los requisitos técnicos de eIDAS 2.0."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "Regula的远程凭证出示采用SD-JWT VC与mdoc两种格式，走OpenID4VP协议；近距离出示按ISO/IEC 18013-5标准处理。核验时会验证凭证电子签名、检查数据完整性，并依据欧洲信任框架判断签发方是否在欧盟或国家层面受信任。这套能力已在欧盟EUDI参考钱包、德国d-you钱包、法国Identité Partenaires与奥地利A-SIT Valera上测试通过。",
+        "en": "Remote presentation in Regula's implementation uses SD-JWT VC and mdoc formats over OpenID4VP, while proximity presentation follows ISO/IEC 18013-5. Verification checks the electronic signature, data integrity and whether the issuer is trusted at EU or national level under the European trust framework. The capabilities were tested across the EU's EUDI Reference Wallet, Germany's d-you wallet, France Identité Partenaires and Austria's A-SIT Valera.",
+        "es": "La presentación remota en la implementación de Regula usa los formatos SD-JWT VC y mdoc mediante OpenID4VP, y la presentación por proximidad sigue ISO/IEC 18013-5. La verificación comprueba la firma electrónica, la integridad de los datos y si el emisor es de confianza a nivel europeo o nacional. La función se probó con la cartera de referencia EUDI, la alemana d-you, la francesa Identité Partenaires y la austríaca A-SIT Valera."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "在开户等场景中，企业可通过Regula的平台直接向钱包请求所需身份数据，用户确认后回传经验证的凭证；若需要确认持有人身份，可再让用户自拍，由Regula的人脸识别与活体检测比对凭证中的人脸图像。按eIDAS 2.0，欧盟成员国须在2026年底前提供至少一种欧盟数字身份钱包，公共机构须接受，银行、金融与电信等特定私营机构须在2027年底前接受。",
+        "en": "In an account-opening flow, a business can request the needed identity data from the wallet through Regula's platform; the user approves and returns a verified credential. If the policy requires proof that the holder is present, Regula's face recognition and liveness checks compare a selfie against the portrait in the credential. Under eIDAS 2.0, member states must offer at least one EUDI Wallet by the end of 2026, public bodies must accept it, and certain private organizations in banking, finance and telecommunications must accept it by the end of 2027.",
+        "es": "En un proceso de apertura de cuenta, la empresa solicita al wallet los datos necesarios mediante la plataforma de Regula y el usuario aprueba la devolución de la credencial verificada. Si se exige demostrar que quien la presenta es su titular, el reconocimiento facial y la detección de vida comparan una selfi con la imagen del documento. Bajo eIDAS 2.0, los Estados miembros deben ofrecer al menos una cartera EUDI antes de fin de 2026, y organismos públicos y ciertos privados de banca, finanzas y telecomunicaciones deben aceptarla antes de fin de 2027."
+      }
+    }
+  ],
+  "whyItMatters": {
+    "zh": "Regula把eIDAS 2.0的钱包凭证核验做成可商用产品，核验方不必自建信任框架接入，直接调用平台即可同时处理钱包凭证、实体证件与生物识别。对银行和电信运营商而言，这把2027年底的强制受理义务变成可采购的现成能力，远程开户流程中上传实体证件照片的环节可换成钱包直接取数。对证件供应链，核验侧开始同时支持数字凭证与实体证件两条路径，读者需要关注的是钱包凭证与卡体核验如何在同一工作流里分配信任等级，而不是钱包替代了卡体。",
+    "en": "Regula turns eIDAS 2.0 wallet credential verification into a purchasable product, so relying parties can skip building their own trust-framework integration and handle wallet credentials, physical documents and biometrics through one platform. For banks and telecom operators, the mandatory acceptance deadline at the end of 2027 becomes an off-the-shelf capability, and the document-photo upload step in remote onboarding can be replaced by direct wallet data. For the document supply chain, verification now supports digital credentials and physical documents side by side; what matters is how trust levels are split between the two in one workflow, not whether a wallet replaces the card.",
+    "es": "Regula convierte la verificación de credenciales EUDI en un producto comercial, de modo que los verificadores no necesiten construir su propia integración del marco de confianza y gestionen carteras, documentos físicos y biometría en una sola plataforma. Para bancos y operadores, el plazo obligatorio de aceptación de 2027 se vuelve una capacidad lista para comprar, y la subida de fotos del documento puede sustituirse por datos obtenidos directamente del wallet. Para la cadena del documento, la verificación admite credenciales digitales y documentos físicos en paralelo; lo relevante es cómo se reparten los niveles de confianza en un mismo flujo, no si la cartera sustituye a la tarjeta."
+  },
+  "confidence": 0.66,
+  "ai": {
+    "model": "claude-opus-6",
+    "promptVersion": "identity-editor-2026-12-09"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-08T20:16:17.720Z",
+  "selected": [
+    {
+      "industry": "identity",
+      "slug": "innovatrics-osia-id-issuance-qualification",
+      "score": 0.78,
+      "reason": "region-floor",
+      "region": "europe",
+      "sourceDate": "2026-12-09"
+    },
+    {
+      "industry": "identity",
+      "slug": "st-kitts-facelane-3-second-corridor",
+      "score": 0.72,
+      "reason": "region-floor",
+      "region": "latam",
+      "sourceDate": "2026-12-09"
+    },
+    {
+      "industry": "banking",
+      "slug": "apple-pay-launches-in-pakistan-six-issuers",
+      "score": 0.62,
+      "reason": "region-floor",
+      "region": "apac",
+      "sourceDate": "2026-12-09"
+    },
+    {
+      "industry": "identity",
+      "slug": "dhs-440m-biometric-capture-idiq-awards",
+      "score": 0.88,
+      "reason": "region-floor",
+      "region": "north-america",
+      "sourceDate": "2026-12-09"
+    },
+    {
+      "industry": "banking",
+      "slug": "pingpong-mastercard-card-to-account-commercial",
+      "score": 0.6,
+      "reason": "industry-floor",
+      "region": "global",
+      "sourceDate": "2026-12-09"
+    },
+    {
+      "industry": "banking",
+      "slug": "synchrony-acquires-wayfair-credit-card-portfolio",
+      "score": 0.6,
+      "reason": "industry-floor",
+      "region": "north-america",
+      "sourceDate": "2026-12-09"
+    },
+    {
+      "industry": "identity",
+      "slug": "sumsub-us-mdl-verification-state-wallets",
+      "score": 0.7,
+      "reason": "fill",
+      "region": "north-america",
+      "sourceDate": "2026-12-09"
+    },
+    {
+      "industry": "identity",
+      "slug": "regula-eudi-wallet-credential-verification",
+      "score": 0.66,
+      "reason": "fill",
+      "region": "europe",
+      "sourceDate": "2026-12-09"
+    },
+    {
+      "industry": "banking",
+      "slug": "bank-of-china-henan-social-security-card-machines-award",
+      "score": 0.58,
+      "reason": "fill",
+      "region": "apac",
+      "sourceDate": "2026-12-09"
+    },
+    {
+      "industry": "banking",
+      "slug": "beam-mypinpad-beam-bolt-softpos-thailand",
+      "score": 0.58,
+      "reason": "fill",
+      "region": "apac",
+      "sourceDate": "2026-12-09"
+    }
+  ],
+  "alternates": [
+    {
+      "industry": "banking",
+      "slug": "mastercard-agent-pay-integrates-getnet-api",
+      "score": 0.55,
+      "reason": "fill"
+    },
+    {
+      "industry": "identity",
+      "slug": "cbp-verify-my-exit-live-face-geolocation",
+      "score": 0.55,
+      "reason": "fill"
+    }
+  ],
+  "expired": [],
+  "gaps": [
+    {
+      "region": "cis",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "mena",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "africa",
+      "note": "池内 0 条"
+    }
+  ],
+  "unaccounted": [],
+  "conflicts": [
+    {
+      "kind": "undated",
+      "detail": "banking/sbps-nomupay-japan-acquiring-licences 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true,
+      "resolution": "稿内三语摘要记事件日 12-07，在 72 小时窗内；但 banking 已有 5 条满额且 apac 已有入选稿，不调入"
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/yaan-rural-bank-social-security-card-issuance-award 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true,
+      "resolution": "公告日期 12-04，按本地零点折算已超 72 小时窗口（12-07 终审已同判），不调入"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "2026-12-09-identity-05",
+  "slug": "sumsub-us-mdl-verification-state-wallets",
+  "industry": "identity",
+  "region": "north-america",
+  "regions": [],
+  "tags": [
+    "mobile-id",
+    "verification"
+  ],
+  "status": "published",
+  "publishedAt": "2026-12-09T04:21:50+08:00",
+  "ingestedAt": "2026-12-09T03:10:00+08:00",
+  "originalLang": "en",
+  "sources": [
+    {
+      "name": "FF News",
+      "url": "https://ffnews.com/news/us-mobile-driver-s-license-verification-to-onboard-customers-without-doc-658b9263",
+      "lang": "en",
+      "publishedAt": "2026-12-07T00:00:00Z"
+    }
+  ],
+  "title": {
+    "zh": "Sumsub上线美国移动端驾照核验，接入加州与路易斯安那钱包",
+    "en": "Sumsub launches US mDL verification with California and Louisiana wallets",
+    "es": "Sumsub lanza verificación de mDL en EE. UU. con carteras de California y Luisiana"
+  },
+  "summary": {
+    "zh": "Sumsub在12月7日上线美国移动端驾照核验，接入加州CA DMV Wallet与路易斯安那LA Wallet，两者合计约410万注册用户。企业不再要求用户上传实体卡照片，而是从州钱包取得由签发方签名的身份数据；核验平均4.5秒，凭证与设备绑定，用户需以Face ID或密码解锁后授权共享。",
+    "en": "Sumsub launched US mobile driver's license verification on December 7, integrating California's CA DMV Wallet and Louisiana's LA Wallet, with about 4.1 million registered users between them. Businesses receive issuer-signed identity data from the state wallet instead of a photo of a physical card; checks average 4.5 seconds, the credential is bound to the device, and users unlock with Face ID or a passcode before consenting to share.",
+    "es": "Sumsub lanzó el 7 de diciembre la verificación de carné de conducir móvil en EE. UU., integrando CA DMV Wallet de California y LA Wallet de Luisiana, con unos 4,1 millones de usuarios registrados. Las empresas reciben datos firmados por el emisor desde la cartera estatal en lugar de una foto de la tarjeta física; la verificación tarda 4,5 segundos, la credencial está ligada al dispositivo y el usuario la desbloquea con Face ID o contraseña antes de compartirla."
+  },
+  "body": [
+    {
+      "kind": "p",
+      "text": {
+        "zh": "Sumsub在12月7日把移动端驾照核验加入其非证件验证方案，首批接入加州CA DMV Wallet与路易斯安那LA Wallet，两州钱包合计约410万注册用户。此前该企业已在2024年把非证件核验带到美国，此次是首次接入美国州级钱包。",
+        "en": "Sumsub added mobile driver's license verification to its Non-Doc Verification suite on December 7, starting with California's CA DMV Wallet and Louisiana's LA Wallet, which have about 4.1 million registered users combined. The company first brought non-documentary checks to the US in 2024; this is its first integration with US state wallets.",
+        "es": "Sumsub incorporó el 7 de diciembre la verificación del carné móvil a su suite Non-Doc, empezando por CA DMV Wallet de California y LA Wallet de Luisiana, con unos 4,1 millones de usuarios. La empresa llevó las verificaciones sin documento a EE. UU. en 2024; esta es su primera integración con carteras estatales estadounidenses."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "核验流程把用户从企业的开户页面转到所在州的钱包应用，用户用Face ID、密码或四位代码解锁并同意共享数据。加州用户桌面端扫二维码、手机端点深链打开钱包；路易斯安那用户把开户页给出的四位代码输入LA Wallet。Sumsub随后收到由签发方签名的身份信息，交叉核对后返回开户流程。",
+        "en": "The flow hands users from a business's onboarding page to their state wallet app, where they unlock with Face ID, a passcode or a four-digit code and consent to share data. California users scan a QR code on desktop or follow a deep link on mobile; Louisiana users enter a four-digit code into LA Wallet. Sumsub then receives an issuer-signed identity profile, cross-checks it and returns the user to finish onboarding.",
+        "es": "El flujo lleva al usuario de la página de alta de la empresa a la app de su estado, donde desbloquea con Face ID o código y autoriza el uso de datos. En California se escanea un código QR en escritorio o se abre un enlace profundo en móvil; en Luisiana se introduce un código de cuatro dígitos en LA Wallet. Sumsub recibe luego un perfil firmado por el emisor, lo contrasta y devuelve al usuario al proceso de alta."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "回传的字段包括姓名、出生日期、地址、驾照号、性别、人像照片以及签发与到期日期。Sumsub称平均核验用时4.5秒，其非证件核验方法覆盖50多个国家、超过50亿人，每年核验逾3000万名申请人，采用该方法的企业开户速度约为传统方式六倍。该上线基于2026年9月FinCEN与美国联邦银行机构确认：未过期的州签移动端驾照可在客户身份识别规则下作为身份证明文件使用。",
+        "en": "The returned profile includes name, date of birth, address, license number, gender, portrait and issue and expiry dates. Sumsub says checks take 4.5 seconds on average, its non-documentary methods cover more than 50 countries and 5 billion people, and it verifies over 30 million applicants a year; businesses using the method onboard about six times faster. The launch follows a September 2026 confirmation from FinCEN and federal banking agencies that unexpired state-issued mDLs can count as documentary identification under the Customer Identification Program rule.",
+        "es": "El perfil devuelto incluye nombre, fecha de nacimiento, dirección, número de licencia, sexo, retrato y fechas de emisión y caducidad. Sumsub afirma que la verificación tarda 4,5 segundos de media, sus métodos sin documento cubren más de 50 países y 5.000 millones de personas, y verifica más de 30 millones de solicitudes al año. El lanzamiento sigue a la confirmación de FinCEN y los organismos bancarios federales de septiembre de 2026 de que los mDL estatales vigentes pueden considerarse identificación documental."
+      }
+    }
+  ],
+  "whyItMatters": {
+    "zh": "这条核验侧的机制变化把开户时的身份数据来源从用户上传的实体卡照片换成签发方签名的州钱包记录，凭证和手机绑定、用户当面授权，伪造或编辑图片的空间被压缩。对 relying party 而言，4.5 秒的核验与 410 万用户的起始覆盖，让 mDL 从合规话题变成可上线的接入项；加州与路易斯安那两州的试点结果将决定其他州钱包是否跟进开放第三方核验。对证件供应链，核验端开始绕开实体卡影像，卡体的防伪重点与数字凭证的信任链需要在同一套风控里分工。",
+    "en": "The verification-side change replaces a user-uploaded photo of a physical card with an issuer-signed record from a state wallet, with the credential bound to the device and released only after user consent, leaving less room for edited or synthetic images. For relying parties, a 4.5-second check and an initial pool of 4.1 million wallet users turn mDL from a compliance topic into a shippable integration, and results in California and Louisiana will influence whether other states open wallets to third-party verifiers. For the document supply chain, verification is starting to bypass card imagery, so anti-counterfeit features on the card and the trust chain of the digital credential must be assigned distinct roles in one risk framework.",
+    "es": "El cambio en la verificación sustituye la foto de la tarjeta física subida por el usuario por un registro firmado por el emisor en la cartera estatal, ligado al dispositivo y liberado solo con consentimiento, lo que reduce el margen para imágenes manipuladas. Para quienes verifican, una comprobación de 4,5 segundos y 4,1 millones de usuarios iniciales convierten el mDL en una integración lista para usar; los resultados en California y Luisiana influirán en que otros estados abran sus carteras a verificadores externos. Para la cadena del documento, la verificación empieza a dejar atrás la imagen de la tarjeta, por lo que los elementos antifalsificación y la cadena de confianza digital deben repartir funciones en un mismo marco de riesgo."
+  },
+  "confidence": 0.7,
+  "ai": {
+    "model": "claude-opus-6",
+    "promptVersion": "identity-editor-2026-12-09"
+  }
+}
