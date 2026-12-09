@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-10-banking-06",
+  "slug": "mastercard-agent-pay-getnet-acquiring-api",
+  "industry": "banking",
+  "region": "latam",
+  "regions": [
+    "europe"
+  ],
+  "tags": [
+    "acquiring",
+    "tokenization"
+  ],
+  "status": "published",
+  "publishedAt": "2026-12-10T04:19:34+08:00",
+  "ingestedAt": "2026-12-10T02:30:11+08:00",
+  "originalLang": "es",
+  "sources": [
+    {
+      "name": "Mobile Time",
+      "url": "https://www.mobiletime.com.br/noticias/07/12/2026/mastercard-getnet-agente/",
+      "lang": "es",
+      "publishedAt": "2026-12-07T22:02:00-03:00"
+    }
+  ],
+  "title": {
+    "zh": "万事达 Agent Pay 接入 Getnet 收单 API",
+    "en": "Mastercard Agent Pay plugs into Getnet acquiring API",
+    "es": "Mastercard Agent Pay se integra a la API de adquirencia de Getnet"
+  },
+  "summary": {
+    "zh": "Mastercard 于 12 月 7 日把代理支付方案 Agent Pay 接入 Getnet 的全球 API 平台，让商户把 AI 代理接进结帐流程。Agent Pay 负责识别代理、验证消费者意图、令牌化与认证，Getnet 提供电商收单基础设施，安全由 passkey 支撑。Getnet 今年 3 月已参与 Mastercard 在拉美与欧洲的实时代理交易。",
+    "en": "Mastercard plugged its Agent Pay solution into Getnet global API platform on December 7, letting merchants connect AI agents to checkout. Agent Pay handles agent recognition, consumer intent validation, tokenization and authentication, while Getnet supplies the e-commerce acquiring infrastructure, with passkeys backing security. Getnet took part in Mastercard first real-time agentic transactions in Latin America and Europe in March.",
+    "es": "Mastercard integró el 7 de diciembre su solución Agent Pay en la plataforma global de API de Getnet, permitiendo a los comercios conectar agentes de IA al proceso de pago. Agent Pay se encarga del reconocimiento del agente, la validación de la intención del consumidor, la tokenización y la autenticación, mientras Getnet aporta la infraestructura de adquirencia de comercio electrónico, con passkeys como respaldo de seguridad. Getnet participó en marzo en las primeras transacciones agénicas en tiempo real de Mastercard en América Latina y Europa."
+  },
+  "body": [
+    {
+      "kind": "p",
+      "text": {
+        "zh": "Mastercard 于 12 月 7 日宣布把 AI 代理支付方案 Mastercard Agent Pay 集成到 Getnet 的全球 API 平台，商户可借此让 AI 代理接入自己的结帐流程。按发布说明，代理支付所需的识别、消费者意图验证、令牌化与认证由 Agent Pay 承担，Getnet 提供全球电商收单基础设施。安全环节使用 passkey，让消费者在手机、笔记本或平板上确认身份，以核实支付经过授权。",
+        "en": "Mastercard announced on December 7 that it had integrated its AI agent payment solution, Mastercard Agent Pay, into Getnet global API platform, allowing merchants to connect AI agents to their checkout. Under the release, Agent Pay handles agent recognition, consumer intent validation, tokenization and authentication, while Getnet supplies the global e-commerce acquiring infrastructure. Security uses passkeys so consumers confirm their identity on a phone, laptop or tablet, verifying that a payment is authorised.",
+        "es": "Mastercard anunció el 7 de diciembre que integró su solución de pago con agentes de IA, Mastercard Agent Pay, en la plataforma global de API de Getnet, permitiendo a los comercios conectar agentes de IA a su proceso de pago. Según el comunicado, Agent Pay se encarga del reconocimiento del agente, la validación de la intención del consumidor, la tokenización y la autenticación, mientras Getnet aporta la infraestructura global de adquirencia de comercio electrónico. La seguridad usa passkeys para que el consumidor confirme su identidad en un teléfono, portátil o tableta y verifique que el pago está autorizado."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "Getnet 早在今年 3 月就参与过 Mastercard 在拉美与欧洲完成的首批实时代理交易；Mastercard 在 6 月正式推出面向机器的 Agent Pay for Machines，处理高频、小额、低延迟的程序化交易。这次把 Agent Pay 放进 Getnet 的通用 API 平台，意味着代理支付从试点能力变成收单侧可被商户直接调用的接口，但发布稿未披露接入商户名单、时间表或交易规模。",
+        "en": "Getnet had already taken part in March in the first real-time agentic transactions Mastercard completed in Latin America and Europe; Mastercard formally launched Agent Pay for Machines in June for high-frequency, low-value, low-latency programmatic transactions. Placing Agent Pay inside Getnet general-purpose API platform turns agent payments from a trial capability into an interface merchants can call directly on the acquiring side, though the release disclosed no merchant list, timeline or transaction scale.",
+        "es": "Getnet ya había participado en marzo en las primeras transacciones agénicas en tiempo real que Mastercard completó en América Latina y Europa; Mastercard lanzó formalmente Agent Pay for Machines en junio para transacciones programáticas de alta frecuencia, bajo valor y baja latencia. Integrar Agent Pay en la plataforma general de API de Getnet convierte los pagos agénicos de una capacidad de prueba en una interfaz que los comercios pueden invocar directamente en el lado de la adquirencia, aunque el comunicado no reveló lista de comercios, calendario ni volumen de transacciones."
+      }
+    }
+  ],
+  "whyItMatters": {
+    "zh": "Agent Pay 进入 Getnet 的收单 API，把代理支付从卡组织的示范项目推进到商户可调用的收单接口：商户不必自建代理识别与意图验证，令牌化和认证由 Mastercard 与 Getnet 分层承担。对拉美收单市场而言，这意味着机器发起的交易开始复用现有电商收单轨道，而不是另起炉灶。对卡组织而言，Getnet 在拉美和欧洲的商户基础为代理支付提供了现成的分发面，有助于把这类交易留在卡网络上。发布稿未给出接入商户、时间表或规模，当前只能判定为能力的渠道化落地，实际交易量仍待观察。",
+    "en": "Putting Agent Pay into Getnet acquiring API moves agent payments from a scheme demonstration to an interface merchants can call: merchants no longer build their own agent recognition and intent validation, with tokenization and authentication split between Mastercard and Getnet. For the Latin American acquiring market, this means machine-initiated transactions begin to reuse existing e-commerce rails instead of starting new ones. For the network, Getnet merchant base across Latin America and Europe offers a ready distribution surface that keeps such transactions on card rails. No merchants, timeline or scale were disclosed, so this is a channelising of capability for now and real transaction volume remains to be seen.",
+    "es": "Integrar Agent Pay en la API de adquirencia de Getnet lleva los pagos agénicos de una demostración de la red a una interfaz que los comercios pueden invocar: ya no necesitan construir su propio reconocimiento de agentes y validación de intención, con tokenización y autenticación repartidas entre Mastercard y Getnet. Para el mercado de adquirencia de América Latina, esto significa que las transacciones iniciadas por máquinas empiezan a reutilizar las vías de comercio electrónico existentes. Para la red, la base de comercios de Getnet en América Latina y Europa ofrece una superficie de distribución que mantiene estas operaciones en las vías de tarjeta. No se divulgaron comercios, calendario ni escala, así que por ahora es una canalización de capacidades y el volumen real está por verse."
+  },
+  "confidence": 0.55,
+  "ai": {
+    "model": "claude-opus-6",
+    "promptVersion": "editor-banking-2026-12"
+  }
+}

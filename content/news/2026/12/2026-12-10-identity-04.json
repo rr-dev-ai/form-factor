@@ -1,0 +1,66 @@
+{
+  "id": "2026-12-10-identity-03",
+  "slug": "x9-84-2026-biometric-security-standard-revision",
+  "industry": "identity",
+  "region": "global",
+  "regions": [],
+  "tags": [
+    "biometrics",
+    "pki"
+  ],
+  "status": "published",
+  "publishedAt": "2026-12-10T04:19:34+08:00",
+  "ingestedAt": "2026-12-10T03:35:00+08:00",
+  "originalLang": "en",
+  "sources": [
+    {
+      "name": "ID Tech",
+      "url": "https://idtechwire.com/x9-publishes-revised-biometric-security-standard-for-financial-services-its-first-update-since-2018/",
+      "lang": "en",
+      "publishedAt": "2026-12-09T00:00:00Z"
+    },
+    {
+      "name": "X9",
+      "url": "https://www.businesswire.com/news/home/20261209783287/en/X9-Issues-Updated-Standard-for-Biometric-Information-Increasing-Security-and-Usability",
+      "lang": "en"
+    }
+  ],
+  "title": {
+    "zh": "X9 发布生物识别信息管理标准 X9.84-2026",
+    "en": "X9 publishes revised biometric security standard X9.84-2026",
+    "es": "X9 publica la norma revisada X9.84-2026 sobre biometría"
+  },
+  "summary": {
+    "zh": "美国金融服务标准委员会 X9 发布修订版标准 X9.84-2026《生物识别信息管理与安全》，这是该标准自 2018 年以来的首次更新。新版澄清了对移动设备等基于设备的生物识别的要求，区分生物识别数据的传输与存储，并把附录从八个精简至五个。X9 是 ANSI 认可的美国金融服务标准制定机构。",
+    "en": "The Accredited Standards Committee X9 has published X9.84-2026, Biometric Information Management and Security, its first revision since 2018. The new version clarifies requirements for device-based biometrics such as mobile devices, separates the transmission and storage of biometric data, and consolidates annexes from eight to five. X9 is the ANSI-accredited body developing standards for the US financial services industry.",
+    "es": "El Comité de Normas Acreditado X9 publicó X9.84-2026, Gestión y Seguridad de la Información Biométrica, su primera revisión desde 2018. La nueva versión aclara los requisitos para la biometría basada en dispositivos como los móviles, separa la transmisión y el almacenamiento de datos biométricos y reduce los anexos de ocho a cinco. X9 es el organismo acreditado por ANSI que desarrolla normas para la industria de servicios financieros de EE. UU."
+  },
+  "body": [
+    {
+      "kind": "p",
+      "text": {
+        "zh": "美国金融服务标准委员会 X9 于 12 月 9 日发布修订版标准 X9.84-2026《生物识别信息管理与安全》，标准文本已在 ANSI 网站上架。X9.84 为金融服务中的个人身份鉴权规定生物识别使用框架，说明各类生物识别技术及其应用问题、实现架构，以及管理生物识别信息的最低安全要求，并给出控制目标与从业者建议。上一版于 2018 年发布。",
+        "en": "The Accredited Standards Committee X9 published the revised standard X9.84-2026, Biometric Information Management and Security, on December 9, with the text available on the ANSI website. X9.84 sets a framework for using biometrics in authenticating individuals in financial services, describing biometric technologies and their application issues, implementation architectures, minimum security requirements for managing biometric information, control objectives and recommendations. The previous edition was issued in 2018.",
+        "es": "El Comité de Normas Acreditado X9 publicó el 9 de diciembre la norma revisada X9.84-2026, Gestión y Seguridad de la Información Biométrica, cuyo texto está disponible en el sitio de ANSI. X9.84 establece un marco para el uso de biometría en la autenticación de personas en servicios financieros, describiendo las tecnologías biométricas y sus problemas de aplicación, arquitecturas de implementación, requisitos mínimos de seguridad para gestionar la información biométrica, objetivos de control y recomendaciones. La edición anterior data de 2018."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "新版 X9.84 澄清了对移动设备等基于设备的生物识别的要求。X9 指出，部分行业做法依赖设备端生物识别，而这些做法通常无法满足该标准为金融服务设定的登记、验证与识别要求。2026 版还描述了能够满足生物识别验证控制目标的多类架构，明确区分生物识别数据的传输与存储，并把附录由八个合并为五个。",
+        "en": "The revised X9.84 clarifies requirements for device-based biometrics such as mobile devices. X9 notes that some industry practices rely on on-device biometrics that typically cannot meet the enrollment, verification and identification requirements the standard sets for financial services. The 2026 version also describes architectures that can meet the control objectives for biometric validation, draws a separation between the transmission and the storage of biometric data, and consolidates the annexes from eight to five.",
+        "es": "La revisión de X9.84 aclara los requisitos para la biometría basada en dispositivos como los móviles. X9 señala que algunas prácticas del sector dependen de biometría en el dispositivo que normalmente no puede cumplir los requisitos de inscripción, verificación e identificación que la norma establece para servicios financieros. La versión de 2026 describe además arquitecturas capaces de satisfacer los objetivos de control de la validación biométrica, separa la transmisión y el almacenamiento de los datos biométricos y reduce los anexos de ocho a cinco."
+      }
+    }
+  ],
+  "whyItMatters": {
+    "zh": "X9.84-2026 把面向金融服务的生物识别鉴权要求更新到新版本，距离上一版已隔八年，移动设备端生物识别不满足登记、验证与识别要求这一判断被写进标准正文。对银行与支付机构的身份核验集成方而言，这意味着只依赖手机本地人脸或指纹解锁的流程，不能据以声称符合 X9.84，需要回到标准设定的架构与控制目标重新设计验证环节。对生物识别供应商而言，传输与存储被明确分开，产品文档与合规论证要分别覆盖两条链路。X9 通过 ISO 金融服务技术委员会 TC68 的美国技术顾问组身份参与国际标准工作，这份修订对后续金融服务生物识别规范的走向有参考意义；标准属推荐性框架，实际合规义务取决于各机构是否将其纳入自身政策与合同约定。",
+    "en": "X9.84-2026 updates the biometric authentication requirements for financial services for the first time in eight years, and the judgement that on-device biometrics on mobile phones cannot meet enrollment, verification and identification requirements is now written into the standard. For banks and payment institutions integrating identity checks, a flow relying only on local face or fingerprint unlock cannot claim X9.84 conformance and must revisit the verification step against the standard architectures and control objectives. For biometric vendors, transmission and storage are explicitly separated, so product documentation and conformance arguments must address the two paths separately. X9 serves as the US technical advisory group to ISO technical committee TC68 on financial services, so the revision is a reference point for where financial biometrics standards are heading. The standard is a recommended framework, and actual compliance obligations depend on whether institutions adopt it into their own policies and contracts.",
+    "es": "X9.84-2026 actualiza por primera vez en ocho años los requisitos de autenticación biométrica para servicios financieros, y el juicio de que la biometría local en móviles no cumple los requisitos de inscripción, verificación e identificación queda escrito en el texto de la norma. Para bancos e instituciones de pago que integran verificaciones de identidad, un flujo que dependa solo del desbloqueo facial o dactilar local no puede declarar conformidad con X9.84 y debe revisar la etapa de verificación según las arquitecturas y objetivos de control de la norma. Para los proveedores biométricos, la transmisión y el almacenamiento quedan separados explícitamente, por lo que la documentación del producto y los argumentos de conformidad deben cubrir ambos caminos. X9 actúa como grupo asesor técnico de EE. UU. ante el comité TC68 de ISO sobre servicios financieros, de modo que la revisión sirve de referencia sobre la dirección de las normas de biometría financiera. La norma es un marco recomendado y las obligaciones reales dependen de que las instituciones la incorporen a sus políticas y contratos."
+  },
+  "confidence": 0.62,
+  "ai": {
+    "model": "claude-opus-6",
+    "promptVersion": "editor-identity-2026-12-10"
+  }
+}

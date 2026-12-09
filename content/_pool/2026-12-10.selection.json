@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-09T20:16:26.406Z",
+  "selected": [
+    {
+      "industry": "banking",
+      "slug": "rakbank-jaywan-mastercard-cobadged-credit-card",
+      "score": 0.62,
+      "reason": "region-floor",
+      "region": "mena",
+      "sourceDate": "2026-12-10"
+    },
+    {
+      "industry": "identity",
+      "slug": "cyprus-secunet-egate-border-biometrics-contract",
+      "score": 0.6,
+      "reason": "region-floor",
+      "region": "europe",
+      "sourceDate": "2026-12-10"
+    },
+    {
+      "industry": "banking",
+      "slug": "mastercard-agent-pay-getnet-acquiring-api",
+      "score": 0.55,
+      "reason": "region-floor",
+      "region": "latam",
+      "sourceDate": "2026-12-10"
+    },
+    {
+      "industry": "identity",
+      "slug": "drc-onip-margins-biometric-id-enrolment-starts",
+      "score": 0.52,
+      "reason": "region-floor",
+      "region": "africa",
+      "sourceDate": "2026-12-10"
+    },
+    {
+      "industry": "banking",
+      "slug": "lithic-strata-visa-intelligent-commerce-tokenization",
+      "score": 0.58,
+      "reason": "region-floor",
+      "region": "north-america",
+      "sourceDate": "2026-12-10"
+    },
+    {
+      "industry": "identity",
+      "slug": "sri-lanka-infosys-sludi-national-digital-id-signing",
+      "score": 0.72,
+      "reason": "region-floor",
+      "region": "apac",
+      "sourceDate": "2026-12-10"
+    },
+    {
+      "industry": "identity",
+      "slug": "x9-84-2026-biometric-security-standard-revision",
+      "score": 0.62,
+      "reason": "fill",
+      "region": "global",
+      "sourceDate": "2026-12-10"
+    },
+    {
+      "industry": "identity",
+      "slug": "hunan-e-passport-security-server-single-source",
+      "score": 0.62,
+      "reason": "fill",
+      "region": "apac",
+      "sourceDate": "2026-12-10"
+    },
+    {
+      "industry": "banking",
+      "slug": "ifast-ocean-plastic-multicurrency-visa-card",
+      "score": 0.6,
+      "reason": "manual",
+      "region": "apac",
+      "sourceDate": "2026-12-09"
+    }
+  ],
+  "alternates": [
+    {
+      "industry": "identity",
+      "slug": "suzhou-xiangcheng-endorsement-verification-equipment-award",
+      "score": 0.6,
+      "reason": "fill"
+    },
+    {
+      "industry": "identity",
+      "slug": "cbp-verify-my-exit-live-face-geolocation",
+      "score": 0.55,
+      "reason": "fill"
+    }
+  ],
+  "expired": [
+    {
+      "slug": "cib-zhongshan-social-card-instant-issuing-award",
+      "eventAt": "2026-12-06T16:00:00.000Z",
+      "hours": 76
+    },
+    {
+      "slug": "cangzhou-bank-hejian-social-card-issuance-outsourcing",
+      "eventAt": "2026-12-06T16:00:00.000Z",
+      "hours": 76
+    }
+  ],
+  "gaps": [
+    {
+      "region": "cis",
+      "note": "池内 0 条"
+    }
+  ],
+  "unaccounted": [],
+  "conflicts": [
+    {
+      "kind": "undated",
+      "detail": "banking/ebay-bread-financial-world-elite-mastercard 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true,
+      "resolution": "eBay 新闻室 12-09 发布，事件在 72h 窗内；但只是既有 World Elite 卡档位加返现权益，无卡体、令牌或受理机制变化，按既有判据动作门不过，不调入"
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/hdfc-pixel-times-co-branded-credit-card 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true,
+      "resolution": "CNBC-TV18 12-10 03:22 IST 发布、事件 12-09，在 72h 窗内；DIY 品牌包与返现仅在既有卡号上改权益，卡体与机制未变，动作门不过，不调入"
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/ifast-ocean-plastic-multicurrency-visa-card 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true,
+      "resolution": "Lowyat.NET 12-09 发布、事件 12-08，在 72h 窗内；回收海洋塑料卡体在具名发卡机构与具名市场上线，按规模商用与替换门收，补 publishedAt 后 manual 调入"
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/sbps-nomupay-japan-acquiring-licences 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true,
+      "resolution": "沿用 12-08/12-09 裁决：事件日 12-07 在窗，但当日池无此稿、12-08 与 12-09 池已正当拒；无新增可核具体物，不调入"
+    },
+    {
+      "kind": "cross-industry-duplicate",
+      "detail": "banking/mastercard-agent-pay-integrates-getnet-api 与 banking/mastercard-agent-pay-getnet-acquiring-api 报道同一事件",
+      "resolved": true,
+      "resolution": "同一 Mobile Time 源同一事件；保留已在 selected 的 banking/mastercard-agent-pay-getnet-acquiring-api（acquiring + tokenization 标签更贴），12-09 旧池副本不入"
+    }
+  ]
+}

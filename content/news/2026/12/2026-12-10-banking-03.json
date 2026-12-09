@@ -1,0 +1,61 @@
+{
+  "id": "2026-12-10-banking-05",
+  "slug": "lithic-strata-visa-intelligent-commerce-tokenization",
+  "industry": "banking",
+  "region": "north-america",
+  "regions": [],
+  "tags": [
+    "tokenization",
+    "issuing"
+  ],
+  "status": "published",
+  "publishedAt": "2026-12-10T04:19:34+08:00",
+  "ingestedAt": "2026-12-10T02:30:11+08:00",
+  "originalLang": "en",
+  "sources": [
+    {
+      "name": "PYMNTS",
+      "url": "https://www.pymnts.com/newswire-announcements/lithic-enables-ai-agent-payments-powered-by-visa-intelligent-commerce/",
+      "lang": "en",
+      "publishedAt": "2026-12-08T00:00:00-05:00"
+    }
+  ],
+  "title": {
+    "zh": "Lithic 推 Strata，为 AI 代理支付发令牌",
+    "en": "Lithic launches Strata tokenization layer for agent payments",
+    "es": "Lithic lanza Strata, una capa de tokenización para pagos de agentes"
+  },
+  "summary": {
+    "zh": "发卡处理平台 Lithic 于 12 月 8 日推出 Lithic Strata，用 Visa Intelligent Commerce 为 AI 代理支付提供令牌化。平台经 API 申请一次性支付凭证，Visa 生成的令牌只在设定额度内可用，不暴露底层卡号。Lithic 兼具发卡处理商与 Visa Agent Enabler 角色，该功能面向美国境内合格 Visa 卡项目私测。",
+    "en": "Issuer processor Lithic launched Lithic Strata on December 8, using Visa Intelligent Commerce to tokenize AI agent payments. Platforms request single-use credentials through an API, and Visa issues a token valid only within set limits, without exposing the underlying card number. Lithic acts as both issuer processor and Visa Agent Enabler; the feature is in private beta for eligible US Visa card programmes.",
+    "es": "La plataforma de procesamiento de emisión Lithic lanzó el 8 de diciembre Lithic Strata, que usa Visa Intelligent Commerce para tokenizar pagos de agentes de IA. Las plataformas solicitan credenciales de un solo uso mediante una API y Visa emite un token válido solo dentro de límites definidos, sin exponer el número de tarjeta. Lithic actúa como procesador emisor y como Visa Agent Enabler; la función está en beta privada para programas de tarjetas Visa elegibles en EE. UU."
+  },
+  "body": [
+    {
+      "kind": "p",
+      "text": {
+        "zh": "Lithic 于 12 月 8 日发布 Lithic Strata，把发卡、授权与争议处理接到同一控制层，令牌化服务由 Visa Intelligent Commerce 提供。客户授权 AI 代理购物后，平台通过 Lithic 的 API 请求一次性支付凭证，Lithic 完成令牌化流程，Visa 生成的凭证只在本次购买的额度内可用，购物时不向代理暴露真实卡号。",
+        "en": "Lithic released Lithic Strata on December 8, bringing issuing, authorisation and dispute handling into one control layer, with tokenization supplied by Visa Intelligent Commerce. Once a customer authorises an AI agent to shop, the platform requests a single-use payment credential through Lithic API; Lithic runs the tokenization and Visa issues a credential usable only within that purchase limits, so the real card number is never exposed to the agent.",
+        "es": "Lithic lanzó el 8 de diciembre Lithic Strata, que reúne emisión, autorización y gestión de disputas en una sola capa de control, con tokenización provista por Visa Intelligent Commerce. Cuando un cliente autoriza a un agente de IA a comprar, la plataforma solicita una credencial de un solo uso mediante la API de Lithic; Lithic ejecuta la tokenización y Visa emite una credencial válida solo dentro de los límites de esa compra, sin exponer el número real de la tarjeta."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "Visa 负责按额度核验这笔购买，卡项目还可用 Lithic 的多变量规则集，按购买意图进一步限制支出。Lithic 同时是发卡处理商与 Visa Agent Enabler，卡项目无需自行对接 Visa 即可通过其 API 申请代理支付令牌；该能力与 Lithic 现有的授权智能和反欺诈工具并行。Lithic Strata 目前面向其平台上符合条件的美国 Visa 卡项目开放私测，未披露客户名单与费率。",
+        "en": "Visa checks the purchase against the limits, and card programmes can apply Lithic multivariate rule sets to further constrain spend by buyer intent. Lithic is both issuer processor and a Visa Agent Enabler, so programmes can request agentic payment tokens through its API without a direct Visa integration; the capability runs alongside Lithic existing authorisation intelligence and fraud tools. Lithic Strata is in private beta for eligible US Visa card programmes on its platform, with no named customers or pricing disclosed.",
+        "es": "Visa verifica la compra contra los límites y los programas de tarjetas pueden aplicar los conjuntos de reglas multivariadas de Lithic para restringir aún más el gasto según la intención del comprador. Lithic es a la vez procesador emisor y Visa Agent Enabler, por lo que los programas pueden solicitar tokens de pago agénico mediante su API sin integrarse directamente con Visa; la capacidad funciona junto a las herramientas de autorización y fraude existentes de Lithic. Lithic Strata está en beta privada para programas de tarjetas Visa elegibles en EE. UU. en su plataforma, sin clientes ni precios divulgados."
+      }
+    }
+  ],
+  "whyItMatters": {
+    "zh": "Lithic Strata 把令牌化从「人持卡支付」扩展到「代理代付」：代理拿到的是一次性、限额外凭证，卡组织的令牌化机制成为授权入口，而不是把卡号交给软件。对发卡处理商而言，这把单一 API 变成代理支付的发卡与风控中枢，平台不必自建与卡组织的对接，降低了接入门槛。对卡组织而言，Visa 借 Agent Enabler 角色把令牌化能力嵌入新一代机器发起交易，把这批交易留在卡轨道上，而不是让它们转向账户对账户的实时支付。目前仅为美国私测、无客户与费率披露，商业规模尚不能判断。",
+    "en": "Lithic Strata extends tokenization from cardholder payments to agent-initiated ones: the agent receives a single-use credential capped at a limit, and the network tokenization mechanism becomes the authorisation gate rather than handing a card number to software. For issuer processors, a single API turns into the issuing and risk-control hub for agent payments, so platforms avoid building their own scheme integration. For the network, the Agent Enabler role embeds tokenization into a new class of machine-initiated transactions and keeps them on card rails instead of ceding them to account-to-account real-time payments. It remains a US-only private beta with no named customers or pricing, so commercial scale cannot yet be judged.",
+    "es": "Lithic Strata extiende la tokenización del pago con tarjeta al pago iniciado por agentes: el agente recibe una credencial de un solo uso con un límite, y la tokenización de la red se convierte en la puerta de autorización en lugar de entregar el número de tarjeta al software. Para los procesadores emisores, una sola API se convierte en el centro de emisión y control de riesgo de los pagos agénicos, evitando integraciones propias con la red. Para la red, el rol de Agent Enabler inserta la tokenización en una nueva clase de transacciones iniciadas por máquinas y las mantiene en las vías de tarjeta. Sigue siendo una beta privada en EE. UU. sin clientes ni precios divulgados, por lo que aún no se puede juzgar su escala comercial."
+  },
+  "confidence": 0.58,
+  "ai": {
+    "model": "claude-opus-6",
+    "promptVersion": "editor-banking-2026-12"
+  }
+}
