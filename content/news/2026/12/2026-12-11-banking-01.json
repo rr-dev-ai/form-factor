@@ -1,0 +1,69 @@
+{
+  "id": "2026-12-11-banking-07",
+  "slug": "fnb-zambia-swoo-pay-contactless",
+  "industry": "banking",
+  "region": "africa",
+  "regions": [],
+  "tags": [
+    "issuing",
+    "tokenization"
+  ],
+  "status": "published",
+  "publishedAt": "2026-12-11T04:20:46+08:00",
+  "ingestedAt": "2026-12-11T02:30:55+08:00",
+  "originalLang": "en",
+  "sources": [
+    {
+      "name": "Mwebantu",
+      "url": "https://mwebantu.com/fnb-zambia-launches-swoo-pay-to-expand-digital-payment-access/",
+      "lang": "en",
+      "publishedAt": "2026-12-10T00:00:00Z"
+    }
+  ],
+  "title": {
+    "zh": "FNB 赞比亚上线 Swoo Pay，Visa 卡可绑手机非接支付",
+    "en": "FNB Zambia launches Swoo Pay, putting Visa cards on Android phones for contactless payment",
+    "es": "FNB Zambia lanza Swoo Pay y lleva tarjetas Visa a móviles Android para pago sin contacto"
+  },
+  "summary": {
+    "zh": "12 月 10 日，First National Bank 赞比亚分行推出 Swoo Pay，允许 FNB Visa 持卡人把卡片绑定到兼容的 Android 手机，在支持非接的终端上直接拍手机付款，无需携带实体卡。Visa 赞比亚称该方案通过令牌化保护支付凭证，暂不支持苹果设备。",
+    "en": "On 10 December, First National Bank Zambia launched Swoo Pay, letting FNB Visa cardholders link their cards to compatible Android phones and tap to pay at contactless terminals without carrying the physical card. Visa Zambia says the solution protects payment credentials through tokenisation; Apple devices are not supported yet.",
+    "es": "El 10 de diciembre, First National Bank Zambia lanzó Swoo Pay, que permite vincular tarjetas Visa FNB a móviles Android compatibles y pagar sin contacto sin llevar la tarjeta física. Visa Zambia señala que protege credenciales mediante tokenización; aún no admite dispositivos Apple."
+  },
+  "body": [
+    {
+      "kind": "p",
+      "text": {
+        "zh": "First National Bank 赞比亚分行在 12 月 10 日发布 Swoo Pay，这是一款让用户用兼容 Android 手机做非接支付的数字方案。FNB 的 Visa 持卡人把卡片绑定到手机后，可在支持非接的支付终端上直接拍手机完成交易，用于本地与境外消费，不必携带实体卡。",
+        "en": "First National Bank Zambia launched Swoo Pay on 10 December, a digital solution for contactless payments using compatible Android phones. FNB Visa cardholders link a card to the phone and tap at contactless-enabled payment terminals for local and international purchases without carrying the physical card.",
+        "es": "First National Bank Zambia lanzó Swoo Pay el 10 de diciembre, una solución de pago sin contacto con móviles Android compatibles. Los titulares de tarjetas Visa FNB vinculan la tarjeta al móvil y acercan el dispositivo a terminales sin contacto para compras locales e internacionales."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "所有 FNB Visa 卡都可使用 Swoo Pay，除标准卡交易费用外不额外收费。Visa 赞比亚国家经理 Amon Magunje 在发布会上说，这一方案通过令牌化保护支付凭证，也是建立在当地非接支付增长之上。目前 Swoo Pay 仅支持兼容的 Android 智能手机，不支持苹果设备。",
+        "en": "All FNB Visa cards are eligible for Swoo Pay, with no charge beyond standard card transaction fees. Visa Zambia country manager Amon Magunje said at the launch that the solution protects payment credentials through tokenisation and builds on growth in local contactless payments. Swoo Pay currently works on compatible Android smartphones only and is not supported on Apple devices.",
+        "es": "Todas las tarjetas Visa FNB son elegibles, sin cargos adicionales a las comisiones estándar. El directivo de Visa Zambia, Amon Magunje, indicó que la solución protege credenciales con tokenización. Por ahora solo funciona en móviles Android compatibles y no en dispositivos Apple."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "FNB 赞比亚零售银行业务主管 Mwamba Musambo 代表首席执行官 Kapumpe Chola 出席发布。客户可通过客服电话 362、就近网点或银行官网了解更多信息。",
+        "en": "FNB Zambia retail banking executive Mwamba Musambo represented chief executive Kapumpe Chola at the launch. Customers can learn more through the 362 hotline, branch visits or the bank website.",
+        "es": "El directivo de banca minorista Mwamba Musambo representó al consejero delegado Kapumpe Chola en el lanzamiento. Los clientes pueden informarse en la línea 362, sucursales o el sitio web del banco."
+      }
+    }
+  ],
+  "whyItMatters": {
+    "zh": "FNB 赞比亚的上线把非接支付的载体从实体卡移到 Android 手机，受理端仍是既有非接终端，变化集中在凭证侧：Visa 卡号被换成设备上的令牌，持卡人无需携带卡片即可在原有终端完成交易。对当地市场，这意味着一笔已经发行的 Visa 卡存量可以不必换卡就接入移动非接，推广成本主要落在手机兼容性上。Swoo Pay 暂不支持苹果设备，说明这类钱包方案在非洲市场仍是分平台推进，受理终端侧无需改造的特点使它可以先在 Android 装机量内铺开。对卡组织与发卡行，这是一条把令牌化从后台机制变成前台产品的落地路径。",
+    "en": "The FNB Zambia launch moves the contactless payment instrument from a physical card to an Android phone while acceptance stays on existing contactless terminals; the change is on the credential side, where the Visa card number is replaced by a token on the device. For the local market, an existing base of issued Visa cards gains mobile contactless without reissuing cards, with rollout cost driven mainly by handset compatibility. The lack of Apple support shows such wallet products still roll out platform by platform in African markets, and the absence of terminal-side changes lets it scale within Android installed base first. For schemes and issuers, this is a path that turns tokenisation from a background mechanism into a customer-facing product.",
+    "es": "El lanzamiento de FNB Zambia traslada el instrumento de pago sin contacto de la tarjeta física al móvil Android, manteniendo los terminales existentes; el cambio está en la credencial, donde el número de tarjeta se sustituye por un token en el dispositivo. La base ya emitida de tarjetas Visa gana pago móvil sin reemisión. La ausencia de soporte Apple muestra un despliegue por plataformas, y la falta de cambios en terminales permite escalar primero en Android."
+  },
+  "confidence": 0.52,
+  "ai": {
+    "model": "claude-opus-6",
+    "promptVersion": "editor-banking-2026-12-11"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-10T20:19:19.790Z",
+  "selected": [
+    {
+      "industry": "banking",
+      "slug": "mastercard-agent-pay-integrates-getnet-api",
+      "score": 0.55,
+      "reason": "region-floor",
+      "region": "latam",
+      "sourceDate": "2026-12-09"
+    },
+    {
+      "industry": "banking",
+      "slug": "fnb-zambia-swoo-pay-contactless",
+      "score": 0.52,
+      "reason": "region-floor",
+      "region": "africa",
+      "sourceDate": "2026-12-11"
+    },
+    {
+      "industry": "banking",
+      "slug": "cpi-prepaidusa-exclusive-card-production",
+      "score": 0.62,
+      "reason": "region-floor",
+      "region": "north-america",
+      "sourceDate": "2026-12-11"
+    },
+    {
+      "industry": "identity",
+      "slug": "suzhou-xiangcheng-endorsement-verification-equipment-award",
+      "score": 0.6,
+      "reason": "region-floor",
+      "region": "apac",
+      "sourceDate": "2026-12-10"
+    },
+    {
+      "industry": "banking",
+      "slug": "xflow-visa-principal-membership-gift-city",
+      "score": 0.6,
+      "reason": "fill",
+      "region": "apac",
+      "sourceDate": "2026-12-11"
+    },
+    {
+      "industry": "banking",
+      "slug": "pliant-sabre-us-virtual-cards",
+      "score": 0.58,
+      "reason": "fill",
+      "region": "north-america",
+      "sourceDate": "2026-12-11"
+    }
+  ],
+  "alternates": [
+    {
+      "industry": "banking",
+      "slug": "aleta-pismo-visa-issuing-singapore",
+      "score": 0.55,
+      "reason": "fill"
+    },
+    {
+      "industry": "banking",
+      "slug": "everbright-changsha-social-security-card-kiosks",
+      "score": 0.55,
+      "reason": "fill"
+    },
+    {
+      "industry": "banking",
+      "slug": "aci-agentic-commerce-suite",
+      "score": 0.5,
+      "reason": "fill"
+    }
+  ],
+  "expired": [
+    {
+      "slug": "cib-zhongshan-social-card-instant-issuing-award",
+      "eventAt": "2026-12-06T16:00:00.000Z",
+      "hours": 100
+    },
+    {
+      "slug": "cangzhou-bank-hejian-social-card-issuance-outsourcing",
+      "eventAt": "2026-12-06T16:00:00.000Z",
+      "hours": 100
+    },
+    {
+      "slug": "cbp-verify-my-exit-live-face-geolocation",
+      "eventAt": "2026-12-07T16:36:10.000Z",
+      "hours": 76
+    }
+  ],
+  "gaps": [
+    {
+      "region": "cis",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "mena",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "europe",
+      "note": "池内 0 条"
+    }
+  ],
+  "unaccounted": [],
+  "conflicts": [
+    {
+      "kind": "undated",
+      "detail": "banking/ebay-bread-financial-world-elite-mastercard 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/hdfc-pixel-times-co-branded-credit-card 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true
+    }
+  ]
+}
