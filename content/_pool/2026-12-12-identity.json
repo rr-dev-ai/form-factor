@@ -1,0 +1,229 @@
+{
+  "date": "2026-12-12",
+  "industry": "identity",
+  "startedAt": "2026-12-12T03:14:00+08:00",
+  "drafts": [],
+  "rejected": [
+    {
+      "title": "欧盟理事会与议会就欧洲商业钱包达成临时协议",
+      "url": "https://idtechwire.com/eu-council-and-parliament-reach-provisional-deal-on-european-business-wallets/",
+      "reason": "范围门不过：商业钱包面向企业与自雇者证明企业身份、授权代表与电子签章，标的是法人身份，不是护照/身份证/mDL 三类自然人凭证；与历史芬兰 Procivis 法人身份口径一致刷掉。"
+    },
+    {
+      "title": "Unico 全球上线 Human Token，把自拍转成可复用标识符",
+      "url": "https://idtechwire.com/unico-announces-global-launch-of-human-token-which-turns-a-selfie-into-a-reusable-identifier/",
+      "reason": "范围门+共同限制第2条不过：标的是金融机构/电商的账户重复开户与接管反欺诈，用自拍生成人脸向量令牌，不是三类凭证载体或核验终端；且该令牌10月底已首发，本次为既有能力的全球推广。"
+    },
+    {
+      "title": "DHS 把 Thales、IDEMIA NSS、Archer 加入 4.407 亿美元生物采集合同",
+      "url": "https://idtechwire.com/dhs-adds-thales-idemia-nss-and-archer-to-440-7-million-biometric-capture-device-contract/",
+      "reason": "duplicate-of-2026-12-09-identity-01：同一 IDIQ 采购载体（上限4.407亿美元、五条技术轨道、签约日12-07）的承包商名册由11家18份增至14家25份，属同一合同进度更新，不是新授标事件。"
+    },
+    {
+      "title": "斯里兰卡把临时数字身份推迟到2027年1月推出",
+      "url": "https://www.biometricupdate.com/202612/sri-lanka-pushes-interim-digital-id-rollout-to-january",
+      "reason": "duplicate-of-2026-12-10-identity-01：同一 SLUDI 项目、同一 Infosys 主系统集成商协议（12-09 签署）的排期更新与首批用户细节，非新事件。"
+    },
+    {
+      "title": "ComplyCube 与 Sumsub 备战2027年私营部门 mDL 核验",
+      "url": "https://www.biometricupdate.com/202612/complycube-sumsub-preparing-for-private-sector-mdl-verifications-in-2027",
+      "reason": "duplicate-of-2026-12-09-identity-05：Sumsub 支持加州 CA DMV Wallet 与路易斯安那 LA Wallet 的 mDL 核验12-09已发布；ComplyCube 部分为借 DVLA/AAMVA 数据做市场预览表态，无新发布或参数。"
+    },
+    {
+      "title": "塞浦路斯授 secunet 建生物识别边境通关系统（换源）",
+      "url": "https://www.biometricupdate.com/202612/cyprus-taps-secunet-for-biometric-border-checks-as-it-prepares-to-join-schengen",
+      "reason": "duplicate-of-2026-12-10-identity-02：同一 secunet 合同（2机场9海港1测试中心、对接EES），昨日已发布，本次为换源重述。"
+    },
+    {
+      "title": "利比里亚众议院推翻否决，批准5200万美元国家身份证特许协议",
+      "url": "https://www.liberianobserver.com/news/house-makes-u-turn/article_aa476732-a709-404e-99d7-e8c32313f273.html",
+      "reason": "动作门不过：12-10 众议院表决推翻11-18否决、把 OeSD 特许协议送参议院，仍是立法程序反复；协议未交割、参议院未批，此前11-05/11-19已按同一授权争议口径刷，不构成新授标。"
+    },
+    {
+      "title": "尼日利亚确认2025年移民系统泄露，英国调查护照数据外泄",
+      "url": "https://idtechwire.com/nigeria-confirms-2025-immigration-breach-as-uk-investigates-possible-exposure-of-british-passport-data/",
+      "reason": "范围门不过：数据泄露与安全事件明确不收。"
+    },
+    {
+      "title": "巴西 ANPD 发布年龄保证指南，2027年3月前适配",
+      "url": "https://idtechwire.com/brazils-anpd-publishes-age-assurance-guide-gives-providers-until-march-2027-to-adapt/",
+      "reason": "范围门不过：标的是在线服务的年龄核验，非护照/身份证/mDL 三类凭证的载体、签发或受理。"
+    },
+    {
+      "title": "澳大利亚登记儿童在线隐私码，要求服务核验用户是否儿童",
+      "url": "https://idtechwire.com/australia-registers-childrens-online-privacy-code-requiring-services-to-check-whether-users-are-children/",
+      "reason": "范围门不过：账号年龄核验，非三类凭证链路。"
+    },
+    {
+      "title": "阿根廷布宜诺斯艾利斯省通过在线博彩法，要求实时人脸核验",
+      "url": "https://idtechwire.com/buenos-aires-province-passes-online-betting-law-requiring-real-time-face-checks/",
+      "reason": "范围门不过：博彩账号的实时人脸与活体核验，非三类凭证的签发或受理核验终端。"
+    },
+    {
+      "title": "TRACE 法案要求 AI 模型平台收集上传者身份证、登记下载者",
+      "url": "https://idtechwire.com/trace-act-would-require-ai-model-platforms-to-collect-ids-from-uploaders-and-register-downloaders/",
+      "reason": "范围门+动作门不过：提案要求平台收集身份信息，标的是 AI 模型上传者账号，且为未成法的议案。"
+    },
+    {
+      "title": "Mitek 2026财年收入创纪录2.006亿美元",
+      "url": "https://idtechwire.com/mitek-reports-record-200-6-million-in-fiscal-2026-revenue-as-fraud-and-identity-becomes-majority-of-sales/",
+      "reason": "动作门不过：财报与收入结构盘点，无凭证形态或机制变化。"
+    },
+    {
+      "title": "英国扩大移民执法中的实时人脸识别",
+      "url": "https://www.biometricupdate.com/202612/uk-expands-live-facial-recognition-for-immigration-enforcement-amid-oversight-concerns",
+      "reason": "范围门不过：执法用途的实时人脸识别，非三类凭证的核验终端。"
+    },
+    {
+      "title": "AI 密码学警告考验欧洲数字身份钱包计划",
+      "url": "https://www.biometricupdate.com/202612/ai-cryptography-warnings-test-europes-digital-identity-wallet-plans",
+      "reason": "动作门不过：围绕 P-256 与后量子迁移的观点与风险讨论，无版本号、无产品发布或认证事件；与12-11池爱沙尼亚质疑同口径。"
+    },
+    {
+      "title": "英国留在欧盟钱包之外，银行面对两套数字身份制度",
+      "url": "https://www.biometricupdate.com/202612/banks-face-two-digital-identity-regimes-as-uk-stays-out-of-eu-wallet",
+      "reason": "动作门不过：制度比较与观点分析，无具体授标、规范版本或产品发布。"
+    },
+    {
+      "title": "HarmonEyes 用眼动估算年龄，宣称准确率超99%",
+      "url": "https://www.biometricupdate.com/202612/harmoneyes-claims-over-99-accuracy-for-eye-tracking-age-checks",
+      "reason": "范围门不过：年龄估算产品，不是三类凭证载体或核验终端。"
+    },
+    {
+      "title": "YouTube 向无频道成年人开放人脸相似检测",
+      "url": "https://www.biometricupdate.com/202612/youtube-opens-facial-likeness-detection-to-adults-without-channels",
+      "reason": "范围门不过：平台深伪/相似检测，注册时提交证件照片用于账号核验，非三类凭证链路。"
+    },
+    {
+      "title": "上海边检总站证件阅读机维保项目成交",
+      "url": "https://www.ccgp.gov.cn/cggg/zygg/cjgg/202612/t20261211_27866651.htm",
+      "reason": "动作门不过：为3个旅检口岸在用证件阅读机采购一年续费升级与维保服务，属既有设备运维，非新设备采购或形态变化。"
+    },
+    {
+      "title": "潜江市公安局出入境自助设备验收结果公告",
+      "url": "https://ccgp-hubei.gov.cn/ysjg/202612/ysjg_a2ad70b3e7ed44fb8350f598aaa9f7ca.html",
+      "reason": "动作门不过：验收结果公告，合同编号429005-2025-02030-001、验收日2026-09-21，无设备型号、数量与金额，且非新采购节点。"
+    },
+    {
+      "title": "宁波市政务服务中心公安局信息化设备采购中标",
+      "url": "https://www.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261211_27859924.htm",
+      "reason": "范围门不过：标的为集群服务器、基础软件与网络安全设备，非证件载体、签发或核验终端。"
+    },
+    {
+      "title": "皇岗出入境边防检查站视频监控平台维保成交",
+      "url": "https://www.ccgp.gov.cn/cggg/zygg/cjgg/202612/t20261211_27864217.htm",
+      "reason": "范围门+动作门不过：视频监控平台维保服务，非三类凭证链路，且属运维。"
+    },
+    {
+      "title": "新疆出入境边防检查总站数据库中间件及视频智能化采购中标",
+      "url": "https://ggzy.xinjiang.gov.cn/xinjiangggzy_new/jyxx/001004/001004005/20261211/11010000394295801.html",
+      "reason": "范围门不过：标的为数据库、中间件与视频智能化软件，非证件载体或核验终端。"
+    },
+    {
+      "title": "江西萍乡交警新一轮号牌采购单一来源成交",
+      "url": "https://ggzy.jiangxi.gov.cn/jyxx/002006/002006004/20261211/2b94ac0d-17e1-45ca-a474-9068788039e5.html",
+      "reason": "范围门不过：机动车号牌非护照/身份证/mDL 三类凭证。"
+    },
+    {
+      "title": "菲律宾外交部2026年已签发250万本护照",
+      "url": "https://www.pna.gov.ph/article/dfa-issues-25m-passports-since-start-of-2026-lazaro",
+      "reason": "动作门不过：累计签发量盘点，无载体形态或签发机制变化。"
+    },
+    {
+      "title": "捷克内政部遭网络攻击，全国停办护照与身份证",
+      "url": "https://political.org/2026/12/11/cyberattack-on-czech-interior-ministry-halts-passport-id-and-drivers-license-services-nationwide",
+      "reason": "范围门不过：网络攻击导致的服务中断，属安全事件，非凭证形态或机制变化。"
+    },
+    {
+      "title": "泰国TH-AI Passport招标围标争议，反对党质询",
+      "url": "https://thai.news/news/thailand/thai-opposition-grills-government-th-ai-passport-tor-rigging",
+      "reason": "范围门+动作门不过：TH-AI Passport 实为向500万公民免费提供生成式AI工具的订阅项目，非护照凭证；内容为议会质询争议，非授标节点。"
+    },
+    {
+      "title": "越南新山一机场拟扩自助闸机并于2027年采外国人生物数据",
+      "url": "https://news.tuoitre.vn/foreign-travellers-may-soon-use-autogates-at-ho-chi-minh-city-airport-for-entry-exit-103261210230020815.htm",
+      "reason": "动作门不过：12-10 商业圆桌会上的计划表态，无授标、无具体设备数量或合同；新山一闸机扩容11-25已按同口径发过。"
+    },
+    {
+      "title": "沙特利雅得机场启用电子护照生物识别闸机",
+      "url": "https://saudipress.com/saudi-arabia-s-riyadh-airport-introduces-biometric-e-passport-gates-for-seamless-travel",
+      "reason": "时效无法核定+动作门不过：页面无发布日期，无法确认在72小时窗口内；且为无参数无承接方的启用表述，历史多次按此口径刷。"
+    },
+    {
+      "title": "印度海运局BSID 2.0 生物海员证平台",
+      "url": "https://dgma.gov.in/crew-division/crew-biometric-seafarer-identification-document",
+      "reason": "范围门+动作门不过：海员证非护照/身份证/mDL 三类凭证，页面为平台功能说明与累计发卡盘点，无近期事件日期。"
+    },
+    {
+      "title": "斯里兰卡数字身份协议的主权与数据质疑",
+      "url": "https://themorningtelegraph.com/53729",
+      "reason": "duplicate-of-2026-12-10-identity-01：同一 Infosys SLUDI 协议的评论质疑稿，非新事件。"
+    },
+    {
+      "title": "刚果（金）选用加纳Margins建国家身份系统（换源）",
+      "url": "https://gifttechmedia.com/drc-partners-ghana-s-margins-id-group-for-15-year-national-id-programme",
+      "reason": "duplicate-of-2026-12-10-identity-06：同一 ONIP×Margins 15年PPP，12-10已发布，本次为换源。"
+    },
+    {
+      "title": "德勤调查称人们在三条件下更愿与政府共享数据",
+      "url": "https://www.biometricupdate.com/202612/deloitte-finds-people-are-more-willing-to-share-data-with-governments-under-three-conditions",
+      "reason": "动作门不过：公众意愿调查报告，无凭证形态或机制变化。"
+    },
+    {
+      "title": "Europol 上线跨境警务记录检索门户",
+      "url": "https://www.biometricupdate.com/202612/europol-launches-portal-for-cross-border-police-records-searches",
+      "reason": "范围门不过：执法警务记录检索，非三类凭证链路。"
+    },
+    {
+      "title": "ICE 仍把被拘留者指纹寄给USCIS",
+      "url": "https://www.biometricupdate.com/202612/ice-still-mails-detainee-fingerprints-to-uscis-as-trump-administration-appeals-biometrics-ruling",
+      "reason": "范围门不过：移民执法中的生物识别流程争议，非凭证载体或核验终端。"
+    },
+    {
+      "title": "坦桑尼亚把指纹识别扩展到3271家HIV诊所",
+      "url": "https://www.biometricupdate.com/202612/tanzania-expands-fingerprint-identification-for-hiv-care-to-3271-facilities",
+      "reason": "范围门不过：医疗场景的患者身份去重，非三类凭证。"
+    },
+    {
+      "title": "世界银行敦促各国跨公共服务共享数字身份基础设施",
+      "url": "https://www.biometricupdate.com/202612/world-bank-urges-governments-to-share-digital-id-infrastructure-across-public-services",
+      "reason": "动作门不过：倡议与观点，无具体项目、授标或规范版本。"
+    },
+    {
+      "title": "ICMPD 的 Monika Weber 谈打击证件欺诈与跨境犯罪",
+      "url": "https://identityweek.net/monika-weber-on-icmpds-role-in-combating-document-fraud-and-cross-border-crime/",
+      "reason": "动作门不过：人物访谈，无具体事件或可核参数。"
+    },
+    {
+      "title": "沈阳公安出入境24小时自助服务报道",
+      "url": "https://epaper.syd.com.cn/syrb/h5/html5/2026-12/11/content_121057_20092911.htm",
+      "reason": "动作门不过：自助填表/拍照/取证服务的使用报道，无新采购、设备型号或机制变化。"
+    },
+    {
+      "title": "老挝上线国家数字身份系统",
+      "url": "https://laospost.com/laos-launches-national-digital-id-system-to-boost-e-governance",
+      "reason": "时效无法核定+动作门不过：原文无任何发布日期，无法确认在72小时窗口内（历史11-09已按同口径刷）；且无具名供应商、规模或版本号。"
+    },
+    {
+      "title": "肯尼亚西部Huduma中心部署MBIS-ABIS V5，5分钟出无犯罪记录证明",
+      "url": "https://peopledaily.digital/news/western-kenya-huduma-centres-issuing-police-clearance-certificates-in-under-5-minutes",
+      "reason": "范围门不过：MBIS-ABIS V5 签发的标的是警察无犯罪记录证明（PCC），非护照/身份证/mDL 三类凭证；且为受理点增设，无凭证载体或签发机制变化。"
+    },
+    {
+      "title": "成都海关2026年监管装备采购成交26.36万元",
+      "url": "http://chengdu.customs.gov.cn/chengdu_customs/2026-12/11/article_2026121116020271732.html",
+      "reason": "范围门无法判定：公告未列标的清单，无法确认是否涉及证件阅读/核验终端，无可核具体物。"
+    },
+    {
+      "title": "南非内政部延长Smart ID办理时间至节日期间",
+      "url": "https://www.citizen.co.za/brakpan-herald/news-headlines/local-news/2026/12/11/home-affairs-extends-service-hours",
+      "reason": "动作门不过：延长办公时间与绿本退役期限均为既有政策重申与服务安排；2027年在银行网点引入首次申请为计划表态。12-11池已按同口径刷。"
+    }
+  ],
+  "stats": {
+    "candidates": 43,
+    "written": 3,
+    "skippedByDedup": 6
+  },
+  "finishedAt": "2026-12-11T19:18:10.197Z"
+}

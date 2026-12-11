@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-11T20:17:24.295Z",
+  "selected": [
+    {
+      "industry": "banking",
+      "slug": "adyen-royal-jordanian-airlines-14-markets",
+      "score": 0.58,
+      "reason": "region-floor",
+      "region": "mena",
+      "sourceDate": "2026-12-12"
+    },
+    {
+      "industry": "banking",
+      "slug": "pliant-keewe-embedded-business-cards-eu",
+      "score": 0.55,
+      "reason": "region-floor",
+      "region": "europe",
+      "sourceDate": "2026-12-12"
+    },
+    {
+      "industry": "banking",
+      "slug": "aci-agentic-commerce-suite",
+      "score": 0.5,
+      "reason": "region-floor",
+      "region": "north-america",
+      "sourceDate": "2026-12-11"
+    },
+    {
+      "industry": "banking",
+      "slug": "nbc-acquires-absa-bank-tanzania",
+      "score": 0.6,
+      "reason": "region-floor",
+      "region": "africa",
+      "sourceDate": "2026-12-12"
+    },
+    {
+      "industry": "identity",
+      "slug": "anhui-second-gen-id-card-raw-material-single-source",
+      "score": 0.62,
+      "reason": "region-floor",
+      "region": "apac",
+      "sourceDate": "2026-12-12"
+    },
+    {
+      "industry": "identity",
+      "slug": "philippines-naia-78-upgraded-e-gates",
+      "score": 0.58,
+      "reason": "industry-floor",
+      "region": "apac",
+      "sourceDate": "2026-12-12"
+    },
+    {
+      "industry": "identity",
+      "slug": "xinjiang-medical-university-person-id-verification-terminals",
+      "score": 0.55,
+      "reason": "industry-floor",
+      "region": "apac",
+      "sourceDate": "2026-12-12"
+    },
+    {
+      "industry": "banking",
+      "slug": "bts-bangkok-270-emv-readers-krungthai",
+      "score": 0.6,
+      "reason": "fill",
+      "region": "apac",
+      "sourceDate": "2026-12-12"
+    }
+  ],
+  "alternates": [
+    {
+      "industry": "banking",
+      "slug": "dashen-bank-virtual-mastercard-ethiopia",
+      "score": 0.55,
+      "reason": "fill"
+    },
+    {
+      "industry": "banking",
+      "slug": "aleta-pismo-visa-issuing-singapore",
+      "score": 0.55,
+      "reason": "fill"
+    },
+    {
+      "industry": "banking",
+      "slug": "dcom-digital-visa-card-remittance-wallet",
+      "score": 0.55,
+      "reason": "fill"
+    }
+  ],
+  "expired": [
+    {
+      "slug": "everbright-changsha-social-security-card-kiosks",
+      "eventAt": "2026-12-08T06:56:00.000Z",
+      "hours": 85
+    },
+    {
+      "slug": "cib-zhongshan-social-card-instant-issuing-award",
+      "eventAt": "2026-12-06T16:00:00.000Z",
+      "hours": 124
+    },
+    {
+      "slug": "cangzhou-bank-hejian-social-card-issuance-outsourcing",
+      "eventAt": "2026-12-06T16:00:00.000Z",
+      "hours": 124
+    }
+  ],
+  "gaps": [
+    {
+      "region": "cis",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "latam",
+      "note": "池内 0 条"
+    }
+  ],
+  "unaccounted": [],
+  "conflicts": [
+    {
+      "kind": "undated",
+      "detail": "banking/ebay-bread-financial-world-elite-mastercard 的 sources 缺 publishedAt，无法判定时效",
+      "resolution": "12-11 banking 池已以 duplicate-of-2026-12-10-banking-02 正当拒稿，同一 eBay×Bread 联名卡 12-10 已发布；且 banking 已入选 5 条达行业上限，不调入。",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/hdfc-pixel-times-co-branded-credit-card 的 sources 缺 publishedAt，无法判定时效",
+      "resolution": "当日 banking 池已以 duplicate-of-2026-12-10-banking-03 正当拒稿，同一 HDFC PIXEL Times 卡 12-10 已发布；且 banking 已入选 5 条达行业上限，不调入。",
+      "resolved": true
+    }
+  ]
+}

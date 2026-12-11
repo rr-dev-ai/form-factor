@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-12",
+  "industry": "banking",
+  "startedAt": "2026-12-12T02:31:00+08:00",
+  "drafts": [
+    {
+      "id": "2026-12-12-banking-01",
+      "slug": "dcom-digital-visa-card-remittance-wallet",
+      "industry": "banking",
+      "region": "apac",
+      "regions": [],
+      "tags": [
+        "issuing",
+        "digital-wallet"
+      ],
+      "originalLang": "en",
+      "sources": [
+        {
+          "name": "DCOM Money Express",
+          "url": "https://sendmoney.co.jp/en",
+          "lang": "en",
+          "publishedAt": "2026-12-11T02:19:00+09:00"
+        }
+      ],
+      "title": {
+        "zh": "DCOM 上线数字 Visa 预付卡，汇款钱包可直接注资",
+        "en": "DCOM launches digital Visa prepaid card funded from its remittance wallet",
+        "es": "DCOM lanza tarjeta prepago Visa digital financiada desde su monedero de remesas"
+      },
+      "summary": {
+        "zh": "12 月 11 日，日本汇款服务商 D. Communications 在其 DCOM Money Express 应用内上线 DCOM 数字 Visa 卡。这是一款由合作发卡机构发行的虚拟预付卡，用户可把汇款钱包余额转入卡内用于线上商户支付，资金有效期为转入后 6 个月与卡片有效期两者中较早者。",
+        "en": "On 11 December, Japanese remittance provider D. Communications launched the DCOM Digital Visa Card inside its DCOM Money Express app. The virtual prepaid card is issued by a partner card issuer; users move balances from their remittance wallet into the card for online merchant payments, with funds valid until the earlier of six months after transfer or the card expiry date.",
+        "es": "El 11 de diciembre, el proveedor japonés de remesas D. Communications lanzó la DCOM Digital Visa Card en su aplicación DCOM Money Express. Es una tarjeta prepago virtual emitida por un emisor asociado; los usuarios transfieren saldo de su monedero de remesas a la tarjeta para pagos en línea, con vigencia de seis meses desde la transferencia o la caducidad de la tarjeta."
+      },
+      "body": [
+        {
+          "kind": "p",
+          "text": {
+            "zh": "D. Communications 在 12 月 11 日宣布，从当天起在其 DCOM Money Express 应用内提供 DCOM 预付卡，卡组织为 Visa，由合作发卡机构发行。公司称此举把服务从国际汇款扩展到日常支付。",
+            "en": "D. Communications announced on 11 December that, from that day, it offers the DCOM Prepaid Card inside its DCOM Money Express app. The card runs on Visa and is issued by a partner card issuer. The company said the move extends its service from international remittances into everyday payments.",
+            "es": "D. Communications anunció el 11 de diciembre que, desde esa fecha, ofrece la DCOM Prepaid Card en su aplicación DCOM Money Express. La tarjeta opera sobre Visa y es emitida por un emisor asociado."
+          }
+        },
+        {
+          "kind": "p",
+          "text": {
+            "zh": "DCOM 数字 Visa 卡为虚拟卡，用户在手机上即可查看卡号等卡信息并直接支付。资金来自 DCOM Money Express 的汇款钱包：用户先按预设指令把资金转入 DCOM 支付钱包，再用于卡支付；转入后不能转回汇款钱包。",
+            "en": "The DCOM Digital Visa Card is virtual: customers view their card details on a phone and pay directly. Funds come from the DCOM Money Express remittance wallet. Users first move money, under an advance instruction, into a DCOMPay wallet for card payments; once transferred, funds cannot be moved back to the remittance wallet.",
+            "es": "La DCOM Digital Visa Card es virtual: los clientes consultan los datos de la tarjeta en el teléfono y pagan directamente. Los fondos provienen del monedero de remesas DCOM Money Express y se transfieren a un monedero DCOMPay para el pago; una vez transferidos, no pueden volver."
+          }
+        },
+        {
+          "kind": "p",
+          "text": {
+            "zh": "卡内资金的有效期取两个日期中较早者：转入日起 6 个月内的指定到期日，或卡片自身到期日。因到期等原因无法用于卡支付的资金按条款退回。申请卡片与转账均在应用内完成，需通过 DCOM 的身份核验与审核。",
+            "en": "Funds are valid until the earlier of a designated expiry within six months of transfer or the card own expiry. Money that can no longer be used for card payments is returned under the terms. Card application and transfers both happen in the app, subject to DCOM identity verification and screening.",
+            "es": "Los fondos son válidos hasta la fecha más próxima: un vencimiento designado dentro de los seis meses posteriores a la transferencia o el vencimiento de la tarjeta. El saldo no utilizable se devuelve según las condiciones. La solicitud y las transferencias se hacen en la aplicación, sujetas a verificación de identidad."
+          }
+        }
+      ],
+      "whyItMatters": {
+        "zh": "这张卡把汇款钱包与线上支付账户打通：在日本的外籍居民此前主要把 DCOM 当作汇款通道，如今可把到账资金直接用于线上消费，不必先提现到银行账户再绑卡。对发卡与处理侧，合作机构提供 Visa 预付卡与 BIN，DCOM 只需管理钱包与资金指令，避开了自建发卡处理的合规与系统投入。六个月资金有效期也意味着这条链路更接近短期周转，而非长期账户。",
+        "en": "The card links a remittance wallet to online spending. Foreign residents in Japan previously used DCOM mainly to send money home; received funds can now pay online merchants without first cashing out to a bank account and linking a card. On the issuing side, the partner supplies the Visa prepaid card and BIN, so DCOM manages only the wallet and funding instructions, avoiding the compliance and systems cost of in-house issuing. The six-month validity makes this a short-term spending rail rather than a standing account.",
+        "es": "La tarjeta conecta el monedero de remesas con el gasto en línea. Los residentes extranjeros en Japón usaban DCOM para enviar dinero; ahora pueden pagar en línea sin retirar a un banco. El emisor asociado aporta la tarjeta Visa y el BIN, y DCOM gestiona solo el monedero, evitando el coste de emitir tarjetas propio. La vigencia de seis meses la acerca a un gasto de corto plazo."
+      },
+      "confidence": 0.55,
+      "ai": {
+        "model": "claude-opus-6",
+        "promptVersion": "editor-banking-2026-12-12"
+      }
+    },
+    {
+      "id": "2026-12-12-banking-06",
+      "slug": "dashen-bank-virtual-mastercard-ethiopia",
+      "industry": "banking",
+      "region": "africa",
+      "regions": [],
+      "tags": [
+        "issuing"
+      ],
+      "originalLang": "en",
+      "sources": [
+        {
+          "name": "Addis Fortune",
+          "url": "https://addisfortune.news/?p=47227",
+          "lang": "en",
+          "publishedAt": "2026-12-11T00:00:00+03:00"
+        }
+      ],
+      "title": {
+        "zh": "埃塞 Dashen 银行联手万事达推出虚拟卡，供跨境线上支付",
+        "en": "Ethiopia Dashen Bank launches virtual Mastercard for cross-border online payments",
+        "es": "Dashen Bank de Etiopía lanza Mastercard virtual para pagos en línea transfronterizos"
+      },
+      "summary": {
+        "zh": "12 月 11 日消息，埃塞俄比亚 Dashen Bank 与万事达合作推出 Dashen Virtual Card，客户可通过银行 Super App 进行国际线上支付，覆盖 Alibaba、Amazon、Netflix 等平台，并可接收境外汇款。此次发卡依据埃塞央行 FXD/04/2026 号指令——该指令放宽外汇管制，允许银行向外币账户持有人发放国际认可支付卡。银行同时上线基于 Fayda 数字身份的开户服务。",
+        "en": "On 11 December, Ethiopia Dashen Bank partnered with Mastercard to launch the Dashen Virtual Card, letting customers make international online payments through the bank Super App on platforms such as Alibaba, Amazon and Netflix and receive remittances from abroad. The launch follows central bank Directive FXD/04/2026, which eased foreign-exchange rules and allows banks to issue internationally recognised payment cards to foreign-currency account holders. The bank also introduced digital onboarding using Fayda ID verification.",
+        "es": "El 11 de diciembre, Dashen Bank de Etiopía lanzó con Mastercard la Dashen Virtual Card para pagos internacionales en línea desde su Super App, en plataformas como Alibaba, Amazon y Netflix. El lanzamiento sigue la directiva FXD/04/2026 del banco central, que flexibiliza el cambio de divisas y permite emitir tarjetas internacionales a titulares de cuentas en moneda extranjera."
+      },
+      "body": [
+        {
+          "kind": "p",
+          "text": {
+            "zh": "Dashen Bank 与万事达合作推出的 Dashen Virtual Card 在 12 月 11 日见报。这是一张虚拟卡，客户可通过银行的 Super App 即时获取并使用，用于国际线上支付，包括 Alibaba、Amazon 与 Netflix 等平台。",
+            "en": "The Dashen Virtual Card from Dashen Bank and Mastercard was reported on 11 December. It is a virtual card that customers obtain and use instantly through the bank Super App for international online payments, including on Alibaba, Amazon and Netflix.",
+            "es": "La Dashen Virtual Card de Dashen Bank y Mastercard se reportó el 11 de diciembre. Es una tarjeta virtual que se obtiene al instante desde la Super App del banco para pagos internacionales en línea."
+          }
+        },
+        {
+          "kind": "p",
+          "text": {
+            "zh": "除线上消费外，这张卡还支持客户接收境外汇款，超出传统支付工具的功能范围。此前埃塞俄比亚国家银行发布 FXD/04/2026 号指令，放宽外汇管制，允许银行在减少文件要求的前提下，向外币账户持有人发放国际认可的支付卡，为这类产品提供了监管基础。",
+            "en": "Beyond online spending, the card also lets customers receive remittances from abroad, extending past traditional payment tools. The National Bank of Ethiopia issued Directive FXD/04/2026, easing foreign-exchange rules so banks can issue internationally recognised payment cards to foreign-currency account holders with fewer documents, providing the regulatory basis for this product.",
+            "es": "Además del gasto en línea, la tarjeta permite recibir remesas del exterior. El Banco Nacional de Etiopía emitió la directiva FXD/04/2026 que flexibiliza el cambio de divisas y permite a los bancos emitir tarjetas internacionales a titulares de cuentas en moneda extranjera con menos documentos."
+          }
+        },
+        {
+          "kind": "p",
+          "text": {
+            "zh": "Dashen Bank 称这是埃塞俄比亚首张集成在超级应用内的虚拟万事达卡。随卡片一同上线的还有数字开户服务：客户可用 Fayda 数字身份在 Super App 内完成开户核验。银行表示此举意在提升数字支付的可及性。",
+            "en": "Dashen Bank describes the card as the first Super App-integrated virtual Mastercard in Ethiopia. Launched alongside the card is a digital onboarding service that lets customers open accounts in the Super App using Fayda ID verification. The bank says the move aims to improve access to digital payments.",
+            "es": "Dashen Bank describe la tarjeta como la primera Mastercard virtual integrada en una Super App en Etiopía. Junto con ella se lanzó un servicio de apertura digital de cuentas con verificación de identidad Fayda."
+          }
+        }
+      ],
+      "whyItMatters": {
+        "zh": "这张虚拟卡的关键不在卡本身，而在监管与开户两条链路同时打开：央行放宽外汇后，外币账户持有人才有了合规发卡的依据，Fayda 数字身份又让远程开户成为可能。对埃塞俄比亚的收单与跨境支付生态，这意味着长期依赖现金与非正式渠道的群体第一次能用国际卡在主流平台消费与收款。对万事达而言，借本地银行的超级应用切入，是在东非新兴市场铺设发卡入口的一步；后续要看其他银行是否跟随央行指令推出同类卡。",
+        "en": "The significance lies in the regulatory and onboarding paths opening together: only after the central bank eased foreign-exchange rules could foreign-currency account holders be issued cards lawfully, and Fayda digital ID makes remote account opening possible. For Ethiopias acquiring and cross-border ecosystem, groups long reliant on cash now gain an international card for mainstream platforms. For Mastercard, entering through a local bank super app is a step to build issuing presence in East Africa; the test is whether other banks follow with similar cards.",
+        "es": "Lo clave es que se abren a la vez la vía regulatoria y la de apertura de cuentas: tras la flexibilización del banco central, los titulares de cuentas en divisa pueden recibir tarjetas, y Fayda permite abrir cuentas a distancia. Para el ecosistema etíope, grupos que dependían del efectivo acceden a una tarjeta internacional. Para Mastercard, entrar por la Super App de un banco local es un paso en África Oriental."
+      },
+      "confidence": 0.55,
+      "ai": {
+        "model": "claude-opus-6",
+        "promptVersion": "editor-banking-2026-12-12"
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "title": "Yuze 与 Visa 合作为阿联酋中小企业扩展数字支付",
+      "url": "https://thepaypers.com/payments/news/yuze-and-visa-partner-to-expand-digital-payments-for-uae-smes",
+      "reason": "过不了共同限制第 1 条：双方未指明首发产品、卡型或规模，仅称分阶段推出数字支付与财务管理工具，无具名发卡行或卡量，属无具体物的通稿。"
+    },
+    {
+      "title": "Wero 进入奥地利，PSA 加入 EPI 成为主会员",
+      "url": "https://thepaypers.com/payments/news/wero-secures-austrian-entry-as-psa-joins-epi-as-principal-member",
+      "reason": "范围门不通过：Wero 为账户对账户钱包，PSA 入会不带卡载体、发卡或收单形态变化，落 A2A 支付而非三条凭证链路。"
+    },
+    {
+      "title": "Stripe 推出 Vault for agents 供 AI 代理开发者使用",
+      "url": "https://thepaypers.com/crypto-web3-and-cbdc/news/stripe-introduces-vault-for-agents-for-ai-agent-developers",
+      "reason": "动作门不通过：属 2025 年 Shared Payment Tokens 工具的扩展，早期访问阶段无具名客户、无定价与上线日期，且近三天已连续收录多条代理支付令牌稿，按共同限制第 2 条不收。"
+    },
+    {
+      "title": "万事达在埃及上线 Android Issuer Wallets",
+      "url": "https://thepaypers.com/payments/news/mastercard-enables-android-issuer-wallets-in-egypt",
+      "reason": "共同限制第 1、2 条不通过：MDES 令牌化自 2014 年即全球支持，事件为央行 11 月把令牌化扩展到 Android 设备，无具名发卡行、无卡量或渗透率，属既有能力延伸。"
+    },
+    {
+      "title": "Baemin 与友利卡签署谅解备忘录发行联名信用卡",
+      "url": "https://en.sedaily.com/business/2026/12/11/baemin-signs-mou-with-woori-card-to-launch-co-branded",
+      "reason": "动作门不通过：仅为 MOU，计划明年才发卡，无卡量、无发行时间表、无具体产品机制，按供货合作类 MOU 无数量无产品不收。"
+    },
+    {
+      "title": "Wio Bank 在个人信用卡加入 Apple Pay 分期",
+      "url": "https://news.paymentrisk.org/wio-personal-credit-card-now-includes-apple-pay-instalments-through-wio-bank",
+      "reason": "共同限制第 3 条不通过：Wio 原有的 3 至 48 期 Easy Installments 已在，本次只是把既有分期选项接入 Apple Pay 结账入口，属分销渠道变化，未改卡体或发卡机制。"
+    },
+    {
+      "title": "ClearBank 收购 Inmar 子公司以进入美国市场",
+      "url": "https://www.fintechfutures.com/m-a/clearbank-to-acquire-inmar-services",
+      "reason": "范围门不通过：标的核心为 48 州汇款牌照、预付卡与结算服务，属清结算与 embedded banking 牌照收购，标的不落在卡载体或受理环节。"
+    },
+    {
+      "title": "Karta 融资 5000 万美元为富裕外籍家庭提供信用卡",
+      "url": "https://www.finextra.com/newsarticle/48881/karta-raises-50m-to-bring-us-credit-cards-to-affluent-foreigners",
+      "reason": "性质为融资公告，且未给出卡体、BIN、发卡处理或市场落地机制的可核参数，过不了动作门的可核具体物要求。"
+    },
+    {
+      "title": "Lithic 推出 Strata 代理支付层，基于 Visa Intelligent Commerce",
+      "url": "https://www.pymnts.com/newswire-announcements/lithic-enables-ai-agent-payments-powered-by-visa-intelligent-commerce/",
+      "reason": "duplicate-of-2026-12-10-banking-05：同一 Lithic Strata 产品、同一 Visa Intelligent Commerce 令牌化机制，12-10 已发布，换信源重写不算新事件。"
+    },
+    {
+      "title": "HDFC 与 Times Internet 推出 Gen Z 体验型信用卡",
+      "url": "https://www.cnbctv18.com/personal-finance/hdfc-bank-times-internet-mastercard-launch-india-first-entertainment-led-credit-card-20051722.htm",
+      "reason": "duplicate-of-2026-12-10-banking-03：同一 HDFC PIXEL Times 联名信用卡发布，12-10 已发布，本次为换信源重复报道。"
+    },
+    {
+      "title": "CPI Card Group 与 PrePaidUSA 签独家预付卡合约",
+      "url": "https://thepaypers.com/payments/news/cpi-card-group-signs-exclusive-prepaid-card-deal-with-prepaidusa",
+      "reason": "duplicate-of-2026-12-11-banking-01：同一 CPI 与 PrePaidUSA 三年独家制卡与个性化合约，12-11 已发布。"
+    },
+    {
+      "title": "Aleta 选用 Visa 旗下 Pismo 扩建新加坡发卡业务",
+      "url": "https://ffnews.com/news/aleta-selects-pismo-to-help-more-businesses-launch-and-sca-fc5cffb1",
+      "reason": "duplicate-of-2026-12-11-banking-03：同一 Aleta 引入 Pismo 作为新加坡 Visa 发卡处理层，12-11 已发布。"
+    },
+    {
+      "title": "苹果支付在巴基斯坦上线，六家银行与钱包支持",
+      "url": "https://bloompakistan.com/apple-pay-service-officially-launches-in-pakistan",
+      "reason": "duplicate-of-2026-12-09-banking-01：同一 Apple Pay 巴基斯坦上线、同一批六家机构，12-09 已发布。"
+    },
+    {
+      "title": "Manipal Payment and Identity Solutions IPO",
+      "url": "https://www.multibagg.ai/market-pulse/articles/ipo/manipal-payment-identity-solutions-ipo-cmxit2sh10039uokyjtgr7s70",
+      "reason": "时效不通过：IPO 为 2026 年 9 月 9 至 11 日申购、9 月 17 日上市，12 月的报道为分析回顾，超出 72 小时窗口。"
+    },
+    {
+      "title": "雄安一卡通加载中铁银通应用，中国银行首发第三代社保卡",
+      "url": "https://finance.sina.com.cn/money/bank/2026-12-11/doc-inkcuspi6251981.shtml",
+      "reason": "范围门不通过：主体为社会保障卡叠加铁路出行与多网融合功能，属身份与证照卡体，归 identity 行业，本行业不收。"
+    },
+    {
+      "title": "HKMA 与银联 12 月 14 日上线 FPS x UnionPay 跨境扫码",
+      "url": "https://www.fxnewsgroup.com/fintech/hkma-unionpay-international-to-launch-fps-x-unionpay-qr-payment-service/",
+      "reason": "范围门不通过：服务连接香港快速支付系统与银联 QR 网络，标的为账户到商户扫码支付，非卡载体、发卡或收单终端形态变化。"
+    },
+    {
+      "title": "Visa 与 DealMe 在韩国扩容 NanuPay 跨境分期",
+      "url": "https://en.vietstock.vn/2026/12/more-installment-payment-services-available-for-vietnamese-in-south-korea-37-648133.htm",
+      "reason": "动作门不通过：为既有跨境分期服务扩展到机场免税店点位，属商户覆盖叠加，无卡体、令牌或收单终端形态变化。"
+    }
+  ],
+  "stats": {
+    "candidates": 42,
+    "written": 6,
+    "skippedByDedup": 5
+  },
+  "finishedAt": "2026-12-11T18:45:22.104Z"
+}

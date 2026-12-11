@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-12-banking-03",
+  "slug": "adyen-royal-jordanian-airlines-14-markets",
+  "industry": "banking",
+  "region": "mena",
+  "regions": [
+    "europe",
+    "north-america"
+  ],
+  "tags": [
+    "acquiring",
+    "payment-gateway",
+    "tokenization"
+  ],
+  "status": "published",
+  "publishedAt": "2026-12-12T04:19:30+08:00",
+  "ingestedAt": "2026-12-12T02:31:00+08:00",
+  "originalLang": "en",
+  "sources": [
+    {
+      "name": "The Paypers",
+      "url": "https://thepaypers.com/payments/news/royal-jordanian-airlines-partners-with-adyen-across-14-markets",
+      "lang": "en",
+      "publishedAt": "2026-12-10T00:00:00Z"
+    }
+  ],
+  "title": {
+    "zh": "Adyen 统一皇家约旦航空 14 国收单，德国将接入",
+    "en": "Adyen unifies Royal Jordanian Airlines acquiring across 14 markets",
+    "es": "Adyen unifica la adquirencia de Royal Jordanian Airlines en 14 mercados"
+  },
+  "summary": {
+    "zh": "12 月 10 日消息，Adyen 与皇家约旦航空达成合作，用单一平台处理其线上直销、间接销售与线下门店支付。该航司已在美国、加拿大、英国、法国、德国之外等 14 个市场用 Adyen 处理线上支付，德国为下一个接入市场。平台同时覆盖欧洲电商交易、英国机场与销售柜台线下支付，以及通过 BSP 流程处理的在线旅行社机票销售。",
+    "en": "On 10 December, Adyen and Royal Jordanian Airlines agreed to use a single platform for the carriers direct online, indirect and in-person payments. The airline already processes online payments with Adyen in 14 markets including the US, Canada, the UK and France, with Germany next. The platform also covers European ecommerce transactions, in-person payments at UK airports and sales desks, and online travel agency ticket sales through BSP flows.",
+    "es": "El 10 de diciembre, Adyen y Royal Jordanian Airlines acordaron usar una sola plataforma para los pagos directos en línea, indirectos y presenciales de la aerolínea. La compañía ya procesa pagos en línea con Adyen en 14 mercados, con Alemania como siguiente. La plataforma cubre también comercio electrónico europeo, pagos presenciales en aeropuertos del Reino Unido y ventas de agencias de viajes mediante flujos BSP."
+  },
+  "body": [
+    {
+      "kind": "p",
+      "text": {
+        "zh": "Adyen 与约旦国家航空公司皇家约旦航空的合作在 12 月 10 日披露。协议内容是该航司用 Adyen 的单一平台处理直接线上销售、间接销售与线下门店三类渠道的支付，目标是提高授权率、简化支付架构并统一结账体验。",
+        "en": "The partnership between Adyen and Royal Jordanian Airlines, Jordans national carrier, was disclosed on 10 December. Under the agreement, the airline uses Adyen single platform for direct online, indirect and in-person sales, aiming to raise authorisation rates, simplify its payment setup and unify checkout.",
+        "es": "La alianza entre Adyen y Royal Jordanian Airlines se reveló el 10 de diciembre. Según el acuerdo, la aerolínea usa una sola plataforma de Adyen para ventas directas en línea, indirectas y presenciales."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "皇家约旦航空已在 14 个市场用 Adyen 处理线上支付：美国、加拿大、英国、法国、荷兰、奥地利、比利时、塞浦路斯、挪威、瑞典、希腊、丹麦、芬兰与西班牙，德国预计随后接入。除线上销售外，该平台还处理欧洲的直接电商交易，以及英国机场与航司销售柜台的线下支付。",
+        "en": "Royal Jordanian already processes online payments with Adyen in 14 markets: the US, Canada, the UK, France, the Netherlands, Austria, Belgium, Cyprus, Norway, Sweden, Greece, Denmark, Finland and Spain, with Germany expected next. Beyond online sales, the platform handles direct ecommerce transactions in Europe and in-person payments at UK airports and airline sales desks.",
+        "es": "Royal Jordanian ya procesa pagos en línea con Adyen en 14 mercados: EE. UU., Canadá, Reino Unido, Francia, Países Bajos, Austria, Bélgica, Chipre, Noruega, Suecia, Grecia, Dinamarca, Finlandia y España, con Alemania a continuación."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "协议还覆盖间接销售：该航司通过在线旅行社售票，Adyen 以航空业专用的 Billing and Settlement Plan 流程与航司卡组织项目支持这类交易。把直销与间接销售放到同一平台后，航司可获得统一的实时支付视图。双方未披露合同金额。",
+        "en": "The agreement also covers indirect sales. Royal Jordanian sells tickets through online travel agencies, and Adyen supports these with airline-specific capabilities including Billing and Settlement Plan flows and airline scheme programmes. Putting direct and indirect channels on one platform gives the airline a single real-time view of payment operations. The parties did not disclose the contract value.",
+        "es": "El acuerdo cubre también las ventas indirectas. Adyen admite las ventas de la aerolínea a través de agencias en línea con flujos Billing and Settlement Plan y programas de redes de aerolíneas. Las partes no divulgaron el valor del contrato."
+      }
+    }
+  ],
+  "whyItMatters": {
+    "zh": "这一合作改变的是收单侧的组织方式：航司把直营线上、旅行分销与机场柜台的支付流量并到同一处理平台，而不是按渠道各接一套收单。对收单网关供应商，BSP 流程与航司卡组织项目是航空业的专用要求，能否在单一平台内同时承接，是与通用收单商拉开差距的地方。对皇家约旦航空而言，14 个市场的授权率与结账数据集中后，后续换供应商的成本会显著上升，这轮整合也把德国列为下一个市场。",
+    "en": "The deal changes how acquiring is organised: the airline brings direct online, travel distribution and airport desk payment flows onto one processing platform instead of separate acquirers per channel. For gateway providers, BSP flows and airline scheme programmes are sector-specific requirements, and handling them inside one platform is what separates specialist from general acquirers. For Royal Jordanian, consolidating authorisation data across 14 markets raises the cost of switching later, and Germany is the next market on the list.",
+    "es": "El acuerdo cambia la organización de la adquirencia: la aerolínea unifica en una plataforma sus flujos de pago directos, de distribución y de mostrador. Para los proveedores de pasarela, los flujos BSP y los programas de redes son requisitos específicos del sector. Para Royal Jordanian, concentrar los datos de autorización de 14 mercados encarece un cambio posterior de proveedor."
+  },
+  "confidence": 0.58,
+  "ai": {
+    "model": "claude-opus-6",
+    "promptVersion": "editor-banking-2026-12-12"
+  }
+}

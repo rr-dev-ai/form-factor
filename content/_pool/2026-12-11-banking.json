@@ -69,72 +69,6 @@
       }
     },
     {
-      "id": "2026-12-11-banking-05",
-      "slug": "aci-agentic-commerce-suite",
-      "industry": "banking",
-      "region": "north-america",
-      "regions": [],
-      "tags": [
-        "tokenization",
-        "payment-gateway"
-      ],
-      "originalLang": "en",
-      "sources": [
-        {
-          "name": "The Paypers",
-          "url": "https://thepaypers.com/payments/news/aci-worldwide-launches-agentic-commerce-suite-for-merchants",
-          "lang": "en",
-          "publishedAt": "2026-12-09T00:00:00Z"
-        }
-      ],
-      "title": {
-        "zh": "ACI Worldwide 推出商户侧 AI 代理支付套件，含令牌化编排",
-        "en": "ACI Worldwide launches merchant agentic commerce suite with tokenisation",
-        "es": "ACI Worldwide lanza suite de comercio agéntico con tokenización para comercios"
-      },
-      "summary": {
-        "zh": "12 月 9 日，美国支付软件商 ACI Worldwide 推出 ACI Agentic Commerce 套件，面向由 AI 助手发起的购物交易，包含协议编排、代理反欺诈与 MCP Server 三个组件。协议编排器处理路由、认证、令牌化与支付编排；公司称已有 40% 的头部商户与其合作代理商务项目。",
-        "en": "On 9 December, US payments software provider ACI Worldwide launched ACI Agentic Commerce, a suite for transactions initiated by AI shopping assistants. It bundles Protocol Orchestrator, Agentic Fraud Services and an MCP Server. The orchestrator handles routing, authentication, tokenisation and payment orchestration; ACI says 40% of its top-tier merchants are working with it on agentic commerce initiatives.",
-        "es": "El 9 de diciembre, ACI Worldwide lanzó ACI Agentic Commerce, una suite para transacciones iniciadas por asistentes de compra con IA. Incluye Protocol Orchestrator, Agentic Fraud Services y un MCP Server. El orquestador gestiona enrutamiento, autenticación, tokenización y orquestación de pagos."
-      },
-      "body": [
-        {
-          "kind": "p",
-          "text": {
-            "zh": "ACI Worldwide 在 12 月 9 日发布的 ACI Agentic Commerce 是一组面向商户的能力，用来处理从 AI 购物体验开始的交易，覆盖用户认证、支付编排、风险管理与支持 AI 发起的购买。ACI 把这套能力定位为对既有支付与反欺诈基础设施的补充，而不是要求商户整体替换平台。",
-            "en": "ACI Worldwide launched ACI Agentic Commerce on 9 December as a set of merchant capabilities for transactions that start in AI shopping experiences, covering user authentication, payment orchestration, risk management and support for AI-initiated purchases. ACI positions the suite as complementary to existing payment and fraud infrastructure rather than requiring merchants to replace platforms wholesale.",
-            "es": "ACI Worldwide lanzó el 9 de diciembre ACI Agentic Commerce, un conjunto de capacidades para comercios frente a transacciones iniciadas en experiencias de compra con IA: autenticación, orquestación de pagos, riesgo y compras iniciadas por agentes. Se presenta como complemento de la infraestructura actual."
-          }
-        },
-        {
-          "kind": "p",
-          "text": {
-            "zh": "Protocol Orchestrator 负责处理 AI 发起的交易，做路由、认证、令牌化与支付编排，同时保留商户既有的支付基础设施与合作关系。Agentic Fraud Services 结合身份情报、面向代理的反欺诈控制与实时风险分析，用来区分可信的 AI 辅助活动与恶意自动化。",
-            "en": "Protocol Orchestrator processes AI-initiated transactions through routing, authentication, tokenisation and payment orchestration while preserving merchants existing payment infrastructure and relationships. Agentic Fraud Services combines identity intelligence, agent-aware fraud controls and real-time risk analysis to separate trusted AI-assisted activity from malicious automation.",
-            "es": "Protocol Orchestrator procesa transacciones iniciadas por IA mediante enrutamiento, autenticación, tokenización y orquestación, conservando la infraestructura del comercio. Agentic Fraud Services combina inteligencia de identidad y controles antifraude para distinguir actividad confiable de automatización maliciosa."
-          }
-        },
-        {
-          "kind": "p",
-          "text": {
-            "zh": "第三个组件 ACI MCP Server 为 AI 助手与商务运营之间提供标准化框架，运营团队可用自然语言处理交易查询、报表、退款与拒付。ACI 称其已在多种协议与结账流程上处理代理发起的交易，40% 的头部商户客户正在与其合作代理商务项目，代理发起交易的反欺诈批准率为 99.99%。",
-            "en": "The third component, ACI MCP Server, provides a standardised framework for AI assistants to interact with commerce operations, letting teams use natural language for transaction inquiries, reporting, refunds and chargebacks. ACI says it already processes agent-initiated transactions across multiple protocols and checkout flows, that 40% of its top-tier merchants are working on agentic commerce initiatives, and that its fraud screening records a 99.99% approval rate on agent-initiated transactions.",
-            "es": "El tercer componente, ACI MCP Server, ofrece un marco estándar para que los asistentes de IA interactúen con operaciones comerciales: consultas, informes, reembolsos y contracargos en lenguaje natural. ACI afirma procesar transacciones de agentes en varios protocolos, con 40 % de sus principales comercios colaborando y una tasa de aprobación antifraude de 99,99 %."
-          }
-        }
-      ],
-      "whyItMatters": {
-        "zh": "ACI 的套件把令牌化从发卡侧的凭证保护，扩展到商户侧的代理交易编排：AI 助手发起的购买在路由、认证和支付环节走的是同一套令牌化机制，商户不用为每种代理协议重建支付接口。这对支付网关和处理商是明确的实现信号——代理商务的竞争点正在从产品发现转向交易是否能被认证和受理。ACI 强调不要求商户整体替换系统，意味着这类能力会以模块形式叠加到既有收单编排之上，采购决策周期短于整套换系统。40% 头部商户的数字来自公司自述，反映的是代理商务在大型商户中已进入测试或实施阶段，但批准率指标由 ACI 自行给出，暂无第三方口径。",
-        "en": "ACI suite extends tokenisation from cardholder-side credential protection into merchant-side agent transaction orchestration: purchases initiated by AI assistants pass through routing, authentication and payment on the same tokenisation mechanism, so merchants need not rebuild payment interfaces for each agent protocol. For gateways and processors this is a clear implementation signal: competition in agentic commerce is shifting from product discovery to whether a transaction can be authenticated and accepted. ACI stresses merchants need not replace systems wholesale, meaning the capability lands as a module on top of existing acquiring orchestration with a shorter purchase cycle. The 40% figure is the company own claim and indicates large merchants are in testing or implementation, though the approval rate is self-reported.",
-        "es": "La suite de ACI extiende la tokenización desde la protección de credenciales del titular hacia la orquestación de transacciones de agentes en el comercio: las compras iniciadas por IA pasan por enrutamiento, autenticación y pago con el mismo mecanismo. Para pasarelas y procesadores, la competencia se desplaza del descubrimiento a si la transacción puede autenticarse. ACI insiste en que no hay que reemplazar sistemas, por lo que la capacidad se suma como módulo. El 40 % es dato de la propia empresa."
-      },
-      "confidence": 0.5,
-      "ai": {
-        "model": "claude-opus-6",
-        "promptVersion": "editor-banking-2026-12-11"
-      }
-    },
-    {
       "id": "2026-12-11-banking-06",
       "slug": "everbright-changsha-social-security-card-kiosks",
       "industry": "banking",
@@ -407,5 +341,5 @@
     "written": 7,
     "skippedByDedup": 28
   },
-  "finishedAt": "2026-12-10T18:49:22.501Z"
+  "finishedAt": "2026-12-10T20:20:46.710Z"
 }

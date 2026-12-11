@@ -1,0 +1,69 @@
+{
+  "id": "2026-12-12-identity-03",
+  "slug": "xinjiang-medical-university-person-id-verification-terminals",
+  "industry": "identity",
+  "region": "apac",
+  "regions": [],
+  "tags": [
+    "verification",
+    "biometrics"
+  ],
+  "status": "published",
+  "publishedAt": "2026-12-12T04:19:30+08:00",
+  "ingestedAt": "2026-12-12T03:14:00+08:00",
+  "originalLang": "zh",
+  "sources": [
+    {
+      "name": "中国政府采购网",
+      "url": "https://www.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261211_27867109.htm",
+      "lang": "zh",
+      "publishedAt": "2026-12-11T18:48:00+08:00"
+    }
+  ],
+  "title": {
+    "zh": "新疆医大附院6.3万元采购6台人证核验终端",
+    "en": "Xinjiang medical hospital buys six person-ID verification terminals",
+    "es": "Hospital universitario de Xinjiang compra seis terminales de verificación de identidad"
+  },
+  "summary": {
+    "zh": "12月11日，新疆医科大学第一附属医院人证核验设备采购项目（六次）成交，新疆德海忠正检测技术服务有限公司以6.3万元中标，提供6台海康威视DS-K56QS-FDY人证核验终端，单价1.05万元。该项目前五次采购均未成交。",
+    "en": "On 11 December, the First Affiliated Hospital of Xinjiang Medical University awarded its person-ID verification equipment project (sixth tender) to Xinjiang Dehaizhongzheng Testing Technology Services for 63,000 yuan. The deal covers six Hikvision DS-K56QS-FDY person-ID verification terminals at 10,500 yuan each. The first five tender rounds drew no successful bid.",
+    "es": "El 11 de diciembre, el Primer Hospital Universitario Adjunto de Xinjiang adjudicó su proyecto de equipos de verificación de identidad (sexta convocatoria) a Xinjiang Dehaizhongzheng Testing Technology Services por 63.000 yuanes. Incluye seis terminales Hikvision DS-K56QS-FDY a 10.500 yuanes cada una. Las cinco convocatorias anteriores no tuvieron ganador."
+  },
+  "body": [
+    {
+      "kind": "p",
+      "text": {
+        "zh": "新疆医科大学第一附属医院在12月11日公布人证核验设备采购项目（六次）成交结果，新疆德海忠正检测技术服务有限公司以6.3万元中标，项目编号SJX-2025-786-06，评审总得分93.6。",
+        "en": "The First Affiliated Hospital of Xinjiang Medical University published the award for its person-ID verification equipment project (sixth tender) on 11 December. Xinjiang Dehaizhongzheng Testing Technology Services won with a 63,000 yuan bid under project number SJX-2025-786-06, scoring 93.6.",
+        "es": "El Primer Hospital Universitario Adjunto de Xinjiang publicó el 11 de diciembre la adjudicación de su proyecto de verificación de identidad (sexta convocatoria). Xinjiang Dehaizhongzheng Testing Technology Services ganó con 63.000 yuanes, proyecto SJX-2025-786-06, con 93,6 puntos."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "这批设备为6台海康威视DS-K56QS-FDY人证核验终端，单价1.05万元，用于读取身份证件并比对持证人面部，确认人证一致。采购人位于乌鲁木齐，代理服务费567元。",
+        "en": "The purchase covers six Hikvision DS-K56QS-FDY person-ID verification terminals at 10,500 yuan each. They read identity documents and compare them with the holder face to confirm a match. The buyer is based in Urumqi, and the agency fee was 567 yuan.",
+        "es": "La compra cubre seis terminales Hikvision DS-K56QS-FDY a 10.500 yuanes cada una, que leen documentos de identidad y los comparan con el rostro del titular. El comprador está en Urumqi y la comisión fue de 567 yuanes."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "该项目公告标为第六次采购，前五次未能成交；公告未说明此前流标的具体原因，也未披露这批终端将安装在医院的哪些核验点位。",
+        "en": "The notice labels this the sixth tender round, after five rounds failed to produce an award. It does not give reasons for the earlier failures, nor say at which hospital checkpoints the terminals will be installed.",
+        "es": "El aviso indica que es la sexta convocatoria, tras cinco sin adjudicación. No explica las razones de los fracasos anteriores ni dónde se instalarán las terminales."
+      }
+    }
+  ],
+  "whyItMatters": {
+    "zh": "人证核验终端把身份证读卡与人脸比对放在同一台设备上，是受理端核验终端在依赖方场景的落地。这条的规模只有6台、6.3万元，价值在于它是第六次采购才成交——前五轮未能定标，说明核验终端在非公安场景的部署并不总是一次到位。对设备商而言，这类小额、多轮采购是把身份证核验能力下沉到医院等实名受理点的一个样本；但公告未披露此前流标原因与具体安装点位，不宜据此推断更大范围的替换。",
+    "en": "The person-ID terminal combines document reading and face matching in one device, a deployment of verification terminals at a relying-party site. Its scale is small, six units and 63,000 yuan; the notable point is that it took a sixth tender to award, after five rounds failed, showing that verification terminals are not always installed in one pass outside police settings. For vendors, this small multi-round purchase is a sample of ID verification capability reaching hospitals and similar checkpoints. The notice gives neither the reasons for the earlier failures nor the exact installation points, so it should not be read as a wider replacement.",
+    "es": "El terminal combina la lectura de documentos y la comparación facial en un dispositivo, una implantación en un sitio de terceros. Su escala es pequeña, seis unidades y 63.000 yuanes; el dato relevante es que hizo falta una sexta convocatoria tras cinco fallidas. Para los proveedores es un ejemplo de verificación de identidad llegando a hospitales. El aviso no da las razones de los fracasos ni los puntos exactos de instalación, por lo que no debe leerse como una sustitución amplia."
+  },
+  "confidence": 0.55,
+  "ai": {
+    "model": "claude-opus-6",
+    "promptVersion": "editor-identity-2026-12-12"
+  }
+}
