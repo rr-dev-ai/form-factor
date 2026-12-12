@@ -1,0 +1,69 @@
+{
+  "id": "2026-12-12-banking-01",
+  "slug": "dcom-digital-visa-card-remittance-wallet",
+  "industry": "banking",
+  "region": "apac",
+  "regions": [],
+  "tags": [
+    "issuing",
+    "digital-wallet"
+  ],
+  "status": "published",
+  "publishedAt": "2026-12-13T04:22:53+08:00",
+  "ingestedAt": "2026-12-12T02:31:00+08:00",
+  "originalLang": "en",
+  "sources": [
+    {
+      "name": "DCOM Money Express",
+      "url": "https://sendmoney.co.jp/en",
+      "lang": "en",
+      "publishedAt": "2026-12-11T02:19:00+09:00"
+    }
+  ],
+  "title": {
+    "zh": "DCOM 上线数字 Visa 预付卡，汇款钱包可直接注资",
+    "en": "DCOM launches digital Visa prepaid card funded from its remittance wallet",
+    "es": "DCOM lanza tarjeta prepago Visa digital financiada desde su monedero de remesas"
+  },
+  "summary": {
+    "zh": "12 月 11 日，日本汇款服务商 D. Communications 在其 DCOM Money Express 应用内上线 DCOM 数字 Visa 卡。这是一款由合作发卡机构发行的虚拟预付卡，用户可把汇款钱包余额转入卡内用于线上商户支付，资金有效期为转入后 6 个月与卡片有效期两者中较早者。",
+    "en": "On 11 December, Japanese remittance provider D. Communications launched the DCOM Digital Visa Card inside its DCOM Money Express app. The virtual prepaid card is issued by a partner card issuer; users move balances from their remittance wallet into the card for online merchant payments, with funds valid until the earlier of six months after transfer or the card expiry date.",
+    "es": "El 11 de diciembre, el proveedor japonés de remesas D. Communications lanzó la DCOM Digital Visa Card en su aplicación DCOM Money Express. Es una tarjeta prepago virtual emitida por un emisor asociado; los usuarios transfieren saldo de su monedero de remesas a la tarjeta para pagos en línea, con vigencia de seis meses desde la transferencia o la caducidad de la tarjeta."
+  },
+  "body": [
+    {
+      "kind": "p",
+      "text": {
+        "zh": "D. Communications 在 12 月 11 日宣布，从当天起在其 DCOM Money Express 应用内提供 DCOM 预付卡，卡组织为 Visa，由合作发卡机构发行。公司称此举把服务从国际汇款扩展到日常支付。",
+        "en": "D. Communications announced on 11 December that, from that day, it offers the DCOM Prepaid Card inside its DCOM Money Express app. The card runs on Visa and is issued by a partner card issuer. The company said the move extends its service from international remittances into everyday payments.",
+        "es": "D. Communications anunció el 11 de diciembre que, desde esa fecha, ofrece la DCOM Prepaid Card en su aplicación DCOM Money Express. La tarjeta opera sobre Visa y es emitida por un emisor asociado."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "DCOM 数字 Visa 卡为虚拟卡，用户在手机上即可查看卡号等卡信息并直接支付。资金来自 DCOM Money Express 的汇款钱包：用户先按预设指令把资金转入 DCOM 支付钱包，再用于卡支付；转入后不能转回汇款钱包。",
+        "en": "The DCOM Digital Visa Card is virtual: customers view their card details on a phone and pay directly. Funds come from the DCOM Money Express remittance wallet. Users first move money, under an advance instruction, into a DCOMPay wallet for card payments; once transferred, funds cannot be moved back to the remittance wallet.",
+        "es": "La DCOM Digital Visa Card es virtual: los clientes consultan los datos de la tarjeta en el teléfono y pagan directamente. Los fondos provienen del monedero de remesas DCOM Money Express y se transfieren a un monedero DCOMPay para el pago; una vez transferidos, no pueden volver."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "卡内资金的有效期取两个日期中较早者：转入日起 6 个月内的指定到期日，或卡片自身到期日。因到期等原因无法用于卡支付的资金按条款退回。申请卡片与转账均在应用内完成，需通过 DCOM 的身份核验与审核。",
+        "en": "Funds are valid until the earlier of a designated expiry within six months of transfer or the card own expiry. Money that can no longer be used for card payments is returned under the terms. Card application and transfers both happen in the app, subject to DCOM identity verification and screening.",
+        "es": "Los fondos son válidos hasta la fecha más próxima: un vencimiento designado dentro de los seis meses posteriores a la transferencia o el vencimiento de la tarjeta. El saldo no utilizable se devuelve según las condiciones. La solicitud y las transferencias se hacen en la aplicación, sujetas a verificación de identidad."
+      }
+    }
+  ],
+  "whyItMatters": {
+    "zh": "这张卡把汇款钱包与线上支付账户打通：在日本的外籍居民此前主要把 DCOM 当作汇款通道，如今可把到账资金直接用于线上消费，不必先提现到银行账户再绑卡。对发卡与处理侧，合作机构提供 Visa 预付卡与 BIN，DCOM 只需管理钱包与资金指令，避开了自建发卡处理的合规与系统投入。六个月资金有效期也意味着这条链路更接近短期周转，而非长期账户。",
+    "en": "The card links a remittance wallet to online spending. Foreign residents in Japan previously used DCOM mainly to send money home; received funds can now pay online merchants without first cashing out to a bank account and linking a card. On the issuing side, the partner supplies the Visa prepaid card and BIN, so DCOM manages only the wallet and funding instructions, avoiding the compliance and systems cost of in-house issuing. The six-month validity makes this a short-term spending rail rather than a standing account.",
+    "es": "La tarjeta conecta el monedero de remesas con el gasto en línea. Los residentes extranjeros en Japón usaban DCOM para enviar dinero; ahora pueden pagar en línea sin retirar a un banco. El emisor asociado aporta la tarjeta Visa y el BIN, y DCOM gestiona solo el monedero, evitando el coste de emitir tarjetas propio. La vigencia de seis meses la acerca a un gasto de corto plazo."
+  },
+  "confidence": 0.55,
+  "ai": {
+    "model": "claude-opus-6",
+    "promptVersion": "editor-banking-2026-12-12"
+  }
+}
