@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-15",
+  "industry": "telecom",
+  "startedAt": "2026-12-15T02:58:02+08:00",
+  "drafts": [],
+  "rejected": [
+    {
+      "title": "菲律宾 DICT Bayanihan SIM 采购（6 个月批量流量，PHP 198 万）",
+      "url": "https://tenderpipe.com/tender/supply-and-delivery-of-mobile-sim-with-6-month-bulk-data-load-for-internet-c86726fe",
+      "reason": "供终审复核：内容为实体移动 SIM 采购（DICT Region V，标的是带 6 个月批量流量的移动 SIM，金额 PHP 1,980,000，12-13 发布、12-17 截标），采购方、标的、金额、时间节点可核，过采购与订单门；仅因主 raw 未落盘（今日三件套全无，最新 12-14.json 的 fetchedAt=12-14 13:54 早于今天零点）按流程规则未纳入。来源为聚合招标站非一手公告，04:15 可决定是否补写并回查一手源。"
+    },
+    {
+      "title": "Semtech SGP.32 Smart Connectivity Premium 多 profile eSIM 上线",
+      "url": "https://worldecomag.com/semtech",
+      "reason": "duplicate-of-2026-11-10-telecom-04：原文写明 11-09 上线并当日 GA，与 11-10 已处理事件相同；且发生时间超 72h 窗口，时效门与跨天查重均不过。"
+    },
+    {
+      "title": "印度把即时通信应用的 SIM 绑定改为 2027-01-01 起新账户强制",
+      "url": "https://www.gadgets360.com/apps/news/government-india-sim-binding-rules-dot-guidelines-12459984",
+      "reason": "duplicate-of-2026-11-17-telecom-01：12-12 通报是 2025-11-28 DoT SIM 绑定指令在 12-31 合规节点上的延续与放宽，同一政策同一指令，昨天已按换源处理；今日 qq.com / 163.com / themainstream / flipit.money / economictimes 等十余篇均为同一通报的换源，合并记为一条。"
+    },
+    {
+      "title": "丹东边境管理支队 132 部设备流量服务采购成交",
+      "url": "https://www.ccgp.gov.cn/cggg/zygg/cjgg/202612/t20261214_27873073.htm",
+      "reason": "范围门不过：主标的是一年基础网络流量服务（5.544 万元），电话卡只是服务的承载形式，非实体 SIM 卡集采本体，不属运营商载体分发环节。"
+    },
+    {
+      "title": "攀枝花智慧交通基础网络升级采购 2300 张工业级物联网卡",
+      "url": "http://gzw.panzhihua.gov.cn/zfxxgk/tzgg/10333849.shtml",
+      "reason": "范围门不过：项目主标的是 49 条数据传输专线租赁与网络升级，2300 张物联网卡为配套交付，非实体 SIM 集采本体；且属配套网络服务，不在载体分发环节。"
+    },
+    {
+      "title": "IoT eSIM SGP.32：制造商需要知道什么（Blue Asia Labs 博客）",
+      "url": "https://blueasialabs.com/index.php/blog/iot-esim-sgp-32-what-manufacturers-need-to-know",
+      "reason": "动作门不过：12-14 发布的科普/营销博客，只讲 SGP.32 概念与 TCA 平台数增长五倍的行业数据，无新版本发布、无产品化落地、无具名客户或采购，九类动作均不贴。"
+    },
+    {
+      "title": "Telenor IoT 设备连接数突破 3000 万",
+      "url": "http://www.ictbusiness.biz/telecommunications/telenor-reaches-iot-device-connections-milestone",
+      "reason": "动作门不过：连接数里程碑是服务量盘点，不构成载体形态或机制变化；文中「支持 GSMA SGP.32」仅为表态，无产品名、版本或客户，按服务量盘点不收。"
+    },
+    {
+      "title": "孟加拉 BTRC 拟将每 NID 的 SIM 上限降到 5 张、新卡需等 7 天",
+      "url": "https://deltaoutlook.com/archives/17046",
+      "reason": "动作门不过：仅为 BTRC 提案（planning/proposed），无最终规则文本、无发布机构正式决定、无生效日；5 卡上限与此前多次出现的同类议题重合，不构成已发生的监管变化。"
+    },
+    {
+      "title": "Always Mobile 新增 13 个 eSIM 目的地、覆盖达 200 国",
+      "url": "https://www.einpresswire.com/article/962509151/always-mobile-adds-13-new-esim-destinations-now-serving-200-destinations-worldwide",
+      "reason": "范围门不过：旅行 eSIM 零售商的 destination 扩充属渠道与资费促销，不落载体形态、RSP 机制或鉴权链，按渠道合作/资费促销不收。"
+    },
+    {
+      "title": "一张手机卡的「闯关记」：忻州移动实名登记成效稿",
+      "url": "https://www.sx.chinanews.com.cn/news/2026/1214/253241.html",
+      "reason": "动作门不过：12-14 的企业成效宣传稿，内容为既有实名登记与 5 卡上限流程的执行数据（实名率 100%、拦截 230 起），无新规则、新载体或新机制，不构成形态变化。"
+    },
+    {
+      "title": "eSIM Statistics 2026 行业统计盘点",
+      "url": "https://esimadvice.com/stats",
+      "reason": "动作门不过：旅行 eSIM 比价站的市场统计盘点（连接数、价格、套餐数），属服务量与价格盘点，无具体事件主体与动作，不收。"
+    },
+    {
+      "title": "Tele2 拉脱维亚 eSIM 旅行指南",
+      "url": "https://kasperskyesimstore.com/en/blog/tele2-esim-latvia",
+      "reason": "范围门不过：面向游客的 eSIM 办理导购稿，无新发布、无规范版本、无采购；且核心是旅行 eSIM 零售，按渠道与资费促销不收。"
+    },
+    {
+      "title": "坦桑尼亚 2026 年 12 月招标市场报告",
+      "url": "https://freetender.net/reports/2026-12/tanzania",
+      "reason": "范围门不过：招标市场统计报告（289 条公告、IT& telecom 占 70 条），无具体采购方、标的与时间节点，按没有采购方的招标市场统计不收。"
+    }
+  ],
+  "stats": {
+    "candidates": 20,
+    "written": 0,
+    "skippedByDedup": 6
+  }
+}

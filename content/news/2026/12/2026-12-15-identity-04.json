@@ -1,0 +1,88 @@
+{
+  "id": "2026-12-15-identity-03",
+  "slug": "ukraine-diia-eudi-wallet-beta-test",
+  "industry": "identity",
+  "region": "europe",
+  "regions": [],
+  "tags": [
+    "mobile-id",
+    "national-id"
+  ],
+  "status": "published",
+  "publishedAt": "2026-12-15T04:24:33+08:00",
+  "ingestedAt": "2026-12-15T03:16:09+08:00",
+  "originalLang": "en",
+  "sources": [
+    {
+      "name": "ID Tech",
+      "url": "https://idtechwire.com/ukraine-begins-testing-european-digital-identity-wallet-in-diia/",
+      "lang": "en",
+      "publishedAt": "2026-12-14T00:00:00+08:00"
+    },
+    {
+      "name": "Diia",
+      "url": "https://www.diia.gov.ua/news/tsyfrovi-dokumenty-ievropeiskoho-zrazka-v-dii-doluchaitesia-do-beta-testu",
+      "publishedAt": "2026-12-14T00:00:00+08:00"
+    },
+    {
+      "name": "Babel",
+      "url": "https://babel.ua/en/news/132480-diia-begins-testing-a-new-service-european-standard-digital-documents",
+      "lang": "en",
+      "publishedAt": "2026-12-14T00:00:00+08:00"
+    }
+  ],
+  "title": {
+    "zh": "乌克兰在 Diia 测试欧洲数字身份钱包，含移动驾照",
+    "en": "Ukraine begins testing European Digital Identity Wallet in Diia",
+    "es": "Ucrania comienza a probar la cartera de identidad digital europea en Diia"
+  },
+  "summary": {
+    "zh": "乌克兰数字化转型部开始在国民政务应用 Diia 测试欧洲数字身份钱包测试版，首批纳入身份证明、居住信息和移动驾照三种凭证。测试者需在 Diia 内有身份证、生物护照或居留许可并完成税务号验证；凭证可线上或面对面分享，后者需开启蓝牙，设备要求 iOS 16 以上或带可信执行环境的安卓机。目前凭证仅在乌克兰境内、且已接入受理系统的机构可用。",
+    "en": "Ukraine's Ministry of Digital Transformation has begun beta-testing a European Digital Identity Wallet inside Diia, the national government app. Three credentials are in the first trial: identity data, place of residence and a mobile driver's license. Testers need an ID card, biometric passport or residence permit in Diia plus a verified tax number; sharing works online or in person over Bluetooth, on iOS 16 or later or Android devices with a trusted execution environment. Credentials currently work only in Ukraine and only with organizations that have set up acceptance systems.",
+    "es": "El Ministerio de Transformación Digital de Ucrania prueba en versión beta una cartera de identidad digital europea dentro de Diia, la app gubernamental. La primera fase incluye tres credenciales: datos de identidad, residencia y carné de conducir móvil. Los participantes necesitan documento de identidad, pasaporte biométrico o permiso de residencia en Diia y un número fiscal verificado; el intercambio funciona en línea o por Bluetooth, en iOS 16 o superior o Android con entorno de ejecución confiable. Las credenciales operan solo en Ucrania y en organismos con sistemas de aceptación."
+  },
+  "body": [
+    {
+      "kind": "p",
+      "text": {
+        "zh": "乌克兰数字化转型部已在国民政务应用 Diia 中启动欧洲数字身份钱包（EUDI Wallet）的测试版。首批参与测试的有三种凭证：用于证明身份的个人身份数据（PID）、移动驾照（mDL），以及记载居住信息的文件（CoR）。移动驾照只对已在 Diia 中显示驾照的用户开放。",
+        "en": "Ukraine's Ministry of Digital Transformation has launched a beta test of the European Digital Identity Wallet, or EUDI Wallet, inside the national government app Diia. The first trial covers three credentials: personal identification data (PID), a mobile driver's license (mDL), and a document recording place of residence (CoR). The mobile license is available only to users whose license already appears in Diia.",
+        "es": "El Ministerio de Transformación Digital de Ucrania lanzó una prueba beta de la cartera de identidad digital europea (EUDI Wallet) dentro de la app gubernamental Diia. La primera fase abarca tres credenciales: datos personales de identificación (PID), carné de conducir móvil (mDL) y un documento de residencia (CoR). El carné móvil solo está disponible para usuarios cuyo permiso ya figure en Diia."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "参加测试的用户需要在 Diia 中持有身份证、用于出国旅行的生物护照或居留许可，并有已验证的税务号；数字签名服务 Diia.Signature 若未开通，可在设置钱包时激活。测试还要求手机设置屏幕锁，支持 iOS 16 及以上机型，或具备可信执行环境（TEE）的安卓设备。持有凭证者可在线分享信息，也可在面对面场合通过蓝牙分享。",
+        "en": "To join the trial, a user needs an ID card, a biometric passport for foreign travel or a residence permit in Diia, along with a verified tax number; the Diia.Signature e-signature service can be activated during wallet setup if not already on. Participants also need a screen lock and either an iPhone running iOS 16 or later, or an Android device with a trusted execution environment. Holders can share data online or in person, the latter requiring Bluetooth.",
+        "es": "Para participar, el usuario necesita un documento de identidad, un pasaporte biométrico o un permiso de residencia en Diia, además de un número fiscal verificado; la firma electrónica Diia.Signature puede activarse al configurar la cartera. También se requiere bloqueo de pantalla y un iPhone con iOS 16 o superior, o un dispositivo Android con entorno de ejecución confiable. Los titulares pueden compartir datos en línea o en persona, en este último caso por Bluetooth."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "乌克兰内阁在 2025 年 6 月通过第 689 号决议，为数字身份钱包的签发定下规则：钱包对个人自愿且免费，签发时需达到高水平身份保证，持有人可控制分享哪些身份信息，并可回查哪些机构用过钱包、交换了什么数据。欧洲委员会的 EUDI Wallet 设计先让用户关联个人身份数据，再由其他机构核验身份并向同一钱包签发驾照等凭证。",
+        "en": "Ukraine's Cabinet of Ministers set the rules for issuing digital identity wallets in Resolution No. 689 of June 2025: wallets are voluntary and free for individuals, issuance requires a high level of assurance, holders control which identifying details they share, and they can review which organizations used the wallet and what data changed hands. In the European Commission's design, the holder first links personal identification data, then other organizations verify the person and issue additional credentials such as a driver's license to the same wallet.",
+        "es": "El Consejo de Ministros de Ucrania fijó las reglas de emisión de carteras de identidad digital en la Resolución 689 de junio de 2025: son voluntarias y gratuitas, la emisión exige un alto nivel de garantía, el titular controla qué datos comparte y puede consultar qué organismos usaron la cartera y qué información se intercambió. En el diseño de la Comisión Europea, el titular vincula primero sus datos personales y después otros organismos verifican la identidad y emiten credenciales adicionales como el carné de conducir en la misma cartera."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "欧盟通过 DT4UA 项目支持乌克兰数字化转型部的工作，该项目由电子政务学院管理。目前测试范围限于乌克兰境内，且只有部署了受理系统的机构能接受这些凭证；这使该测试更接近签发侧与受理侧的互操作验证，而非跨境使用。",
+        "en": "The EU supports the ministry's work through the DT4UA project, administered by the e-Governance Academy. The trial is currently limited to Ukraine and only to organizations that have set up acceptance systems, making it closer to an interoperability check between issuance and acceptance sides than to cross-border use.",
+        "es": "La UE apoya al ministerio mediante el proyecto DT4UA, gestionado por la e-Governance Academy. La prueba está limitada por ahora a Ucrania y solo a organismos que han implantado sistemas de aceptación, lo que la acerca más a una verificación de interoperabilidad entre emisión y aceptación que a un uso transfronterizo."
+      }
+    }
+  ],
+  "whyItMatters": {
+    "zh": "对做钱包与凭证互操作的供应商，乌克兰这次测试提供了一个非欧盟国家按 eIDAS 框架落地的样本：钱包本体不是新做的，而是嵌进已覆盖大量用户的 Diia，三种凭证里同时包含 PID、mDL 和居住信息，且强制要求可信执行环境与屏幕锁。受理侧目前只在乌克兰境内、且只对接入机构开放，说明这套部署先解决签发与核验的闭环，跨境互认还没进入日程。对关注移动驾照的供应商，mDL 在这里是作为 EUDI 钱包里的一张凭证发放，而不是独立应用，路径与德国单独上线的数字驾照不同。测试规则要求记录凭证交换历史，可能成为同类钱包合规设计的一个参照点。",
+    "en": "For vendors working on wallet and credential interoperability, the Ukrainian trial is a sample of a non-EU country implementing the eIDAS framework: the wallet is not a new app but is embedded in Diia, which already reaches a large user base. Three credentials are in play at once, PID, mDL and residence data, with a trusted execution environment and screen lock made mandatory. Acceptance is confined to Ukraine and to enrolled organizations, so the deployment first closes the loop between issuance and verification; cross-border recognition is not yet on the agenda. For suppliers focused on mobile licenses, the mDL here is issued as a credential inside the EUDI wallet rather than as a standalone app, a different path from Germany's separate digital license rollout. The rule requiring a log of credential exchanges may become a compliance reference for similar wallets.",
+    "es": "Para los proveedores de interoperabilidad de carteras y credenciales, la prueba ucraniana es un ejemplo de un país no perteneciente a la UE que aplica el marco eIDAS: la cartera no es una app nueva, sino que se integra en Diia, que ya llega a muchos usuarios. Tres credenciales están en juego a la vez, PID, mDL y datos de residencia, con entorno de ejecución confiable y bloqueo de pantalla obligatorios. La aceptación se limita a Ucrania y a organismos inscritos, por lo que el despliegue cierra primero el ciclo entre emisión y verificación; el reconocimiento transfronterizo aún no está en la agenda. Para proveedores centrados en el carné móvil, el mDL se emite aquí como credencial dentro de la cartera EUDI y no como app independiente, un camino distinto del carné digital alemán. La obligación de registrar el historial de intercambios puede servir de referencia de cumplimiento."
+  },
+  "confidence": 0.6,
+  "ai": {
+    "model": "claude-opus-6",
+    "promptVersion": "2026-12-15-identity"
+  }
+}

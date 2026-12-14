@@ -1,0 +1,75 @@
+{
+  "id": "2026-12-15-banking-06",
+  "slug": "qcb-samsung-pay-qpay-gateway",
+  "industry": "banking",
+  "region": "mena",
+  "regions": [],
+  "tags": [
+    "payment-gateway",
+    "tokenization"
+  ],
+  "status": "published",
+  "publishedAt": "2026-12-15T04:24:33+08:00",
+  "ingestedAt": "2026-12-15T02:34:00+08:00",
+  "originalLang": "en",
+  "sources": [
+    {
+      "name": "Qatar News Agency",
+      "url": "https://qna.org.qa/en/News-Area/News/2026-12/13/qcb-announces-acceptance-of-samsung-pay-transactions-through-qpay",
+      "lang": "en",
+      "publishedAt": "2026-12-13T00:00:00+08:00"
+    },
+    {
+      "name": "The Peninsula Qatar",
+      "url": "https://m.thepeninsulaqatar.com/article/13/12/2026/qatar-central-bank-enables-samsung-pay-transactions-through-qpay-gateway",
+      "lang": "en",
+      "publishedAt": "2026-12-13T00:00:00+08:00"
+    }
+  ],
+  "title": {
+    "zh": "卡塔尔央行在 QPay 网关受理 Samsung Pay",
+    "en": "Qatar central bank enables Samsung Pay on QPay gateway",
+    "es": "Banco Central de Catar habilita Samsung Pay en pasarela QPay"
+  },
+  "summary": {
+    "zh": "卡塔尔央行 12 月 13 日宣布，Samsung Pay 交易可通过国家电子支付网关 QPay 完成。此前 Samsung Pay 在卡塔尔仅能在 POS 终端和 ATM 使用，此次扩展到本土线上支付，Wallet 支付以令牌替代真实卡号；该行称此举属第三个金融业战略下的支付基础设施升级。",
+    "en": "Qatar Central Bank announced on 13 December that Samsung Pay transactions can be completed through the national electronic payment gateway QPay. Samsung Pay was previously limited to POS terminals and ATMs in Qatar; the change extends it to local online payments, with wallet transactions using a token instead of the real card number. The bank frames it as part of its Third Financial Sector Strategy.",
+    "es": "El Banco Central de Catar anunció el 13 de diciembre que las transacciones Samsung Pay pueden realizarse mediante la pasarela nacional QPay. Antes Samsung Pay solo funcionaba en terminales POS y cajeros; ahora se amplía a pagos en línea locales, con token en lugar del número real de tarjeta. El banco lo enmarca en su Tercera Estrategia del Sector Financiero."
+  },
+  "body": [
+    {
+      "kind": "p",
+      "text": {
+        "zh": "卡塔尔中央银行于 12 月 13 日宣布，Samsung Pay 交易可通过国家电子支付网关 QPay 受理。QPay 是卡塔尔处理本土电商与公共服务付款的网关，此前 Samsung Pay 在该国已可用于 POS 终端与自动柜员机，本次更新把同一钱包扩展到线上结账场景。",
+        "en": "Qatar Central Bank announced on 13 December that Samsung Pay transactions can be accepted through the national electronic payment gateway QPay. QPay handles domestic e-commerce and public service payments in Qatar. Samsung Pay was already usable at POS terminals and ATMs in the country; this update extends the same wallet to online checkout.",
+        "es": "El Banco Central de Catar anunció el 13 de diciembre que las transacciones Samsung Pay pueden aceptarse mediante la pasarela electrónica nacional QPay, que gestiona el comercio electrónico y los servicios públicos del país. Samsung Pay ya funcionaba en terminales POS y cajeros; la actualización lo extiende al pago en línea."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "Samsung Pay 在 QPay 上沿用令牌化机制：用户把卡塔尔银行卡加入 Samsung Wallet 并通过银行验证后，在线结账时以令牌替代真实卡号，并用指纹、人脸或 PIN 确认。卡塔尔央行称该安排覆盖通过 QPay 完成的本地付款，但未列出参与商户名单，也未确认所有线上商户都已支持。",
+        "en": "Samsung Pay on QPay retains tokenization: after adding a Qatari bank card to Samsung Wallet and verifying it with the bank, shoppers pay at online checkout with a token instead of the real card number and confirm with fingerprint, face or PIN. Qatar Central Bank says the arrangement covers local payments through QPay but has not listed participating merchants or confirmed that all online merchants support it.",
+        "es": "Samsung Pay en QPay mantiene la tokenización: tras añadir una tarjeta catarí a Samsung Wallet y verificarla con el banco, el pago en línea usa un token en lugar del número real y se confirma con huella, rostro o PIN. El banco central indica que cubre pagos locales por QPay, pero no ha publicado la lista de comercios ni confirmado que todos lo admitan."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "卡塔尔央行把此次扩展归入第三个金融业战略，目标是完善支付基础设施并支持经济数字化。此前一周，该行刚在 QPay 上推出定期支付服务，用于订阅和周期性费用；同年早些时候，卡塔尔国家 Himyan 卡也已被加入 Samsung Wallet 用于非接支付。",
+        "en": "Qatar Central Bank places the expansion under its Third Financial Sector Strategy, aimed at improving payment infrastructure and supporting the digital economy. A week earlier the bank had launched a recurring payment service on QPay for subscriptions and regular fees; earlier the same year Qatars national Himyan cards were added to Samsung Wallet for contactless payments.",
+        "es": "El banco central enmarca la ampliación en su Tercera Estrategia del Sector Financiero. Una semana antes lanzó en QPay un servicio de pagos recurrentes para suscripciones, y a principios de año las tarjetas nacionales Himyan se añadieron a Samsung Wallet para pagos sin contacto."
+      }
+    }
+  ],
+  "whyItMatters": {
+    "zh": "QPay 是卡塔尔的本土线上支付网关，把 Samsung Pay 代币化钱包接入后，线上受理侧多了一条不用输入卡号的支付路径，受影响的是本地电商收单机构与商户结账页——它们需要兼容钱包令牌而非仅处理银行卡号。卡塔尔央行一周内先后在 QPay 上加定期支付和钱包受理，说明国家网关正被快速扩展为承载多种支付机制的公共受理层；对钱包与令牌服务商而言，能否进入这类国家网关成为区域落地的关键门槛，而非仅靠手机厂商预装。",
+    "en": "QPay is Qatars domestic online payment gateway, and adding the tokenized Samsung Pay wallet gives the online acceptance side a path that does not require entering a card number. Local e-commerce acquirers and merchant checkout pages must handle wallet tokens rather than only card numbers. Within one week the central bank added recurring payments and wallet acceptance to QPay, showing the national gateway is being expanded into a public acceptance layer for multiple payment mechanisms. For wallet and token providers, access to such national gateways becomes the regional entry barrier rather than handset pre-installation alone.",
+    "es": "QPay es la pasarela nacional de pago en línea de Catar; añadir la billetera tokenizada Samsung Pay crea una vía que no requiere introducir el número de tarjeta. Los adquirentes locales y las páginas de pago deben gestionar tokens de billetera. En una semana el banco central añadió pagos recurrentes y aceptación de billetera, mostrando que la pasarela se convierte en capa pública de aceptación. El acceso a estas pasarelas nacionales se vuelve la barrera de entrada regional."
+  },
+  "confidence": 0.5,
+  "ai": {
+    "model": "claude-opus-6",
+    "promptVersion": "2026-12-15-banking"
+  }
+}

@@ -1,5 +1,530 @@
 [
   {
+    "date": "2026-12-15",
+    "startedAt": "2026-12-15T02:34:00+08:00",
+    "durationMs": 6557055,
+    "fetched": 0,
+    "afterDedup": 147,
+    "passed": 12,
+    "published": 9,
+    "industries": {
+      "banking": {
+        "fetched": 0,
+        "afterDedup": 60,
+        "passed": 6,
+        "published": 5
+      },
+      "telecom": {
+        "fetched": 0,
+        "afterDedup": 14,
+        "passed": 0,
+        "published": 0
+      },
+      "identity": {
+        "fetched": 0,
+        "afterDedup": 73,
+        "passed": 6,
+        "published": 4
+      }
+    },
+    "regions": [
+      "apac",
+      "mena",
+      "europe",
+      "north-america"
+    ],
+    "missing": [
+      "cis",
+      "latam",
+      "africa"
+    ],
+    "candidates": 12,
+    "pooled": 3,
+    "fallback": false,
+    "conflicts": [
+      {
+        "kind": "undated",
+        "detail": "banking/rabbit-wallet-visa-emv-prepaid-card 的 sources 缺 publishedAt，无法判定时效",
+        "resolved": true
+      },
+      {
+        "kind": "undated",
+        "detail": "banking/atlanticus-acquires-axiom-bank 的 sources 缺 publishedAt，无法判定时效",
+        "resolved": true
+      },
+      {
+        "kind": "undated",
+        "detail": "banking/emirates-nbd-payment-passkey-visa-mastercard 的 sources 缺 publishedAt，无法判定时效",
+        "resolved": true
+      },
+      {
+        "kind": "undated",
+        "detail": "banking/ntt-data-soft-space-tableside-softpos-malaysia 的 sources 缺 publishedAt，无法判定时效",
+        "resolved": true
+      },
+      {
+        "kind": "undated",
+        "detail": "banking/hsbc-gift-city-global-money-visa-card 的 sources 缺 publishedAt，无法判定时效",
+        "resolved": true
+      },
+      {
+        "kind": "undated",
+        "detail": "banking/qcb-samsung-pay-qpay-gateway 的 sources 缺 publishedAt，无法判定时效",
+        "resolved": true
+      },
+      {
+        "kind": "undated",
+        "detail": "identity/identos-acquires-2keys-from-interac 的 sources 缺 publishedAt，无法判定时效",
+        "resolved": true
+      },
+      {
+        "kind": "undated",
+        "detail": "identity/tsa-completes-crew-facial-recognition-switch 的 sources 缺 publishedAt，无法判定时效",
+        "resolved": true
+      },
+      {
+        "kind": "undated",
+        "detail": "identity/ukraine-diia-eudi-wallet-beta-test 的 sources 缺 publishedAt，无法判定时效",
+        "resolved": true
+      },
+      {
+        "kind": "undated",
+        "detail": "identity/suzhou-entry-exit-smart-device-upgrade 的 sources 缺 publishedAt，无法判定时效",
+        "resolved": true
+      },
+      {
+        "kind": "undated",
+        "detail": "identity/norway-visa-centres-biometrics-tender 的 sources 缺 publishedAt，无法判定时效",
+        "resolved": true
+      },
+      {
+        "kind": "undated",
+        "detail": "identity/us-state-dept-online-passport-biometric-pilot 的 sources 缺 publishedAt，无法判定时效",
+        "resolved": true
+      },
+      {
+        "kind": "undated",
+        "detail": "banking/dashen-virtual-mastercard-super-app 的 sources 缺 publishedAt，无法判定时效",
+        "resolved": true
+      }
+    ],
+    "supplement": {
+      "triggered": false,
+      "items": 0,
+      "sources": []
+    },
+    "rejected": [
+      {
+        "title": "Aleta 选用 Visa 旗下 Pismo 扩建新加坡发卡",
+        "reason": "duplicate-of-2026-12-13-banking-03：同一发卡平台选择事件，换信源重写不算新事件。",
+        "industry": "banking"
+      },
+      {
+        "title": "DCOM 上线数字 Visa 预付卡",
+        "reason": "duplicate-of-2026-12-12-banking-01：同一数字预付卡上线事件。",
+        "industry": "banking"
+      },
+      {
+        "title": "埃塞 Dashen 银行推出虚拟万事达卡",
+        "reason": "duplicate-of-2026-12-12-banking-06：同一虚拟卡发布事件。",
+        "industry": "banking"
+      },
+      {
+        "title": "OMPAY 在阿曼发行 Makasib 白金 Visa 卡",
+        "reason": "duplicate-of-2026-12-14-banking-01：同一卡发布事件。",
+        "industry": "banking"
+      },
+      {
+        "title": "ACLEDA 与银联在柬埔寨发教育联名借记卡",
+        "reason": "duplicate-of-2026-12-14-banking-02：同一联名卡发布事件。",
+        "industry": "banking"
+      },
+      {
+        "title": "建行湖南分行招标采购三代社保卡",
+        "reason": "duplicate-of-2026-12-14-banking-03：同一采购项目。",
+        "industry": "banking"
+      },
+      {
+        "title": "Xflow 获 Visa 主会员资格在 GIFT City 直发多币种卡",
+        "reason": "duplicate-of-2026-12-11-banking-04：同一主会员资格事件；汇丰条目是不同主体的新产品，不合并。",
+        "industry": "banking"
+      },
+      {
+        "title": "卡塔尔央行在 QPay 上线银行卡定期支付",
+        "reason": "duplicate-of-2026-12-08-banking-03：同一定期支付服务；Samsung Pay 受理是不同事件。",
+        "industry": "banking"
+      },
+      {
+        "title": "苹果支付在巴基斯坦上线，多家银行跟进",
+        "reason": "duplicate-of-2026-12-09-banking-01：同一 Apple Pay 落地事件；Faysal、HBL、Easypaisa 等均为换源转载。",
+        "industry": "banking"
+      },
+      {
+        "title": "Lithic 推 Strata 为 AI 代理支付发令牌",
+        "reason": "duplicate-of-2026-12-10-banking-05：同一产品发布事件。",
+        "industry": "banking"
+      },
+      {
+        "title": "ACI Worldwide 推出商户侧 AI 代理支付套件",
+        "reason": "duplicate-of-2026-12-11-banking-05：同一套件发布事件。",
+        "industry": "banking"
+      },
+      {
+        "title": "万事达 Agent Pay 接入 Getnet 收单 API",
+        "reason": "duplicate-of-2026-12-10-banking-06：同一接入事件。",
+        "industry": "banking"
+      },
+      {
+        "title": "Pliant 与 Keewe 在法波捷三国上线嵌入式商业卡",
+        "reason": "duplicate-of-2026-12-12-banking-04：同一三国上线事件。",
+        "industry": "banking"
+      },
+      {
+        "title": "曼谷 BTS 加装 270 台 EMV 读卡器",
+        "reason": "duplicate-of-2026-12-12-banking-05：同一读卡器部署事件；Rabbit Wallet Visa 预付卡是另一主体与另一产品，不合并。",
+        "industry": "banking"
+      },
+      {
+        "title": "Klarna Card 现在可用于 Swatch Pay 非接手表",
+        "reason": "动作门拦：把既有卡加入可穿戴钱包是渠道/终端扩展，无卡体或机制变化；原文多次 WebFetch 无法取回，具体物不可核。",
+        "industry": "banking"
+      },
+      {
+        "title": "Stripe 推出 Vault for agents",
+        "reason": "动作门拦：既有稳定币支付令牌能力的开发者扩展，早期访问无具名客户与卡产品 concrete 物。",
+        "industry": "banking"
+      },
+      {
+        "title": "Wio Bank 在 Apple Pay 结账中加入分期",
+        "reason": "共同限制第 3 条：既有分期能力接入新钱包入口，属分销渠道变化，不改变卡形态或机制。",
+        "industry": "banking"
+      },
+      {
+        "title": "美国运通把 Amex Offers 接入 ChatGPT",
+        "reason": "范围门拦：商户优惠信息的对话式分发，不属发卡与收单栈任何环节。",
+        "industry": "banking"
+      },
+      {
+        "title": "Mesh 收购 Aurex 打通稳定币与巴西 Pix",
+        "reason": "范围门拦：标的是稳定币与即时支付桥接，与卡片凭证载体无关。",
+        "industry": "banking"
+      },
+      {
+        "title": "dLocal 与 Hotmart 在墨西哥推 Kueski Pay 先买后付",
+        "reason": "范围门拦：BNPL 信贷支付，非发卡与收单链路的形态或机制变化。",
+        "industry": "banking"
+      },
+      {
+        "title": "8B 在印尼经 QRIS 上线跨境扫码支付",
+        "reason": "范围门拦：二维码账户支付，非银行卡载体或受理终端形态。",
+        "industry": "banking"
+      },
+      {
+        "title": "三星扩大 Adyen 合作并在德国加入 Wero",
+        "reason": "范围门拦：Wero 为账户对账户钱包，非卡链路；合作无卡产品或规模可核。",
+        "industry": "banking"
+      },
+      {
+        "title": "Klarna 在 19 个市场上线 Teufel 支付",
+        "reason": "范围门拦：既有 BNPL 支付方式在商户上线，属渠道扩张。",
+        "industry": "banking"
+      },
+      {
+        "title": "AAZZUR 与 Odynn 合作嵌入旅行与奖励",
+        "reason": "共同限制第 1 条：SDK 与忠诚计划合作，无卡产品、版本或规模等具体物。",
+        "industry": "banking"
+      },
+      {
+        "title": "Navi 拟通过 IPO 募资 3.23 亿美元",
+        "reason": "范围门拦：IPO 融资，非控制权变更的并购，标的非卡链路供应商。",
+        "industry": "banking"
+      },
+      {
+        "title": "Equifax 完成 8.25 亿美元收购墨西哥征信机构",
+        "reason": "范围门拦：征信机构不属发卡、收单或制卡环节。",
+        "industry": "banking"
+      },
+      {
+        "title": "美国银行界游说阻止 10% 信用卡利率上限",
+        "reason": "动作门拦：政策游说表态，不属九类动作，未改卡体或受理机制。",
+        "industry": "banking"
+      },
+      {
+        "title": "Visa 报告黑色星期五欺诈尝试上升 15%",
+        "reason": "范围门拦：服务量统计，不是载体形态或机制变化。",
+        "industry": "banking"
+      },
+      {
+        "title": "乌鲁木齐银行社会保障卡服务商入围项目招标",
+        "reason": "超窗拦：公告获取文件自 12 月 9 日起，早于 72 小时窗口下界 12 月 12 日 02:30。",
+        "industry": "banking"
+      },
+      {
+        "title": "中国银行甘肃省分行三代社保卡即时制卡设备二次采购",
+        "reason": "超窗拦：公告日期 12 月 11 日，早于窗口下界 12 月 12 日 02:30。",
+        "industry": "banking"
+      },
+      {
+        "title": "山东海阳农商行第一次物资采购成交公告",
+        "reason": "范围门拦：标的为一般办公物资，未写明卡体或制卡设备。",
+        "industry": "banking"
+      },
+      {
+        "title": "东南大学成贤学院 2026 级学生三代社保卡发卡通知",
+        "reason": "范围门拦：校园领卡安排通知，无采购方、规模或承接方，不构成授标事件。",
+        "industry": "banking"
+      },
+      {
+        "title": "菲律宾 DICT Bayanihan SIM 采购（6 个月批量流量，PHP 198 万）",
+        "reason": "供终审复核：内容为实体移动 SIM 采购（DICT Region V，标的是带 6 个月批量流量的移动 SIM，金额 PHP 1,980,000，12-13 发布、12-17 截标），采购方、标的、金额、时间节点可核，过采购与订单门；仅因主 raw 未落盘（今日三件套全无，最新 12-14.json 的 fetchedAt=12-14 13:54 早于今天零点）按流程规则未纳入。来源为聚合招标站非一手公告，04:15 可决定是否补写并回查一手源。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Semtech SGP.32 Smart Connectivity Premium 多 profile eSIM 上线",
+        "reason": "duplicate-of-2026-11-10-telecom-04：原文写明 11-09 上线并当日 GA，与 11-10 已处理事件相同；且发生时间超 72h 窗口，时效门与跨天查重均不过。",
+        "industry": "telecom"
+      },
+      {
+        "title": "印度把即时通信应用的 SIM 绑定改为 2027-01-01 起新账户强制",
+        "reason": "duplicate-of-2026-11-17-telecom-01：12-12 通报是 2025-11-28 DoT SIM 绑定指令在 12-31 合规节点上的延续与放宽，同一政策同一指令，昨天已按换源处理；今日 qq.com / 163.com / themainstream / flipit.money / economictimes 等十余篇均为同一通报的换源，合并记为一条。",
+        "industry": "telecom"
+      },
+      {
+        "title": "丹东边境管理支队 132 部设备流量服务采购成交",
+        "reason": "范围门不过：主标的是一年基础网络流量服务（5.544 万元），电话卡只是服务的承载形式，非实体 SIM 卡集采本体，不属运营商载体分发环节。",
+        "industry": "telecom"
+      },
+      {
+        "title": "攀枝花智慧交通基础网络升级采购 2300 张工业级物联网卡",
+        "reason": "范围门不过：项目主标的是 49 条数据传输专线租赁与网络升级，2300 张物联网卡为配套交付，非实体 SIM 集采本体；且属配套网络服务，不在载体分发环节。",
+        "industry": "telecom"
+      },
+      {
+        "title": "IoT eSIM SGP.32：制造商需要知道什么（Blue Asia Labs 博客）",
+        "reason": "动作门不过：12-14 发布的科普/营销博客，只讲 SGP.32 概念与 TCA 平台数增长五倍的行业数据，无新版本发布、无产品化落地、无具名客户或采购，九类动作均不贴。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Telenor IoT 设备连接数突破 3000 万",
+        "reason": "动作门不过：连接数里程碑是服务量盘点，不构成载体形态或机制变化；文中「支持 GSMA SGP.32」仅为表态，无产品名、版本或客户，按服务量盘点不收。",
+        "industry": "telecom"
+      },
+      {
+        "title": "孟加拉 BTRC 拟将每 NID 的 SIM 上限降到 5 张、新卡需等 7 天",
+        "reason": "动作门不过：仅为 BTRC 提案（planning/proposed），无最终规则文本、无发布机构正式决定、无生效日；5 卡上限与此前多次出现的同类议题重合，不构成已发生的监管变化。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Always Mobile 新增 13 个 eSIM 目的地、覆盖达 200 国",
+        "reason": "范围门不过：旅行 eSIM 零售商的 destination 扩充属渠道与资费促销，不落载体形态、RSP 机制或鉴权链，按渠道合作/资费促销不收。",
+        "industry": "telecom"
+      },
+      {
+        "title": "一张手机卡的「闯关记」：忻州移动实名登记成效稿",
+        "reason": "动作门不过：12-14 的企业成效宣传稿，内容为既有实名登记与 5 卡上限流程的执行数据（实名率 100%、拦截 230 起），无新规则、新载体或新机制，不构成形态变化。",
+        "industry": "telecom"
+      },
+      {
+        "title": "eSIM Statistics 2026 行业统计盘点",
+        "reason": "动作门不过：旅行 eSIM 比价站的市场统计盘点（连接数、价格、套餐数），属服务量与价格盘点，无具体事件主体与动作，不收。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Tele2 拉脱维亚 eSIM 旅行指南",
+        "reason": "范围门不过：面向游客的 eSIM 办理导购稿，无新发布、无规范版本、无采购；且核心是旅行 eSIM 零售，按渠道与资费促销不收。",
+        "industry": "telecom"
+      },
+      {
+        "title": "坦桑尼亚 2026 年 12 月招标市场报告",
+        "reason": "范围门不过：招标市场统计报告（289 条公告、IT& telecom 占 70 条），无具体采购方、标的与时间节点，按没有采购方的招标市场统计不收。",
+        "industry": "telecom"
+      },
+      {
+        "title": "南非八家银行签约签发 Smart ID 与护照",
+        "reason": "duplicate-of-2026-11-20-identity-05；与已发布南非银行网点受理护照同一事件换源，核心上线日 11-18 亦超窗",
+        "industry": "identity"
+      },
+      {
+        "title": "刚果金选择 Margins ID Group 建国家身份系统",
+        "reason": "duplicate-of-2026-12-10-identity-06；同一 15 年 PPP 协议换源",
+        "industry": "identity"
+      },
+      {
+        "title": "Sumsub 上线美国移动驾照核验（加州、路易斯安那）",
+        "reason": "duplicate-of-2026-12-09-identity-05；同一 Sumsub mDL 核验产品已发布，此稿为换源复述",
+        "industry": "identity"
+      },
+      {
+        "title": "Travizory 在圣基茨机场将生物识别通道容量翻倍",
+        "reason": "duplicate-of-2026-12-09-identity-02；同一第二条 FaceLane 通道事件，且原文日期 12-08 超窗",
+        "industry": "identity"
+      },
+      {
+        "title": "DHS 向 4.407 亿美元生物识别采集合同新增 Thales、IDEMIA 等",
+        "reason": "duplicate-of-2026-12-09-identity-01；同一 IDIQ 合同的供应商补充，原文日期 12-11 超窗",
+        "industry": "identity"
+      },
+      {
+        "title": "安徽公安 1.3 亿元单一来源采购二代证卡体与个人化膜",
+        "reason": "duplicate-of-2026-12-12-identity-01；同一 2027 年度原材料采购公示，12-10 公告",
+        "industry": "identity"
+      },
+      {
+        "title": "湖南省公安厅 98 万元采购电子护照安全服务器",
+        "reason": "duplicate-of-2026-12-10-identity-05；同一安全服务器单一来源公示",
+        "industry": "identity"
+      },
+      {
+        "title": "深圳坪山公安 5.8 万元采购居民身份证相片采集自助机",
+        "reason": "duplicate-of-2026-12-13-identity-02；同一成交公告",
+        "industry": "identity"
+      },
+      {
+        "title": "斯里兰卡签约 Infosys 建国家数字身份系统",
+        "reason": "duplicate-of-2026-12-10-identity-01；同一 320 亿卢比项目换源",
+        "industry": "identity"
+      },
+      {
+        "title": "利比里亚众议院批准 5200 万美元国家 ID 特许权",
+        "reason": "时效门：立法批准发生在 12-10，超出 72 小时窗口；且属立法程序未交割，动作门亦不足",
+        "industry": "identity"
+      },
+      {
+        "title": "Innovatrics 在 NIST 变脸检测评测单图成绩居首",
+        "reason": "动作门不通过：NIST 评测排名不是规范版本发布或认证等级新增，无版本号与发证方，且 NIST 明确不背书厂商",
+        "industry": "identity"
+      },
+      {
+        "title": "欧盟机构就欧洲商业钱包达成临时协议",
+        "reason": "范围门不通过：标的是法人身份钱包，非护照/身份证/mDL 三类自然人凭证载体；且 12-11 超窗、协议待正式通过",
+        "industry": "identity"
+      },
+      {
+        "title": "德国数字驾照 12 月 16 日在 i-Kfz 应用上线",
+        "reason": "时效门：报道 12-10 超窗，上线日 12-16 尚未发生；无当期可核落地事实",
+        "industry": "identity"
+      },
+      {
+        "title": "印度 CTET 考试用生物识别查出百余起替考",
+        "reason": "范围门不通过：考试防替考的人脸身份验证不属于护照/身份证/mDL 载体或签发核验链路",
+        "industry": "identity"
+      },
+      {
+        "title": "尼泊尔因欠款面临护照供应中断",
+        "reason": "动作门不通过：合同欠款引发的运营纠纷，不属九类动作，无形态或机制变化；为既有合同执行问题",
+        "industry": "identity"
+      },
+      {
+        "title": "孟加拉拟把国家身份证、出生登记与护照数据并入统一身份系统",
+        "reason": "动作门不通过：12-13 部长表态，无授标、无承接方、无金额，属拟议项目",
+        "industry": "identity"
+      },
+      {
+        "title": "巴西驻外使馆 12 月 15 日起强制现场采集护照生物识别",
+        "reason": "时效门：消息 12-09 发布超窗，且来源为二手聚合，原文 AcheiUSA 未能核对具体日期",
+        "industry": "identity"
+      },
+      {
+        "title": "公安部第一研究所 3516 万元中标 PETG 塑料制品",
+        "reason": "时效门：12-09 中标公告超出 72 小时窗口；且正文未写用途，附件不可核，无法确认用于证件卡体",
+        "industry": "identity"
+      },
+      {
+        "title": "河南省公安厅 119.86 万元改造居民身份证制证系统",
+        "reason": "范围与时效：标的为两台神盾服务器适配改造，非卡体材料或结构变化；合同公告 12-10 超窗",
+        "industry": "identity"
+      },
+      {
+        "title": "厦门出入境边防检查总站 56.9 万元升级执法办案系统",
+        "reason": "范围门不通过：执法办案系统与电子签章升级，非证件载体或受理核验终端",
+        "industry": "identity"
+      },
+      {
+        "title": "石岛出入境边防检查站 6.76 万元采购计算机网络设备",
+        "reason": "范围门不通过：计算机网络设备，不属于身份凭证签发或核验终端",
+        "industry": "identity"
+      },
+      {
+        "title": "新疆出入境边防检查总站 121.96 万元采购数据库与视频智能化",
+        "reason": "范围门不通过：数据库、中间件与视频分析服务，非证件受理终端",
+        "industry": "identity"
+      },
+      {
+        "title": "恩施州公安局 892 万元智慧侦查项目含出入境智能签注机",
+        "reason": "范围门与具体物：项目主体为侦查平台、禁毒质谱仪等，签注机仅为其中一项且无单项数量与金额，标的不纯",
+        "industry": "identity"
+      },
+      {
+        "title": "乌兰县公安局 123.79 万元采购移动警务终端及网络租赁",
+        "reason": "范围门不通过：移动警务终端与网络租赁，非证件受理或核验设备",
+        "industry": "identity"
+      },
+      {
+        "title": "沙特护照局要求 12 岁以上儿童办护照采集指纹与照片",
+        "reason": "无发布日期无法判时效，且为既有签发要求的重申，无形态或机制变化",
+        "industry": "identity"
+      },
+      {
+        "title": "ComplyCube 拟接入 DVLA 与 DMV 数据支持英国数字驾照",
+        "reason": "动作门不通过：面向 2027 年的市场准备稿，无当期落地、无客户或规模；Sumsub 部分已发布",
+        "industry": "identity"
+      },
+      {
+        "title": "澳大利亚是否就绪迎接生物识别航空旅行新阶段",
+        "reason": "观点评论稿，无新事件、无可核具体物",
+        "industry": "identity"
+      },
+      {
+        "title": "尼日尔借鉴多哥 WURI 经验建设人口登记",
+        "reason": "12-11 且处于意向阶段，无授标、无承接方、无金额，动作门不通过",
+        "industry": "identity"
+      },
+      {
+        "title": "美国 CBP 就步行式人脸采集征求意见",
+        "reason": "12-11 且为 RFI 技术征询，非授标，无采购事件",
+        "industry": "identity"
+      },
+      {
+        "title": "新西兰与美国生物识别边境谈判面临法律障碍",
+        "reason": "谈判阶段表态，无落地、无授标、无具体物，动作门不通过",
+        "industry": "identity"
+      },
+      {
+        "title": "肯尼亚高等法院废除与美国健康合作及数据共享协议",
+        "reason": "范围门不通过：数据共享协议，非护照/身份证/mDL 载体或核验链路",
+        "industry": "identity"
+      },
+      {
+        "title": "阿拉巴马州与 TikTok 年龄估计和解条款",
+        "reason": "范围门不通过：社媒年龄估计，属 AI 治理与未成年人保护，非三类凭证载体",
+        "industry": "identity"
+      },
+      {
+        "title": "欧盟理事会就欧洲数字身份框架通过总体方针",
+        "reason": "无发布日期的旧稿，内容为 2021 年提案，时效与事件均不满足",
+        "industry": "identity"
+      },
+      {
+        "title": "奥地利升级 ID Austria 对接欧盟数字身份框架",
+        "reason": "无发布日期、属路线图表态，无版本号、无授标、无具体落地",
+        "industry": "identity"
+      },
+      {
+        "title": "泰国 TH-AI Passport 招标条款遭质疑",
+        "reason": "范围门不通过：标的是免费 AI 模型使用权（经 ThaID 核验领取），非护照或证件载体；且为国会质询",
+        "industry": "identity"
+      },
+      {
+        "title": "斯里兰卡提高数字政府预算，AI 与云项目推进",
+        "reason": "预算盘点稿，无证件凭证标的可核，且主体事件已发布",
+        "industry": "identity"
+      }
+    ],
+    "failedSources": [],
+    "costUsd": 0,
+    "migrated": false
+  },
+  {
     "date": "2026-12-14",
     "startedAt": "2026-12-14T02:31:14+08:00",
     "durationMs": 661077,

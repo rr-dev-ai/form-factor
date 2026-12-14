@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-14T20:19:06.579Z",
+  "selected": [
+    {
+      "industry": "banking",
+      "slug": "atlanticus-acquires-axiom-bank",
+      "score": 0.62,
+      "reason": "manual",
+      "region": "north-america",
+      "sourceDate": "2026-12-15"
+    },
+    {
+      "industry": "banking",
+      "slug": "emirates-nbd-payment-passkey-visa-mastercard",
+      "score": 0.58,
+      "reason": "manual",
+      "region": "mena",
+      "sourceDate": "2026-12-15"
+    },
+    {
+      "industry": "banking",
+      "slug": "hsbc-gift-city-global-money-visa-card",
+      "score": 0.55,
+      "reason": "manual",
+      "region": "apac",
+      "sourceDate": "2026-12-15"
+    },
+    {
+      "industry": "banking",
+      "slug": "ntt-data-soft-space-tableside-softpos-malaysia",
+      "score": 0.52,
+      "reason": "manual",
+      "region": "apac",
+      "sourceDate": "2026-12-15"
+    },
+    {
+      "industry": "banking",
+      "slug": "qcb-samsung-pay-qpay-gateway",
+      "score": 0.5,
+      "reason": "manual",
+      "region": "mena",
+      "sourceDate": "2026-12-15"
+    },
+    {
+      "industry": "identity",
+      "slug": "tsa-completes-crew-facial-recognition-switch",
+      "score": 0.68,
+      "reason": "manual",
+      "region": "north-america",
+      "sourceDate": "2026-12-15"
+    },
+    {
+      "industry": "identity",
+      "slug": "suzhou-entry-exit-smart-device-upgrade",
+      "score": 0.68,
+      "reason": "manual",
+      "region": "apac",
+      "sourceDate": "2026-12-15"
+    },
+    {
+      "industry": "identity",
+      "slug": "identos-acquires-2keys-from-interac",
+      "score": 0.62,
+      "reason": "manual",
+      "region": "north-america",
+      "sourceDate": "2026-12-15"
+    },
+    {
+      "industry": "identity",
+      "slug": "ukraine-diia-eudi-wallet-beta-test",
+      "score": 0.6,
+      "reason": "manual",
+      "region": "europe",
+      "sourceDate": "2026-12-15"
+    }
+  ],
+  "alternates": [],
+  "expired": [
+    {
+      "slug": "dcom-digital-visa-prepaid-remittance-wallet",
+      "eventAt": "2026-12-10T17:19:00.000Z",
+      "hours": 99
+    }
+  ],
+  "gaps": [
+    {
+      "region": "cis",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "latam",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "africa",
+      "note": "池内 0 条"
+    }
+  ],
+  "unaccounted": [],
+  "conflicts": [
+    {
+      "kind": "undated",
+      "detail": "banking/rabbit-wallet-visa-emv-prepaid-card 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/atlanticus-acquires-axiom-bank 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/emirates-nbd-payment-passkey-visa-mastercard 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/ntt-data-soft-space-tableside-softpos-malaysia 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/hsbc-gift-city-global-money-visa-card 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/qcb-samsung-pay-qpay-gateway 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "identity/identos-acquires-2keys-from-interac 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "identity/tsa-completes-crew-facial-recognition-switch 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "identity/ukraine-diia-eudi-wallet-beta-test 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "identity/suzhou-entry-exit-smart-device-upgrade 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "identity/norway-visa-centres-biometrics-tender 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "identity/us-state-dept-online-passport-biometric-pilot 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "banking/dashen-virtual-mastercard-super-app 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true
+    }
+  ]
+}

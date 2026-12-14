@@ -1,0 +1,83 @@
+{
+  "id": "2026-12-15-banking-03",
+  "slug": "emirates-nbd-payment-passkey-visa-mastercard",
+  "industry": "banking",
+  "region": "mena",
+  "regions": [],
+  "tags": [
+    "tokenization",
+    "issuing"
+  ],
+  "status": "published",
+  "publishedAt": "2026-12-15T04:24:33+08:00",
+  "ingestedAt": "2026-12-15T02:34:00+08:00",
+  "originalLang": "en",
+  "sources": [
+    {
+      "name": "Economy Middle East",
+      "url": "https://economymiddleeast.com/news/emirates-nbd-becomes-first-bank-in-the-region-to-launch-agentic-commerce-and-payment-passkeys-advancing-ai-powered-shopping/",
+      "lang": "en",
+      "publishedAt": "2026-12-14T00:00:00+08:00"
+    },
+    {
+      "name": "PCMag Middle East",
+      "url": "https://me.pcmag.com/en/banking-tech/38830/emirates-nbd-adds-ai-purchase-controls-and-payment-passkeys-to-enbd-x",
+      "lang": "en",
+      "publishedAt": "2026-12-14T00:00:00+08:00"
+    }
+  ],
+  "title": {
+    "zh": "阿联酋国民银行上线 Visa 与万事达支付通行密钥",
+    "en": "Emirates NBD launches Visa and Mastercard payment passkeys",
+    "es": "Emirates NBD lanza claves de pago de Visa y Mastercard"
+  },
+  "summary": {
+    "zh": "阿联酋国民银行 12 月 14 日宣布在 ENBD X 应用上线支付通行密钥，把支付令牌化与设备指纹、人脸识别结合，替代网结时的密码和短信验证码。该行称是地区内首家可为 Visa 与万事达信用卡都创建通行密钥的银行，同时推出 AI 代理消费限额管理。",
+    "en": "Emirates NBD announced on 14 December that payment passkeys are live in its ENBD X app, combining payment tokenization with device fingerprint and facial recognition to replace passwords and SMS codes at online checkout. The bank says it is the first in the region to let customers create passkeys for both Visa and Mastercard credit cards, alongside controls for AI shopping agents.",
+    "es": "Emirates NBD anunció el 14 de diciembre el lanzamiento de claves de pago en su app ENBD X, que combinan tokenización con huella digital y reconocimiento facial para reemplazar contraseñas y códigos SMS en pagos en línea. El banco afirma ser el primero de la región en permitir claves para tarjetas Visa y Mastercard, junto con controles para agentes de compra con IA."
+  },
+  "body": [
+    {
+      "kind": "p",
+      "text": {
+        "zh": "阿联酋国民银行于 12 月 14 日宣布在 ENBD X 手机银行应用中推出支付通行密钥。该功能把支付令牌化与客户设备上的生物识别验证结合，可用指纹或人脸识别替代密码与短信一次性验证码完成在线支付，银行称此举旨在降低欺诈风险并简化结账流程。",
+        "en": "Emirates NBD announced on 14 December the launch of payment passkeys in its ENBD X mobile banking app. The feature combines payment tokenization with biometric verification on the customer device, using fingerprint or facial recognition in place of passwords and SMS one-time codes at online checkout. The bank says the aim is to cut fraud exposure and simplify checkout.",
+        "es": "Emirates NBD anunció el 14 de diciembre el lanzamiento de claves de pago en su app móvil ENBD X. La función combina tokenización con verificación biométrica en el dispositivo, usando huella o reconocimiento facial en lugar de contraseñas y códigos SMS en el pago en línea. El banco afirma que el objetivo es reducir el fraude y simplificar el proceso de pago."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "阿联酋国民银行的信用卡客户可在 ENBD X 中为 Visa 和万事达卡分别创建支付通行密钥：选择卡片后通过设备生物识别完成身份验证。该行自称是地区内首家同时支持两大卡组织通行密钥的银行，但未披露该功能覆盖全部客户的时间表、支持的商户范围或采用目标。",
+        "en": "Credit card holders at Emirates NBD can create payment passkeys in ENBD X for both Visa and Mastercard cards by selecting a card and verifying identity with device biometrics. The bank describes itself as the first in the region to support passkeys across both major schemes, but has not disclosed a timeline for all customers, the merchant scope or adoption targets.",
+        "es": "Los titulares de tarjetas de crédito de Emirates NBD pueden crear claves de pago en ENBD X para tarjetas Visa y Mastercard, seleccionando la tarjeta y verificando la identidad con biometría del dispositivo. El banco se describe como el primero de la región en cubrir ambos esquemas, pero no ha revelado un calendario para todos los clientes, el alcance de comercios ni objetivos de adopción."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "同期上线的代理商务控制中心集成在 ENBD X 内，持卡人可查看绑定到银行卡的 AI 代理、设置每月与单笔消费上限、限制单个代理可完成的交易次数，并可暂停、移除或重新启用代理。该机制把 agent 发起的支付纳入客户预先设定的权限管理。",
+        "en": "An Agentic Control Centre launched alongside passkeys sits inside ENBD X, where cardholders can see AI agents linked to their cards, set monthly and per-transaction spending limits, cap the number of transactions one agent may complete, and pause, remove or reactivate agents. The mechanism brings agent-initiated payments under pre-set customer permissions.",
+        "es": "Un Centro de Control Agéntico lanzado junto con las claves se integra en ENBD X, donde los titulares ven los agentes de IA vinculados, fijan límites mensuales y por operación, topan el número de transacciones por agente y pueden pausar, eliminar o reactivar agentes. El mecanismo somete los pagos iniciados por agentes a permisos previos del cliente."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "阿联酋国民银行曾参与 Visa 于 2026 年 5 月在当地启动的 Agentic Ready 测试计划，与阿布扎比商业银行等九家机构一同验证 AI 代理发起的交易；2025 年 12 月，Visa 与 Aldar 已完成一笔使用该行 Darna Visa 信用卡的语音代理支付。",
+        "en": "Emirates NBD was among nine UAE institutions, including Abu Dhabi Commercial Bank, that joined Visa local Agentic Ready programme in May 2026 to validate agent-initiated transactions in a controlled setting. In December 2025 Visa and Aldar completed a voice-enabled agent payment using an Emirates NBD Darna Visa credit card.",
+        "es": "Emirates NBD estuvo entre nueve instituciones de Emiratos, junto a Abu Dhabi Commercial Bank, que se unieron al programa local Agentic Ready de Visa en mayo de 2026. En diciembre de 2025 Visa y Aldar completaron un pago por agente por voz con una tarjeta de crédito Darna Visa de Emirates NBD."
+      }
+    }
+  ],
+  "whyItMatters": {
+    "zh": "支付通行密钥把令牌化从后台保护手段推到前台的身份验证环节，直接影响发卡行的在线支付产品：Visa 与万事达卡同时支持，意味着商户的结账页需要适配两套通行密钥流程，认证服务商也要处理令牌与设备生物识别的绑定关系。对卡组织而言，谁先让通行密钥覆盖两大网络，谁就更可能成为区域商户接入的默认参照。代理消费限额虽是应用内功能，却把 AI 发起支付的控制权放在发卡侧而非商户侧，处理商与风控供应商需要据此调整交易授权规则。",
+    "en": "Payment passkeys move tokenization from a background safeguard to the front line of authentication, directly reshaping issuers online payment products. Supporting both Visa and Mastercard means merchant checkout pages must handle two passkey flows and authentication vendors must manage token-to-device binding. For the schemes, covering both networks makes an issuer a likely default reference for regional merchant integration. Agent spending limits, though an app feature, place control of AI-initiated payments on the issuer side rather than the merchant side, requiring processors and risk vendors to adjust authorization rules.",
+    "es": "Las claves de pago llevan la tokenización del respaldo a la autenticación frontal, reconfigurando los productos de pago en línea de los emisores. Cubrir Visa y Mastercard obliga a las páginas de pago a adaptar dos flujos y a los proveedores a gestionar el vínculo entre token y biometría. Los límites de gasto para agentes sitúan el control en el emisor, no en el comercio, lo que exige ajustar las reglas de autorización."
+  },
+  "confidence": 0.58,
+  "ai": {
+    "model": "claude-opus-6",
+    "promptVersion": "2026-12-15-banking"
+  }
+}
