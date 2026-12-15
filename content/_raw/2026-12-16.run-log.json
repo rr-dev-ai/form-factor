@@ -1,0 +1,136 @@
+{
+  "fetchedFor": "2026-12-16",
+  "startedAt": "2026-12-16T01:50:55+08:00",
+  "finishedAt": "2026-12-16T01:59:31+08:00",
+  "gate": {
+    "indexFile": "content/_raw/2026-12-16.index.json",
+    "indexExists": true,
+    "fetchedFor": "2026-12-16",
+    "items": 259,
+    "checkedAt": "2026-12-16T01:50:49+08:00",
+    "passed": true
+  },
+  "matrix": {
+    "command": "node scripts/build-matrix.mjs 2026-12-16",
+    "counted": 0,
+    "excluded": { "published": 0, "outOfWindow": 58, "noDate": 22, "lowConfidence": 179 },
+    "gaps": ["apac", "cis", "mena", "europe", "north-america", "latam", "africa"],
+    "cellGaps": [],
+    "industryGaps": ["banking", "telecom", "identity"]
+  },
+  "phases": [
+    {
+      "phase": "R0-gnews",
+      "queryCount": 1,
+      "queries": ["node scripts/fetch-gnews.mjs 2026-12-16"],
+      "result": "13 条线索（kept 13 / parsed 73 / pruned 16），多为固网并购、旅游 SIM、印度 SIM 绑定表态；印度 SIM 绑定经原文核对为应用账号绑定规则、非载体形态或网络鉴权机制，按范围门不收。",
+      "at": "2026-12-16T01:51:42+08:00"
+    },
+    {
+      "phase": "R0-telco-watchlist",
+      "queryCount": 5,
+      "queries": [
+        "telecom operator acquisition regulatory approval December 2026 \"15 December 2026\" mobile SIM",
+        "实体 SIM 卡 采购 招标 中标 供货 2026年12月 运营商",
+        "eSIM RSP platform commercial launch \"December 2026\" profile download",
+        "recycled paper based SIM card carrier mass replacement operator 2026 certified",
+        "SIM card supply agreement operator card manufacturer long-term contract 2026 December"
+      ],
+      "result": "命中：MTN 25 亿美元收购 Telkom（12-15，一手页反爬打不开→弃）、菲律宾 DICT SIM 采购（12-13，收）、建行江苏超级 SIM 硬钱包采购（12-10 超窗弃）、河南新业物联网卡采购（标的为物联网卡+流量平台、非实体 SIM 分发，弃）、IDEMIA APOCa 纸基 SIM（12-01 超窗弃）、Fastweb+Vodafone Rossmobile eSIM（渠道/AI 套餐，弃）。",
+      "at": "2026-12-16T01:52:44+08:00"
+    },
+    {
+      "phase": "R1-gap-driven",
+      "queryCount": 6,
+      "queries": [
+        "社保卡 制卡 个人化 中标 采购 2026年12月 公安 身份证",
+        "digital ID card passport issuance contract award \"December 2026\" biometric Europe",
+        "tarjeta emisión personalización golpe Banco contrato \"diciembre 2026\" pagos",
+        "bank card issuance processing contract launch \"December 2026\" issuer Middle East Mastercard Visa"
+      ],
+      "basedOn": "七区全空，逐区用『区域+链路环节产品词』；中文采购词延续历史高效入口。",
+      "result": "命中：江西社保卡个人化中标（12-15，收）、Secunet 塞浦路斯 EES（12-11 超窗弃）、利比里亚 OeSD 5200 万批准（12-10 超窗弃）、挪威签证中心（转 R4 直读收录）、拉美卡组全为营销/规则调整、Rakbank Jaywan-Mastercard 共标卡（12-09 超窗弃）、OMPAY Makasib Visa（12-13 但已 12-14 发布，去重弃）。",
+      "at": "2026-12-16T01:53:13+08:00"
+    },
+    {
+      "phase": "R2-institution-driven",
+      "queryCount": 2,
+      "queries": [
+        "Velera OR CorServ OR Fiserv OR Enfuce card issuance processing launch credit union December 2026",
+        "idtechwire 首页归档直读"
+      ],
+      "basedOn": "R1 拉美发卡处理商长尾无果，改查 CorServ/Velera/Marqeta/Fiserv/Enfuce 一手项目稿。",
+      "result": "处理商组全为统计页/账户开立/Pay by Bank，无凭证形态事件；idtechwire 归档给出 DHS 生物设备合同（12-11 超窗）、Mashreq 人脸开户（KYC 流程、范围门不过）、挪威签证中心（收）。",
+      "at": "2026-12-16T01:53:56+08:00"
+    },
+    {
+      "phase": "R3-official-tenders",
+      "queryCount": 3,
+      "queries": [
+        "adjudicación licitación tarjetas identificación personalización \"diciembre 2026\" gobierno",
+        "مناقصة بطاقة هوية وطنية إصدار 2026 ديسمبر مناقصة عامة",
+        "ccgp.gov.cn 二代身份证原材料 单一来源公示（承上条中文命中）"
+      ],
+      "basedOn": "R1 中文社保卡标命中，沿用中文采购词；西语/阿语采购术语按历史规律顺带撞新闻室稿。",
+      "result": "命中：安徽公安厅二代证原材料 1.3 亿（公示期覆盖当日，收）、刚果(金)×Margins 15 年国民 ID（合同 6 月签、12 月重启为旧事件回顾，弃）、南非 8 家银行发 Smart ID（3–11 月旧节点汇总，弃）、利比里亚 OeSD（重复命中、超窗弃）。",
+      "at": "2026-12-16T01:54:15+08:00"
+    },
+    {
+      "phase": "R4-vertical-media",
+      "queryCount": 1,
+      "queries": ["biometricupdate /202612 归档直读", "paymentsindustryintelligence 首页直读"],
+      "basedOn": "R1/R3 identity 缺口多在此类归档命中，直读归档页而非域名限定搜索。",
+      "result": "命中：美国驾照聚碳酸酯 40% 州（原文 URL 已在今日 index 且 12-05 已发，去重弃）、巴西 CIN AI 质检（生产工艺改进非形态变化、且已发，弃）、欧盟数字欧元协议（12-10 超窗、立法框架，弃）、ComplyCube/Sumsub mDL 核验（12-10 超窗弃）。",
+      "at": "2026-12-16T01:54:36+08:00"
+    },
+    {
+      "phase": "R5-emerging-terms",
+      "queryCount": 2,
+      "queries": [
+        "SGP.32 eSIM iSIM eIM launch commercial December 2026 GSMA certification",
+        "mDL issuance softPOS certification launch \"December 2026\" contactless"
+      ],
+      "basedOn": "telecom 七区全空，改走 SGP.32/iSIM 等新兴术语绕开旅游 eSIM 污染。",
+      "result": "SGP.32 全为供应商产品页/综述（Semtech 11 月已发、HKCARD 无日期），mDL/softPOS 命中意大利 IT-Wallet 12-04 全民开放（超窗弃）、Akua×MineSec 11 月已发、Sumsub mDL 12-10 超窗。telecom 仍零硬命中。",
+      "at": "2026-12-16T01:55:01+08:00"
+    },
+    {
+      "phase": "R6-regional-retry",
+      "queryCount": 2,
+      "queries": [
+        "Узбекистан Казахстан SIM карта eSIM запуск сертификат \"15 декабря 2026\"",
+        "\"15 de diciembre de 2026\" tarjeta SIM eSIM licitación operador personalización"
+      ],
+      "basedOn": "前五轮 cis/latam telecom 无果，换俄语与西语、日期锚定重试。",
+      "result": "两组均被 sunsy/99esim/triposim/esimguide/esimforu/slashtel 等旅游站占满，与历史观察一致；cis、latam telecom 仍无窗内合格候选。",
+      "at": "2026-12-16T01:55:17+08:00"
+    },
+    {
+      "phase": "deep-dive",
+      "queryCount": 4,
+      "queries": [
+        "WebFetch tenderpipe 菲律宾 DICT SIM 采购原文",
+        "WebFetch 新浪财经 江西社保卡中标原文",
+        "WebFetch ccgp 安徽二代证原材料原文",
+        "WebFetch mass.gov 马萨诸塞驾照 /omanvistas OMPAY / wisevoter 南非 8 银行 / bankable 刚果 Margins / capmad MTN 原文"
+      ],
+      "basedOn": "对 R0–R6 命中候选逐条打开原文核对标题、发布日期、事件时间、数字与涉及方。",
+      "result": "马萨诸塞驾照经 mass.gov 原文确认 12-05 已发布且 URL 在今日 index，剔除；OMPAY 12-14 已发，剔除；MTN/Telkom 一手页反爬，剔除；刚果/南非/利比里亚均为旧事件回顾，剔除。",
+      "at": "2026-12-16T01:59:31+08:00"
+    }
+  ],
+  "summary": {
+    "totalQueries": 27,
+    "archiveDirectReads": 3,
+    "originalWebFetchVerifications": 12,
+    "supplementItems": 4,
+    "itemsByCell": ["apac/telecom", "apac/banking", "apac/identity", "europe/identity"],
+    "droppedNotable": [
+      "马萨诸塞州聚碳酸酯驾照（12-05 已发 + 今日 index 已标注）",
+      "OMPAY Makasib Visa（12-14 已发）",
+      "IDEMIA APOCa 纸基 SIM（12-01 超窗）",
+      "MTN 25 亿美元收购 Telkom（一手打不开）",
+      "Secunet 塞浦路斯 EES / 利比里亚 OeSD / 欧盟数字欧元（事件日超窗）"
+    ]
+  }
+}

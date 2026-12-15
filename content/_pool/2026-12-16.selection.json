@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-15T20:20:24.324Z",
+  "selected": [
+    {
+      "industry": "banking",
+      "slug": "desheng-ccb-jiangxi-social-security-card-personalisation-award",
+      "score": 0.62,
+      "reason": "manual",
+      "region": "apac",
+      "sourceDate": "2026-12-15"
+    },
+    {
+      "industry": "identity",
+      "slug": "tianjin-id-card-film-printer-award",
+      "score": 0.6,
+      "reason": "manual",
+      "region": "apac",
+      "sourceDate": "2026-12-15"
+    }
+  ],
+  "alternates": [],
+  "expired": [],
+  "gaps": [
+    {
+      "region": "cis",
+      "note": "池内 0 条；supplement/index/gnews/三语搜索无过两道门候选"
+    },
+    {
+      "region": "mena",
+      "note": "池内 0 条；supplement/index/gnews/三语搜索无过两道门候选"
+    },
+    {
+      "region": "europe",
+      "note": "池内 0 条；挪威招标仍是意向征集未授标、且属受理中心运营外包范围门临界；其余命中为政策表态/趋势综述"
+    },
+    {
+      "region": "north-america",
+      "note": "池内 0 条；US 国务院护照试点 11-16 生效超窗；polycarbonate 驾照为趋势盘点"
+    },
+    {
+      "region": "latam",
+      "note": "池内 0 条；gnews 命中为 Starlink D2D 频谱授权、运营商并购融资表态，非凭证链路"
+    },
+    {
+      "region": "africa",
+      "note": "池内 0 条；DRC 身份证 PPP 为 6 月签约/12-05 披露、超窗；UNECA 融资表态、肯尼亚泄露均不收"
+    }
+  ],
+  "unaccounted": [],
+  "conflicts": [
+    {
+      "kind": "undated",
+      "detail": "banking/rabbit-wallet-visa-emv-prepaid-card 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true,
+      "resolution": "正文三语一致写明 12 月 10 日发布、12 月 15 日开售，事件日 12-10 早于 72h 窗下界约 12-13 04:20，超窗，不调入。昨日终审已同判。"
+    },
+    {
+      "kind": "undated",
+      "detail": "identity/norway-visa-centres-biometrics-tender 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true,
+      "resolution": "supplement 给 12-14T08:00+01:00 在窗，但仍是意向征集、1-22 才截标未授标，标的为签证受理中心运营外包、生物识别采集仅能力要求，范围门临界动作门不过；且 region=global 不增覆盖。不调入。"
+    },
+    {
+      "kind": "undated",
+      "detail": "identity/us-state-dept-online-passport-biometric-pilot 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true,
+      "resolution": "试点 11-16 生效，事件日远超 72h 窗；远程人脸+活体替代到场属政务流程数字化、签发侧载体无变化，动作门不过。不调入。"
+    },
+    {
+      "kind": "manual-gap-fill",
+      "detail": "gaps 补稿：banking/desheng-ccb-jiangxi 与 identity/tianjin-id-card-film-printer-award 均 12-15 公告、授标四要素可核、回查一手源后补写为草稿并 check-draft 通过，以 manual 入选。其余 5 区经四路检索无过门候选，不降判据，留空。",
+      "resolved": true
+    },
+    {
+      "kind": "political-expression",
+      "detail": "政治门禁：selection selected 2 条与当日三池三语可读字段（含 rejected.reason）扫描台湾/国家化表述 0 命中，正则经阳性对照验证（台湾/Taiwan/Taiwán/taiwanés 命中、中国台湾/Taiwan, China 不误伤）。改写 0、剔除 0。",
+      "resolved": true
+    }
+  ]
+}

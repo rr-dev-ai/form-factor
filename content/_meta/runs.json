@@ -1,5 +1,236 @@
 [
   {
+    "date": "2026-12-16",
+    "startedAt": "2026-12-16T02:34:47+08:00",
+    "durationMs": 6542349,
+    "fetched": 259,
+    "afterDedup": 29,
+    "passed": 2,
+    "published": 2,
+    "industries": {
+      "banking": {
+        "fetched": 118,
+        "afterDedup": 1,
+        "passed": 1,
+        "published": 1
+      },
+      "telecom": {
+        "fetched": 204,
+        "afterDedup": 8,
+        "passed": 0,
+        "published": 0
+      },
+      "identity": {
+        "fetched": 62,
+        "afterDedup": 20,
+        "passed": 1,
+        "published": 1
+      }
+    },
+    "regions": [
+      "apac"
+    ],
+    "missing": [
+      "cis",
+      "mena",
+      "europe",
+      "north-america",
+      "latam",
+      "africa"
+    ],
+    "candidates": 2,
+    "pooled": 0,
+    "fallback": false,
+    "conflicts": [
+      {
+        "kind": "undated",
+        "detail": "banking/rabbit-wallet-visa-emv-prepaid-card 的 sources 缺 publishedAt，无法判定时效",
+        "resolved": true,
+        "resolution": "正文三语一致写明 12 月 10 日发布、12 月 15 日开售，事件日 12-10 早于 72h 窗下界约 12-13 04:20，超窗，不调入。昨日终审已同判。"
+      },
+      {
+        "kind": "undated",
+        "detail": "identity/norway-visa-centres-biometrics-tender 的 sources 缺 publishedAt，无法判定时效",
+        "resolved": true,
+        "resolution": "supplement 给 12-14T08:00+01:00 在窗，但仍是意向征集、1-22 才截标未授标，标的为签证受理中心运营外包、生物识别采集仅能力要求，范围门临界动作门不过；且 region=global 不增覆盖。不调入。"
+      },
+      {
+        "kind": "undated",
+        "detail": "identity/us-state-dept-online-passport-biometric-pilot 的 sources 缺 publishedAt，无法判定时效",
+        "resolved": true,
+        "resolution": "试点 11-16 生效，事件日远超 72h 窗；远程人脸+活体替代到场属政务流程数字化、签发侧载体无变化，动作门不过。不调入。"
+      },
+      {
+        "kind": "manual-gap-fill",
+        "detail": "gaps 补稿：banking/desheng-ccb-jiangxi 与 identity/tianjin-id-card-film-printer-award 均 12-15 公告、授标四要素可核、回查一手源后补写为草稿并 check-draft 通过，以 manual 入选。其余 5 区经四路检索无过门候选，不降判据，留空。",
+        "resolved": true
+      },
+      {
+        "kind": "political-expression",
+        "detail": "政治门禁：selection selected 2 条与当日三池三语可读字段（含 rejected.reason）扫描台湾/国家化表述 0 命中，正则经阳性对照验证（台湾/Taiwan/Taiwán/taiwanés 命中、中国台湾/Taiwan, China 不误伤）。改写 0、剔除 0。",
+        "resolved": true
+      }
+    ],
+    "supplement": {
+      "triggered": true,
+      "items": 4,
+      "sources": [
+        "apac",
+        "cis",
+        "mena",
+        "europe",
+        "north-america",
+        "latam",
+        "africa"
+      ]
+    },
+    "rejected": [
+      {
+        "title": "德生科技中标建行江西省分行社保卡个人化项目，591.56 万元、服务期三年",
+        "reason": "编辑因 raw fetchedAt 过期写空池未收录；终审核实为独立授标事件（采购方建行江西分行、承接方德生科技、金额 591.56 万、服务期三年），与已发的河南制卡设备、广州发行、清远个人化、湖南招标均为不同采购项目，非重复。已回查一手源（新浪财经 12-15 10:46）补写为草稿并 manual 入选。",
+        "industry": "banking"
+      },
+      {
+        "title": "菲律宾 DICT Bayanihan SIM 采购含六个月流量的实体 SIM，PHP 198 万、12-17 截标",
+        "reason": "主 raw 过期（fetchedAt=2026-12-15T12:13Z=北京 12-15 20:13，早于今天零点，catchUp=true）按取材规则停用候选池；本条来自今日唯一 telecom 补位。WebFetch 核原文为 RFQ 询价阶段（参考号 203226、DICT Region V、预算 PHP 198 万、Albay、12-17 截标），未授标、无卡型与卡量、无中标方，url 为 TenderPipe 聚合页；gateNote 明写可能被终审刷掉，按默认按刷处理。且 12-15 telecom 池已因同类原因拦过同一招标。",
+        "industry": "telecom"
+      },
+      {
+        "title": "河南新业供应链物联网卡采购成交，中国移动洛阳分公司 983 万元中标",
+        "reason": "WebFetch 核原文：成交公告 12-14 发布、预算 1000 万、成交 983 万、供应商中国移动洛阳分公司，金额与时间可核。但标的是『物联网专用卡及配套流量管理平台服务』整体打包（含流量池、API 对接、后台监控、告警运维），采购人为民营供应链公司自用，不是运营商向用户的实体 SIM 集采分发环节；按范围门『主标的是流量/网络服务、卡为配套交付』拦。主 raw 过期亦按流程不纳入。",
+        "industry": "telecom"
+      },
+      {
+        "title": "SEPCO 为 AMI 电表与 APMS 采购数据 M2M SIM 的供应商资格预审",
+        "reason": "发布于 12-10，早于 72 小时窗起点，时效门不过；且性质是 Open Framework 资格预审（12-25 截标、2027-01-29 拟签），非授标、无承接方与数量；12-08 telecom 池已记同一 FFW11364 项目。",
+        "industry": "telecom"
+      },
+      {
+        "title": "丹东边境管理支队 132 部设备流量服务采购（二次）成交，中国移动丹东分公司 5.544 万元中标",
+        "reason": "成交公告 12-14 发布，窗内。但标的是『132 部设备的流量服务』，电话卡仅为服务的载体体现并含一年基础网络服务费，主标的是流量/网络服务而非实体 SIM 集采本体，范围门不过；12-15 池已拦同一项目。",
+        "industry": "telecom"
+      },
+      {
+        "title": "POND IoT 宣布支持 GSMA SGP.32，可远程下发与切换运营商 profile",
+        "reason": "WebFetch 核原文发布日 12-15、窗内。内容为厂商在既有多渠道产品上『增加 SGP.32 支持』的声明，IPA 置于 eSIM、经 eIM 远程切换 profile，但无新版本号、无具名客户或订单、无首发市场与终端型号，与已拦的 Semtech / Aeris / HKCARD / Soracom 同类，按动作门『无具体物、非首次或变化』拦。",
+        "industry": "telecom"
+      },
+      {
+        "title": "IoT eSIM SGP.32: What Manufacturers Need to Know（Blue Asia Labs）",
+        "reason": "检测认证机构的 SGP.32 科普兼营销稿，无版本号、产品名、客户或订单，动作门不过；TCA『平台数五倍』是行业统计，非可核具体物。",
+        "industry": "telecom"
+      },
+      {
+        "title": "IoT eSIM SGP.32: Latest Developments and Certification Trends in 2026（Blue Asia Labs）",
+        "reason": "综述稿，复述 SGP.32 v1.3（5-22）、Soracom 7 月商用等旧事件，无窗口内新发布或合约，时效门与动作门均不过。",
+        "industry": "telecom"
+      },
+      {
+        "title": "年度展望：当物联网连接越来越不值钱，2027 应该关注什么（物联网智库）",
+        "reason": "年度展望综述，回顾 Soracom、泰雷兹、Onomondo、Aeris、Semtech 等已发事件并给 2027 预测，非新事件；Semtech SGP.32 已判 duplicate-of-2026-11-10-telecom-04。",
+        "industry": "telecom"
+      },
+      {
+        "title": "安徽省公安厅制证中心 2027 年二代身份证原材料单一来源采购，卡体与个人化膜各一千万张",
+        "reason": "跨天重复：duplicate-of-2026-12-12-identity-01（同一 ccgp 公告 t20261210_27851746 已发布）；事件日 12-10 亦超 72 小时窗；gateNote 自标可能被终审刷掉，默认按刷处理。当日 raw 批次过期止损，不收录。",
+        "industry": "identity"
+      },
+      {
+        "title": "挪威外交部招标海外签证中心网络，要求生物识别采集经验，两份合同约 2.93 亿克朗",
+        "reason": "今日 supplement 身份候选，但同一事件已作为未采用草稿存于 content/_pool/2026-12-15-identity.json（挪威招标 D1）；当日 raw 批次过期触发止损空池，未复用。动作门上仍是意向征集/招标阶段、1-22 截标未授标；标的是签证受理中心运营外包，生物识别采集只是能力要求，非证件卡体、签发设备或核验终端本身，范围门临界。gateNote 自标可能被终审刷掉，默认按刷处理。",
+        "industry": "identity"
+      },
+      {
+        "title": "美国国务院试点线上申领护照，用远程人脸核验替代到场",
+        "reason": "前一日 content/_pool/2026-12-15-identity.json 未采用草稿（美国国务院护照试点 D2），试点 11-16 生效，事件日超 72 小时窗；远程人脸+活体替代到场政务流程数字化，签发侧载体无变化。当日 raw 批次过期触发止损空池，未复用。",
+        "industry": "identity"
+      },
+      {
+        "title": "UNECA calls for new financing model to reduce Africa’s DPI reliance on donors",
+        "reason": "融资模式表态，无护照/身份证/mDL 载体、签发设备或核验终端的可核具体物，动作门不过；当日 raw 批次过期止损。",
+        "industry": "identity"
+      },
+      {
+        "title": "Polycarbonate gains ground in US driver’s licenses as states tighten fraud defenses",
+        "reason": "聚碳酸酯在美国驾照卡体的行业趋势综述，无具名签发机构+规模+供应商三项可核，不是已在真实业务中替换的具名事件，规模商用与替换门不过；当日 raw 批次过期止损。",
+        "industry": "identity"
+      },
+      {
+        "title": "Brazil adds AI-powered ID card quality checks as issuance nears 70M",
+        "reason": "累计发证量 70M 盘点 + AI 质检，属服务量累计盘点，非载体形态变更（本行业明确拦巴西 mDL 渗透率一类盘点稿）；当日 raw 批次过期止损。",
+        "industry": "identity"
+      },
+      {
+        "title": "Albania’s use of facial recognition at protests puts Smart City plans under scrutiny",
+        "reason": "抗议现场人脸监控属执法/智能城市争议，不在护照/身份证/mDL 三类凭证载体与核验链路内，范围门不收；当日 raw 批次过期止损。",
+        "industry": "identity"
+      },
+      {
+        "title": "EU biometric border checks face mounting criticism from ferry operators",
+        "reason": "渡轮运营商对边检生物识别的批评意见，无新规范版本、认证或授标等可核具体物，动作门不过；当日 raw 批次过期止损。",
+        "industry": "identity"
+      },
+      {
+        "title": "Microsoft wants cloud providers to know their AI customers the way banks do",
+        "reason": "AI 治理与云客户核验表态，非三类凭证载体链路，范围门不收；当日 raw 批次过期止损。",
+        "industry": "identity"
+      },
+      {
+        "title": "InteliATE combines passport checks and facial searches for border risk assessment",
+        "reason": "边境风险评估工具，无版本号、产品名、参数、客户名等可核具体物，动作门不过；当日 raw 批次过期止损。",
+        "industry": "identity"
+      },
+      {
+        "title": "UK to evaluate ‘identity repair solution’ in fight against rising identity theft and fraud",
+        "reason": "“将评估”的计划表态，无采购、授标或落地市场，动作门不过；当日 raw 批次过期止损。",
+        "industry": "identity"
+      },
+      {
+        "title": "EU agrees on digital business wallet framework to streamline cross-border commerce",
+        "reason": "法人/商业数字钱包，非护照、身份证、mDL 三类自然人凭证，范围门不收；当日 raw 批次过期止损。",
+        "industry": "identity"
+      },
+      {
+        "title": "NIST somete a consulta la versión 2.0 de su marco voluntario para riesgos de IA",
+        "reason": "AI 风险管理框架征求意见，属 AI 治理，非身份凭证规范，范围门不收；事件日 12-10 超窗；当日 raw 批次过期止损。",
+        "industry": "identity"
+      },
+      {
+        "title": "Top ICT tenders: GPW prepares for biometric e-passports",
+        "reason": "招标准备/市场综述，无采购方+标的类型或规模+承接方可核，动作门不过；当日 raw 批次过期止损。",
+        "industry": "identity"
+      },
+      {
+        "title": "Information Regulator, Stats SA sign five-year data-sharing MOU",
+        "reason": "机构间数据共享 MOU，非三类凭证载体或核验终端，范围门不收；当日 raw 批次过期止损。",
+        "industry": "identity"
+      },
+      {
+        "title": "Судебные приставы получат реестр",
+        "reason": "司法执行登记册，非护照/身份证/mDL 载体链路，范围门不收；当日 raw 批次过期止损。",
+        "industry": "identity"
+      },
+      {
+        "title": "APN urges African leaders to accelerate free movement, adoption of African passport",
+        "reason": "非洲护照推广呼吁表态，无具体物与首落地市场，动作门不过；当日 raw 批次过期止损。",
+        "industry": "identity"
+      },
+      {
+        "title": "Kenya Airways Investigates Cyber Incident After Ransomware Group Claims 244GB Data Theft",
+        "reason": "勒索攻击数据泄露事件，范围门明确不收；当日 raw 批次过期止损。",
+        "industry": "identity"
+      },
+      {
+        "title": "KNEC Opens Digital Certificate Portal for KCPE and KCSE Records, Charges KSh 1,500",
+        "reason": "数字证书为考试成绩记录，非护照/身份证/mDL 三类凭证，范围门不收；当日 raw 批次过期止损。",
+        "industry": "identity"
+      }
+    ],
+    "failedSources": [],
+    "costUsd": 0,
+    "migrated": false
+  },
+  {
     "date": "2026-12-15",
     "startedAt": "2026-12-15T02:34:00+08:00",
     "durationMs": 6557055,
