@@ -1,5 +1,430 @@
 [
   {
+    "date": "2026-12-17",
+    "startedAt": "2026-12-17T02:32:25.570+08:00",
+    "durationMs": 4135345,
+    "fetched": 0,
+    "afterDedup": 100,
+    "passed": 5,
+    "published": 5,
+    "industries": {
+      "banking": {
+        "fetched": 0,
+        "afterDedup": 0,
+        "passed": 0,
+        "published": 0
+      },
+      "telecom": {
+        "fetched": 0,
+        "afterDedup": 17,
+        "passed": 0,
+        "published": 0
+      },
+      "identity": {
+        "fetched": 0,
+        "afterDedup": 83,
+        "passed": 5,
+        "published": 5
+      }
+    },
+    "regions": [
+      "apac",
+      "europe",
+      "africa"
+    ],
+    "missing": [
+      "cis",
+      "mena",
+      "north-america",
+      "latam"
+    ],
+    "candidates": 5,
+    "pooled": 0,
+    "fallback": false,
+    "conflicts": [
+      {
+        "kind": "undated",
+        "detail": "identity/kenya-jkia-biometric-e-gates-2026 的 sources 缺 publishedAt，无法判定时效",
+        "resolved": true
+      },
+      {
+        "kind": "undated",
+        "detail": "identity/germany-digital-drivers-license-i-kfz 的 sources 缺 publishedAt，无法判定时效",
+        "resolved": true
+      },
+      {
+        "kind": "undated",
+        "detail": "identity/south-africa-gpw-emrtd-production-tender 的 sources 缺 publishedAt，无法判定时效",
+        "resolved": true
+      },
+      {
+        "kind": "undated",
+        "detail": "identity/mps-first-research-institute-card-body-awards 的 sources 缺 publishedAt，无法判定时效",
+        "resolved": true
+      },
+      {
+        "kind": "undated",
+        "detail": "identity/yulin-id-card-making-device-award 的 sources 缺 publishedAt，无法判定时效",
+        "resolved": true
+      },
+      {
+        "kind": "undated",
+        "detail": "banking/rabbit-wallet-visa-emv-prepaid-card 的 sources 缺 publishedAt，无法判定时效",
+        "resolved": true
+      },
+      {
+        "kind": "undated",
+        "detail": "identity/norway-visa-centres-biometrics-tender 的 sources 缺 publishedAt，无法判定时效",
+        "resolved": true
+      },
+      {
+        "kind": "undated",
+        "detail": "identity/us-state-dept-online-passport-biometric-pilot 的 sources 缺 publishedAt，无法判定时效",
+        "resolved": true
+      }
+    ],
+    "supplement": {
+      "triggered": false,
+      "items": 0,
+      "sources": []
+    },
+    "rejected": [
+      {
+        "title": "MTN 拟 24–25 亿美元收购 Telkom SA，12-15 进入尽调",
+        "reason": "供终审复核：金额与 2500 万移动用户规模两项可核、标的为运营商，但仅尽调阶段的潜在报价、非约束性、无监管批准或交割节点，控制权未易手，且与 11 月已拦的同一收购交易延续；叠加主 raw 未落盘按第 1 步写空池，未纳入 drafts。",
+        "industry": "telecom"
+      },
+      {
+        "title": "etisalat 8,500 万美元收购伊拉克 iQ Group 25% 股权",
+        "reason": "并购门不过：现仅购 25% 少数股权、原股东保留 75%，控制权要到 2028 年行使期权后才可能易手，属不改变控制权的少数股权投资；标的是连接与数据服务运营商，金额规模虽可核仍不收。",
+        "industry": "telecom"
+      },
+      {
+        "title": "POND IoT 宣布支持 GSMA SGP.32",
+        "reason": "与 12-16 已拦同事件；既有产品增加支持，无版本号、产品名、客户或订单，动作门不过。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Telenor IoT 设备连接数突破 3000 万",
+        "reason": "服务量里程碑盘点，支持 SGP.32 仅为表态，非载体或机制变化，动作门不过。",
+        "industry": "telecom"
+      },
+      {
+        "title": "华芯兆业工业 4G 无线路由器集成 eUICC SGP.32",
+        "reason": "B2B 产品广告页，无采购方、客户、订单或量产参数，范围门与动作门均不过。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Global eSIM Market 市场预测报告（2027–2034）",
+        "reason": "市场规模预测报告，非形态或机制变化事件，动作门不过。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Kigen 谈 IoT 连接采购与 SGP.32（播客）",
+        "reason": "访谈观点稿，无新发布、合同或参数，动作门不过。",
+        "industry": "telecom"
+      },
+      {
+        "title": "菲律宾 DICT Tuguegarao 采购带 150GB 流量的 SIM 卡",
+        "reason": "与 12-15/12-16 已记同一 RFQ 招标；聚合招标页，无卡型、卡量或中标方，且主 raw 未落盘，未纳入。",
+        "industry": "telecom"
+      },
+      {
+        "title": "郑州管城回族区法院移动办公办案流量服务成交",
+        "reason": "主标的是 36 个月流量套餐服务，SIM/上网卡为配套交付，非实体 SIM 卡集采本体，范围门不过。",
+        "industry": "telecom"
+      },
+      {
+        "title": "人保财险揭阳分公司理赔人员工作手机套餐采购",
+        "reason": "主标的是手机通信资费套餐，非实体 SIM 卡集采或载体分发，范围门不过。",
+        "industry": "telecom"
+      },
+      {
+        "title": "福州数字城管信息采集智网通信服务成交",
+        "reason": "9 元/月/卡的通信服务采购，主标的是通信服务，SIM 非采购本体，范围门不过。",
+        "industry": "telecom"
+      },
+      {
+        "title": "eSIM 开通全流程指南 2026 版（三大运营商办理对比）",
+        "reason": "办理指南与导购科普稿，非新事件，动作门不过；三处换源合并记一条。",
+        "industry": "telecom"
+      },
+      {
+        "title": "eSIM Guide 中国旅行 eSIM 比价页",
+        "reason": "旅行 eSIM 比价页，属渠道与资费，范围门不过。",
+        "industry": "telecom"
+      },
+      {
+        "title": "eSIM For U 中国旅行 eSIM 零售页",
+        "reason": "旅行 eSIM 零售，属渠道与资费，范围门不过。",
+        "industry": "telecom"
+      },
+      {
+        "title": "PTCL 董事会批准吸收合并 Telenor LDI",
+        "reason": "标的是国际长途与长途批发（LDI）业务，非凭证载体或 RSP 环节，范围门不过；且属 2023 年已交割收购的后续整合。",
+        "industry": "telecom"
+      },
+      {
+        "title": "PTCL 吸收 Telenor LDI 换源稿",
+        "reason": "与上一行同事件换源重复，标的长途批发业务不落链路，范围门不过。",
+        "industry": "telecom"
+      },
+      {
+        "title": "StarHub 收购 M1 意图访谈：结束价格战、建国家冠军",
+        "reason": "duplicate-of-2026-11-25-telecom-01：同一 StarHub×M1 合并案的 CEO 表态换源稿，非新事件。",
+        "industry": "telecom"
+      },
+      {
+        "title": "ECOWAS leaders confirm biometric ID for regional travel from January 2027",
+        "reason": "duplicate-of-2026-11-13-identity-06 同一 ENBIC 西非12国互认决定，本次为12-13峰会公报重申 Freetown 宣言，无新载体/厂商/数量",
+        "industry": "identity"
+      },
+      {
+        "title": "安徽省公安厅制证中心 2027 年二代身份证原材料单一来源采购，卡体与个人化膜各一千万张",
+        "reason": "duplicate-of-2026-12-12-identity-01 同一公示 URL 与同一标的（1.3亿元卡体与个人化膜），supplement 换源重复",
+        "industry": "identity"
+      },
+      {
+        "title": "天津市公安局身份证制作中心设备购置，富士胶片身份证膜专用打印机161.6万元中标",
+        "reason": "duplicate-of-2026-12-16-identity-01 同一中标公告与同一标的（TGPC-2026-A-0505），换源重复",
+        "industry": "identity"
+      },
+      {
+        "title": "US turns to biometric identity verification to expand online passport applications",
+        "reason": "duplicate-of-2026-12-15-identity-06 同一美国国务院线上护照试点（12-11 宣布、Login.gov 人脸核验），12-15 池已写未采用，事件日超窗",
+        "industry": "identity"
+      },
+      {
+        "title": "Ukraine begins beta testing EU-compatible digital ID documents in Diia",
+        "reason": "duplicate-of-2026-12-15-identity-03 同一乌克兰 Diia 欧洲数字身份钱包测试，BU/feed 换源",
+        "industry": "identity"
+      },
+      {
+        "title": "IDENTOS Buys 2Keys From Interac",
+        "reason": "duplicate-of-2026-12-15-identity-01 同一 IDENTOS 收购 2Keys 交易，ID Tech 换源",
+        "industry": "identity"
+      },
+      {
+        "title": "TSA Completes Switch From Crew Barcode Cards to Facial Recognition",
+        "reason": "duplicate-of-2026-12-15-identity-02 同一 TSA 机组通道人脸切换，ID Tech 换源",
+        "industry": "identity"
+      },
+      {
+        "title": "Innovatrics Tops Single-Image Scores in NIST Morph Detection Evaluation",
+        "reason": "duplicate-of-2026-12-09-identity-03 同一 Innovatrics 认证主体，NIST morph 评测为同厂后续评测",
+        "industry": "identity"
+      },
+      {
+        "title": "Polycarbonate gains ground in US driver’s licenses as states tighten fraud defenses",
+        "reason": "duplicate-of-2026-12-05-identity-06 马萨诸塞聚碳酸酯驾照换源盘点稿，21州40%为服务量盘点非形态变更",
+        "industry": "identity"
+      },
+      {
+        "title": "Brazil adds AI-powered ID card quality checks as issuance nears 70M",
+        "reason": "duplicate 巴西 ITI AI 质检工具非九类动作、近7000万张为累计盘点，12-11 池已按同因刷",
+        "industry": "identity"
+      },
+      {
+        "title": "Interbio Technologies Awarded Contract for 4 Million ABIS Licences",
+        "reason": "动作门：2026 年第三次同类 ABIS 许可证续约，标的为后台去重软件非凭证载体/核验终端，且通篇累计盘点",
+        "industry": "identity"
+      },
+      {
+        "title": "Honey Badger Acquires Fior Data to Add 300 Million UK Identity Records",
+        "reason": "范围门：标的是身份数据经纪商的数据记录，非证件签发/个性化/核验设备厂商，且交易金额未披露",
+        "industry": "identity"
+      },
+      {
+        "title": "UIDAI orders post-quantum cryptography upgrade for Aadhaar authentication infrastructure",
+        "reason": "范围门：后台 TLS/ML-KEM 密码运维，不改变证件载体、签发设备或核验终端形态",
+        "industry": "identity"
+      },
+      {
+        "title": "JKIA Introduces 10 E-Gates to Reduce Passenger Clearance Time to 30 Seconds",
+        "reason": "换源重复：JKIA 10台闸机已由本池 identity-01 以 ID Tech+The Star 写入，本条为同一事件第三信源",
+        "industry": "identity"
+      },
+      {
+        "title": "Biometric e-gates launched at JKIA as Kenya upgrades border security",
+        "reason": "已作为 identity-01 第二信源写入，此处仅记录去重，不另立条",
+        "industry": "identity"
+      },
+      {
+        "title": "InteliATE combines passport checks and facial searches for border risk assessment",
+        "reason": "范围门：边境风险评分软件，属执法风控与网络人脸搜索，非三类凭证载体/签发/核验终端",
+        "industry": "identity"
+      },
+      {
+        "title": "EU agrees on digital business wallet framework to streamline cross-border commerce",
+        "reason": "范围门：法人身份商业钱包，非护照/身份证/mDL 三类自然人凭证",
+        "industry": "identity"
+      },
+      {
+        "title": "Albania’s use of facial recognition at protests puts Smart City plans under scrutiny",
+        "reason": "范围门：执法与人脸监控，非凭证载体或核验终端",
+        "industry": "identity"
+      },
+      {
+        "title": "EU biometric border checks face mounting criticism from ferry operators",
+        "reason": "动作门：运营商批评表态，无具体物、无形态或机制变化",
+        "industry": "identity"
+      },
+      {
+        "title": "UNECA calls for new financing model to reduce Africa’s DPI reliance on donors",
+        "reason": "范围门/动作门：融资模式表态，非凭证链路具体物",
+        "industry": "identity"
+      },
+      {
+        "title": "APN urges African leaders to accelerate free movement, adoption of African passport",
+        "reason": "动作门：呼吁表态，无具体物、无承接方与时间表",
+        "industry": "identity"
+      },
+      {
+        "title": "Microsoft wants cloud providers to know their AI customers the way banks do",
+        "reason": "范围门：AI 客户身份治理主张，非凭证载体",
+        "industry": "identity"
+      },
+      {
+        "title": "UK to evaluate ‘identity repair solution’ in fight against rising identity theft and fraud",
+        "reason": "动作门：评估阶段，无产品名、供应商与具体物",
+        "industry": "identity"
+      },
+      {
+        "title": "Armenia receives 41,000 biometric ID applications in first month",
+        "reason": "动作门：首月申请量盘点，非形态变更；HayPass 合同为旧闻",
+        "industry": "identity"
+      },
+      {
+        "title": "Turks and Caicos advances biometric border and immigration enforcement",
+        "reason": "动作门：移民法生效与既有 Vision-Box 合同进度，无新授标；国家身份卡推迟至2028",
+        "industry": "identity"
+      },
+      {
+        "title": "SASSA calls for 100 biometric fingerprint scanners for Western Cape",
+        "reason": "范围门：社保领取资格核验的指纹扫描器，非三类凭证核验终端；GPW 部分已写入 identity-03",
+        "industry": "identity"
+      },
+      {
+        "title": "Rakuten Mobile scraps one-time passwords for SIM reissuance in Japan",
+        "reason": "范围门：SIM 补发鉴权，归 telecom，本行业不收",
+        "industry": "identity"
+      },
+      {
+        "title": "SentiLink Reaches $1 Billion Valuation in $70 Million Secondary",
+        "reason": "范围门：金融风控公司估值，非凭证链路标的",
+        "industry": "identity"
+      },
+      {
+        "title": "SEALSQ Prices $150 Million Direct Offering for Post-Quantum Growth",
+        "reason": "范围门：通用安全芯片公司融资，无具体凭证载体标的",
+        "industry": "identity"
+      },
+      {
+        "title": "Precise Biometrics Launches PQC-Ready FPC AllKey Ultra for Security Keys",
+        "reason": "范围门：FIDO 安全密钥，非护照/身份证/mDL 载体或核验终端",
+        "industry": "identity"
+      },
+      {
+        "title": "SecuGen Launches Unity 20 FIDO2 Key With FBI-Certified Sensor",
+        "reason": "范围门：FIDO2 安全密钥，非三类凭证载体",
+        "industry": "identity"
+      },
+      {
+        "title": "BioCatch: U.S. Mid-Market Banks Stopped Nearly $200M in Fraud in 2026",
+        "reason": "范围门：行为生物反欺诈盘点，属银行账号风控",
+        "industry": "identity"
+      },
+      {
+        "title": "Imprivata, FIDO Alliance: 70% of UK Firms Saw Unauthorized Recovery Attempts",
+        "reason": "范围门：账号恢复调查，非凭证载体",
+        "industry": "identity"
+      },
+      {
+        "title": "Immigration Department Announces New Passport Fee (Sierra Leone)",
+        "reason": "范围门：护照资费调整，非载体形态或机制变化",
+        "industry": "identity"
+      },
+      {
+        "title": "Guide to child passports from Direcția Generală de Pașapoarte",
+        "reason": "范围门：儿童护照办理指南，非形态或机制变化",
+        "industry": "identity"
+      },
+      {
+        "title": "KNEC Opens Digital Certificate Portal for KCPE and KCSE Records",
+        "reason": "范围门：考试数字证书，非护照/身份证/mDL 三类凭证",
+        "industry": "identity"
+      },
+      {
+        "title": "Information Regulator, Stats SA sign five-year data-sharing MOU",
+        "reason": "范围门：数据共享 MOU，非凭证载体",
+        "industry": "identity"
+      },
+      {
+        "title": "Судебные приставы получат реестр",
+        "reason": "范围门：司法执行名册，非三类凭证",
+        "industry": "identity"
+      },
+      {
+        "title": "Kenya Airways Investigates Cyber Incident After Ransomware Group Claims 244GB Data Theft",
+        "reason": "范围门：数据泄露事件，明确不收",
+        "industry": "identity"
+      },
+      {
+        "title": "NIST somete a consulta la versión 2.0 de su marco voluntario para riesgos de IA",
+        "reason": "范围门：AI 治理框架，非凭证规范；且 12-10 超窗",
+        "industry": "identity"
+      },
+      {
+        "title": "挪威外交部招标海外签证受理中心网络，要求生物识别采集经验，两份合同约2.93亿克朗",
+        "reason": "范围门：签证受理中心运营外包，生物识别采集仅为能力要求非证件载体；gateNote 自述可能被终审剔除，默认按刷",
+        "industry": "identity"
+      },
+      {
+        "title": "德生科技中标建行江西省分行社保卡个人化项目，591.56万元、服务期三年",
+        "reason": "行业归属：社保卡属 banking 支付链路，非 identity 三类凭证；supplement 为 banking 条目",
+        "industry": "identity"
+      },
+      {
+        "title": "菲律宾 DICT 采购含六个月流量的实体 SIM，Bayanihan SIM 项目",
+        "reason": "行业归属：实体 SIM 采购归 telecom，本行业不收；且聚合页 URL、尚未授标",
+        "industry": "identity"
+      },
+      {
+        "title": "公安局办公耗材采购项目询价成交公告（迁西县）",
+        "reason": "范围门：A4纸/硒鼓办公耗材，非证件载体或设备",
+        "industry": "identity"
+      },
+      {
+        "title": "宁波市公安局资金分析鉴定中心设备中标",
+        "reason": "范围门：资金分析鉴定设备，非证件链路",
+        "industry": "identity"
+      },
+      {
+        "title": "采购黑白数码印刷机的结果公告（贵州省委办公厅）",
+        "reason": "范围门：通用数码印刷机，未指向证件卡体或个性化",
+        "industry": "identity"
+      },
+      {
+        "title": "塑料制品加工服务采购项目（二）废标公告",
+        "reason": "动作门：废标、流标，无中标方，不构成授标事件；已在 identity-04 正文作背景引用",
+        "industry": "identity"
+      },
+      {
+        "title": "USCIS Immigration Biometrics and Identity Services (IBIS) forecast",
+        "reason": "动作门：forecast 非授标，预计2027发标；历史同类 forecast 多次按动作门刷",
+        "industry": "identity"
+      },
+      {
+        "title": "Bureau of Engraving and Printing contracts 页面",
+        "reason": "时效门：聚合页无窗口内具体授标，最近授标为9月/8月超窗",
+        "industry": "identity"
+      }
+    ],
+    "failedSources": [],
+    "costUsd": 0,
+    "migrated": false
+  },
+  {
     "date": "2026-12-16",
     "startedAt": "2026-12-16T02:34:47+08:00",
     "durationMs": 6542349,
