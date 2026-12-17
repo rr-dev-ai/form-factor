@@ -1,0 +1,119 @@
+{
+  "fetchedAt": "2026-12-18T01:55:44+08:00",
+  "fetchedFor": "2026-12-18",
+  "gap": ["apac", "cis", "mena", "europe", "north-america", "africa"],
+  "cellGap": ["latam/banking", "latam/identity"],
+  "industryGap": ["banking", "telecom", "identity"],
+  "items": [
+    {
+      "title": "山西省公安厅居民身份证原材料采购结果：公安部第一研究所中标 5362 万元，卡体 411.92 万张",
+      "url": "https://www.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261217_27901976.htm",
+      "publishedAt": "2026-12-17T18:20:00+08:00",
+      "industry": "identity",
+      "region": "apac",
+      "actionType": "授标",
+      "gateNote": "授标四要素齐全：采购方、承接方、金额、卡体与个人化膜数量。但 11-09 已发过同一项目的单一来源公示（预算同额），本次是结果公告，属同一采购项目的不同节点，可各收一条但须在写稿时点明阶段差异；若终审认定两次公告标的完全相同、仅流程推进，可能合并。",
+      "discoveredBy": "R3:licitación adjudicación tarjeta identidad pasaporte 17 diciembre 2026",
+      "note": "落在证件链路的签发载体环节，标的是居民身份证卡体与防静电个人化膜，属卡体材料与个性化工艺。变化在单一来源采购从预算公示走到中标结果，供应商公安部第一研究所锁定，卡体 411.92 万张、单价 12.64 元，个人化膜 432 万张、单价 0.36 元，总价 5362.1888 万元。原文未写交付时间、制证设备型号或新卡体结构，勿补。"
+    },
+    {
+      "title": "乐天移动在日本取消 SIM/eSIM 补发的一次性密码，改用证件芯片读取与人脸核验",
+      "url": "https://idtechwire.com/rakuten-mobile-scraps-one-time-passwords-for-sim-reissuance-in-japan/",
+      "publishedAt": "2026-12-16T00:00:00+09:00",
+      "industry": "telecom",
+      "region": "apac",
+      "actionType": "无",
+      "gateNote": "属鉴权机制变化，不在授标、产品化节点等九类内，故记无。离动作门差一个可核的新产品名或版本号，也没有涉及卡商或 RSP 平台的具名合同；终审若收紧到「必须落在载体形态或 RSP 机制」可能剔除，但它改变的是 SIM 补发受理侧的鉴权方式，范围门内。",
+      "discoveredBy": "归档直读:idtechwire.com（电信主题清单 R0 补充）",
+      "note": "落在电信链路 SIM/eSIM 的分发与受理环节，改变的是补发时的鉴权方式：从可被泄露的一次性密码改为读取在留卡、My Number 卡、驾驶证的 IC 芯片并录人脸视频。覆盖实体 SIM 补发、eSIM 补发及两向切换四类流程，12 月 16 日起分阶段实施、审核通常约三分钟，无compatible 手机可邮寄居住证明。原文未披露涉及用户规模或系统供应商，勿补。"
+    },
+    {
+      "title": "保加利亚宣布 EUDI 钱包 BG Wallet 2027 年 1 月上线，议会委员会二读通过法案",
+      "url": "https://www.biometricupdate.com/202612/bulgaria-to-launch-bg-wallet-in-january-2027-as-european-digital-id-rollout-gathers-pace",
+      "publishedAt": "2026-12-16T13:59:00-05:00",
+      "industry": "identity",
+      "region": "europe",
+      "actionType": "产品化节点",
+      "gateNote": "有产品名、上线时点与适用平台，但无版本号、能力参数与承建方，离产品化节点的标准定义仍差可核的产品规格。法案只过委员会二读，若终审按「立法程序非商业产品」收紧会剔除；记产品化节点是保留判断余地。",
+      "discoveredBy": "R4:归档直读 biometricupdate.com/202612",
+      "note": "落在身份链路的数字凭证载体与受理环节。创新与数字转型部长在议会委员会宣布 BG Wallet 于 2027 年 1 月在 iOS 与安卓上线，首期可注册钱包并访问基础服务，年内分批扩展；可在线认证身份、存取与分享已核验凭证、做合格电子签名，按 eIDAS 2.0 公共部门须受理。原文未给供应商、用户规模与具体凭证清单，勿补。"
+    },
+    {
+      "title": "埃塞俄比亚 telebirr 上线万事达虚拟预付卡，并落地 EEMEA 首个 Pay Local 二维码受理",
+      "url": "https://www.amn.gov.et/en/ethio-telecom-mastercard-and-dashen-bank-officially-launch-a-virtual-prepaid-card-and-eemeas-first-pay-local-merchant-acceptance-solution-in-ethiopia",
+      "publishedAt": "2026-12-15T00:00:00+03:00",
+      "industry": "banking",
+      "region": "africa",
+      "actionType": "联合部署",
+      "gateNote": "三方具名、市场明确、规模可核，联合部署成立。缺发卡量、费率与首批受理商户数，且虚拟卡无实体载体形态变化，终审若坚持「必须改变卡体或受理终端形态」可能被收紧；Pay Local 复用既有 QR 属受理机制扩展，已标注。",
+      "discoveredBy": "R1:\"17 December 2026\" OR \"16 December 2026\" banco tarjeta emisión personalización credencial identidad",
+      "note": "落在支付链路的发卡与受理两端。Ethio telecom 在 telebirr 超级 App 内发行万事达虚拟预付卡，用户无需实体卡即可跨境线上支付，由 Dashen Bank 提供本地 BIN 赞助，万事达提供令牌化与 3DS；同时把境外发行的万事达卡接入 telebirr 既有商户二维码，成为 EEMEA 首个 Pay Local。原文给出 6350 万 telebirr 用户、46.3 万商户，未给发卡量与费率，勿补。"
+    },
+    {
+      "title": "阿联酋 ICP 与外交部上线证件联合在线签发认证，首期覆盖 Emirates ID、护照与出入境记录",
+      "url": "https://www.emirates247.com/uae/icp-and-mofa-launch-joint-online-document-authentication-service/8934",
+      "publishedAt": "2026-12-17T20:40:00+04:00",
+      "industry": "identity",
+      "region": "mena",
+      "actionType": "联合部署",
+      "gateNote": "两机构具名、当日上线、首期三类证件明确，联合部署成立。但这是政务服务互联，受理侧仍是线上窗口而非实体核验终端，缺数量、金额与技术供应商；终审若按「非载体形态变化」收紧会剔除，已标注保留判断。",
+      "discoveredBy": "R6:\"December 16, 2026\" OR \"December 17, 2026\" national ID card issuance contract award passport personalization machine",
+      "note": "落在证件链路的签发与核验受理环节。身份与公民事务总局同外交部建立系统电子链接，12 月 17 日起公民可在一个电子窗口同时办理 ICP 证件的签发与认证，首期为 Emirates ID 卡、护照、出入境记录三类，后续扩至其余类别。原文未写技术实现方、费用标准或办理量，勿补。"
+    },
+    {
+      "title": "CompoSecure 联合 Fidesmo 与 Tapeeze 推出金属多功能代币化卡，一卡兼作会员、门票与支付",
+      "url": "https://lfpress.com/press-releases/globe-newswire/turning-sports-fans-into-customers-composecure-announces-partnership-with-fidesmo-and-tapeeze-as-they-launch-multi-function-metal-fan-cards/",
+      "publishedAt": "2026-12-17T02:02:00-05:00",
+      "industry": "banking",
+      "region": "north-america",
+      "actionType": "产品化节点",
+      "gateNote": "产品名、金属载体材料、代币化机制与适用终端齐全，产品化节点成立。但发布方在美国、产品面向全球球迷发售，原文未给单一落地市场，region 按总部归北美，终审若严格按落地市场判可能改 global；另缺具体俱乐部客户与出货量，可能被按概念产品收紧。",
+      "discoveredBy": "R2:\"December 17, 2026\" card issuance bank contactless debit card launch mDL mobile ID enrollment",
+      "note": "落在支付链路的卡体材料与令牌化环节。CompoSecure 制造高端金属卡，Fidesmo 提供代币化（平台已接入逾 1000 家发卡行），Tapeeze 提供端到端数字化，把球迷卡变成集会员、球场门禁、季票、积分与支付于一体的代币化金属卡；代币卡不存敏感支付凭证，可当商品分发，数分钟即可绑定已有银行卡。原文未给俱乐部名单、出货量或价格，勿补。"
+    },
+    {
+      "title": "Klarna 卡接入 Swatch Pay，欧洲与英国用户可用手表非接支付",
+      "url": "https://finance.yahoo.com/technology/articles/pay-wrist-klarna-card-now-121200602.html",
+      "publishedAt": "2026-12-17T13:12:00+01:00",
+      "industry": "banking",
+      "region": "europe",
+      "actionType": "联合部署",
+      "gateNote": "两方具名、市场（欧洲与英国）明确、当日上线，联合部署成立。但这属于把既有卡加到新的可穿戴载体，卡体与受理终端形态未变，缺设备型号清单与覆盖用户数；终审若按「仅是渠道/载体扩展」收紧会剔除，已标注。",
+      "discoveredBy": "R2:\"December 17, 2026\" card issuance bank contactless debit card launch mDL mobile ID enrollment",
+      "note": "落在支付链路的载体形态与受理环节。Klarna 宣布欧洲与英国合资格持卡人可把 Klarna Card 添加到支持 Swatch Pay 的手表，直接以手腕完成非接支付，无需手机或实体卡；Klarna Card 为借记优先，2025 年已在欧洲英国铺开。原文给出 Klarna 1.22 亿活跃用户、日均 380 万笔交易，未给适配手表型号与新增用户数，勿补。"
+    },
+    {
+      "title": "POND IoT 宣布支持 GSMA SGP.32，eIM 远程管理并把 IPA 置于 eSIM 之上",
+      "url": "https://channelvisionmag.com/pond-iot-introduces-sgp-32-support",
+      "publishedAt": "2026-12-15T00:00:00+00:00",
+      "industry": "telecom",
+      "region": "global",
+      "actionType": "产品化节点",
+      "gateNote": "有标准版本号（SGP.32）、eIM 与 IPA 落位等机制参数，但无客户名、合同、卡型或出货量，离产品化节点的硬门槛仍差可核客户；且发布日两源分歧（12-15 与 12-16），终审若按「厂商能力宣布、无落地」收紧会剔除。telecom 全线断供期作为弱候选投递。",
+      "discoveredBy": "R5:SGP.32 eIM iSIM December 17 2026 launch certification commercial deployment",
+      "note": "落在电信链路的 RSP/profile 下载与切换机制。POND IoT 宣布支持 GSMA SGP.32，企业可通过其 eSIM IoT 远程管理器远程下发、替换、切换运营商 profile，无需换实体 SIM；实现上把 IoT Profile Assistant 放在 eSIM 上而非设备端，并在失网时自动切到备用 profile。现有多运营商能力覆盖 900+ 网络、200+ 国家地区。原文未给客户、卡型、出货量，勿补。"
+    },
+    {
+      "title": "印尼 Dukcapil 追加 400 万份 ABIS 许可给 Interbio，用于 KTP-el 电子身份证生物去重",
+      "url": "https://www.totmtechnologies.com/news/interbio-technologies-awarded-contract-for-4-million-abis-licences-to-support-indonesias-national-identity-system",
+      "publishedAt": "2026-12-16T00:00:00+07:00",
+      "industry": "identity",
+      "region": "apac",
+      "actionType": "授标",
+      "gateNote": "授标四要素基本齐全：客户 Dukcapil、承接方 Interbio 与联合体 IconPlus、标的 400 万份 ABIS 许可、金额约 98 亿印尼盾。但页面只标 December 2026 无具体日，publishedAt 以当地零点占位，时效需终审核；且 ABIS 属后台去重系统、非凭证载体，可能被范围门收紧。",
+      "discoveredBy": "R6:\"December 16, 2026\" national ID card issuance contract award passport personalization machine",
+      "note": "落在身份链路的签发与核验环节。Interbio 获印尼内政部民事登记总局追加 400 万份多模态 ABIS 许可，用于 KTP-el 电子身份证登记时的生物特征去重，与 PT Indonesia Comnets Plus 组成联合体；Interbio 份额约 98 亿印尼盾（69 万新元），为 2026 年第三笔，全年三笔合计至少 750 万份。原文只在页首标 December 2026、无具体日与发布时刻，勿补。"
+    },
+    {
+      "title": "Precise Biometrics 推出 PQC-ready 的 FPC AllKey Ultra，指纹传感器集成英飞凌安全元件与 Java Card OS",
+      "url": "https://idtechwire.com/precise-biometrics-launches-pqc-ready-fpc-allkey-ultra-for-security-keys/",
+      "publishedAt": "2026-12-16T00:00:00+01:00",
+      "industry": "identity",
+      "region": "europe",
+      "actionType": "产品化节点",
+      "gateNote": "有产品名、能力参数（PQC-ready、指纹+安全元件+Java Card OS 预集成）与适用终端（安全密钥、硬件钱包、门锁），产品化节点成立。但原文只是增强版发布、无订单量与客户名，且 12 月初 Trustech 已展示，终审若按「重复展示、无商业落地」收紧会剔除。",
+      "discoveredBy": "R4:归档直读 idtechwire.com",
+      "note": "落在上游制造的安全元件与身份核验载体环节。FPC AllKey Ultra 把指纹传感器、比对算法、英飞凌安全元件与 jNet Secure 的 Java Card 操作系统预集成为一体，硬件支持后量子密码，面向安全密钥、硬件加密钱包等小型终端，提供紧凑与边缘安装两种传感器。原文未给出货量、客户名与认证等级，勿补。"
+    }
+  ]
+}

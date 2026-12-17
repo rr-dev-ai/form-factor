@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-18",
+  "industry": "telecom",
+  "startedAt": "2026-12-18T02:53:24+08:00",
+  "drafts": [],
+  "rejected": [
+    {
+      "title": "Automated global IoT connectivity through eSIM",
+      "url": "https://iot-now.com/2026/12/16/159859-automated-global-iot-connectivity-through-esim/",
+      "reason": "范围门与动作门均不过：Counterpoint 联合 Swisscom、Aeris 发布的企业白皮书推广稿，讲的是自动化连接流程，无产品名、版本、客户或订单，不构成九类动作中的任何一类。"
+    },
+    {
+      "title": "Nordic nRF93M1 and nRF91M1 smart modem modules now in mass production",
+      "url": "https://iot-now.com/2026/12/17/159873-nordic-nrf93m1-nrf91m1-smart-modem-modules-mass-production/",
+      "reason": "范围门不过：量产的是蜂窝通信模组（smart modem），不是 SIM/eUICC/安全元件载体；文中预置 SIM 只是开发套件附带的连接件，无芯片制程、容量等上游制造参数。"
+    },
+    {
+      "title": "VMO2 brands BT-TalkTalk takeover approval a 'farcical state of affairs'",
+      "url": "https://www.mobileeurope.co.uk/vmo2-bt-talktalk/",
+      "reason": "范围门不过：标的是固网宽带运营商 BT 收购 TalkTalk，不落凭证载体或 RSP 环节；且正文是 VMO2 对监管批准的竞争对手表态，非新交易事件。"
+    },
+    {
+      "title": "Rocket Lab wraps Iridium deal",
+      "url": "https://www.lightreading.com/satellite/rocket-lab-wraps-iridium-deal",
+      "reason": "范围门不过：卫星发射服务合同，属星座与运力，不改变 SIM 载体、鉴权或 profile 机制。"
+    },
+    {
+      "title": "MTN reveals unauthorised US technology procurement involving Irancell",
+      "url": "https://www.itweb.co.za/article/mtn-reveals-unauthorised-us-technology-procurement-involving-irancell/6GxRKMYQ9DeMb3Wj",
+      "reason": "范围门不过：主体是网络设备采购与合规调查，标的物不是实体 SIM 卡或凭证载体，采购与订单门在此不适用。"
+    },
+    {
+      "title": "乐天移动在日本取消 SIM/eSIM 补发的一次性密码，改用证件芯片读取与人脸核验",
+      "url": "https://idtechwire.com/rakuten-mobile-scraps-one-time-passwords-for-sim-reissuance-in-japan/",
+      "reason": "动作门不过：补位 gateNote 已写明属鉴权机制变化、不在九类动作内。补卡受理侧的风控流程收紧，无产品名、版本号或具名卡商/RSP 平台合同，补不上可核具体物。"
+    },
+    {
+      "title": "POND IoT 宣布支持 GSMA SGP.32，eIM 远程管理并把 IPA 置于 eSIM 之上",
+      "url": "https://channelvisionmag.com/pond-iot-introduces-sgp-32-support/",
+      "reason": "动作门不过：厂商能力宣布，无客户名、合同、卡型或出货量；且 12-16 已按同口径拦过同一事件。"
+    },
+    {
+      "title": "POND IoT announces SGP.32 eSIM support for IoT & M2M deployments（换源）",
+      "url": "https://droam.news/iot-m2m/pond-iot-announces-sgp-32-esim-support-for-iot-m2m-deployments",
+      "reason": "与上一条同一事件换源转载，按同一份公告合并；本身同为无客户/订单的能力宣布，动作门不过。"
+    },
+    {
+      "title": "povo Launches Ocean eSIM, a Data-Only eSIM for Visitors to Japan",
+      "url": "https://www.einpresswire.com/article/958703634/povo-launches-ocean-esim-a-data-only-esim-for-visitors-to-japan",
+      "reason": "范围门与动作门不过：面向游客的旅行 eSIM 零售，绑在退税平台上，属渠道合作与资费促销；profile 由既有 povo2.0 下发，无新载体形态或 RSP 机制。"
+    },
+    {
+      "title": "郑州市管城回族区人民法院移动办公办案流量服务项目-成交公告",
+      "url": "https://hnsggzyjy.henan.gov.cn/jyxx/002002/002002003/20261216/224fab09-dca4-4255-bdf1-190b305f564a.html",
+      "reason": "范围门不过：主标的是移动办公办案的流量服务，通信卡为服务配套交付，不是实体 SIM 卡集采本体。"
+    },
+    {
+      "title": "深圳市南山区网格管理中心移动智能采集终端与通信服务采购(1年)中标结果",
+      "url": "https://www.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261216_27888314.htm",
+      "reason": "范围门不过：标的是移动智能采集终端与通信服务，按实际发生量结算，SIM 非采购本体。"
+    },
+    {
+      "title": "丹东边境管理支队132部设备流量服务采购项目(二次)成交公告",
+      "url": "https://www.meesm.com/10/Info_2123816_107_0.html",
+      "reason": "范围门不过：132 部设备的流量服务，正文写明电话卡只是服务的载体体现，主标的是流量服务；且 12-10 已对同项目按同口径拦过。"
+    },
+    {
+      "title": "湖北省监狱管理局监管执法通信平台(通信服务)项目延期服务合同",
+      "url": "https://www.ccgp-hubei.gov.cn/contract/202612/contract_8a848109a1cf593001a27d7f3b9d51d2.html",
+      "reason": "范围门不过：通信平台服务延期 6 个月，无 SIM 卡标的，不属实体 SIM 集采。"
+    },
+    {
+      "title": "2026-2027年度南宁市政府常务会议系统与流量短信租用服务成交公告",
+      "url": "https://www.ccgp.gov.cn/cggg/dfgg/cjgg/202612/t20261217_27896134.htm",
+      "reason": "范围门不过：标的是会议系统运维与流量短信租用服务，数据流量卡为配套，非 SIM 集采本体。"
+    },
+    {
+      "title": "昆明市呈贡区审计局网络接入服务购买项目成交公示",
+      "url": "http://www.kmcg.gov.cn/c/2026-12-17/7209771.shtml",
+      "reason": "范围门不过：网络接入服务采购，公告未列 SIM 卡标的或数量。"
+    },
+    {
+      "title": "中国移动通信集团上海有限公司2027年报废电脑及业务卡回收处置服务采购",
+      "url": "https://www.mscbsc.com/bidding-188751.html",
+      "reason": "范围门不过：标的是报废资产回收处置，属 IT 资产合规管理，不是 SIM 卡采购或分发。"
+    },
+    {
+      "title": "Has the company's eSIM chip achieved mass supply? Datang Telecom responds",
+      "url": "https://gmteight.com/flash/detail/1660624",
+      "reason": "动作门不过：投资者互动问答，且公司明确回复 eSIM 产品尚未量供，无新产品、参数或客户订单；也不构成产能与工艺变化。"
+    },
+    {
+      "title": "SGP.22 vs SGP.32: which eSIM standard does your product need?",
+      "url": "https://www.firsty.app/business/guides/sgp-22-vs-sgp-32-which-esim-standard-does-your-product-need",
+      "reason": "动作门不过：厂商科普选购指南，讲的是既有规范差异，无新版本、产品发布或落地事件。"
+    },
+    {
+      "title": "一文读懂eSIM里的关键参与者，思特奇、广和通们凭什么站上风口？",
+      "url": "https://www.163.com/dy/article/LED58BT90519QIKK.html",
+      "reason": "动作门不过：股票题材综述稿，所引 eSIM 能力均为各公司今年早些时候的旧公告，非窗口内新事件。"
+    },
+    {
+      "title": "Telenor Reaches IoT Device Connections Milestone",
+      "url": "http://www.ictbusiness.biz/telecommunications/telenor-reaches-iot-device-connections-milestone",
+      "reason": "动作门不过：3000 万连接数是服务量盘点，支持 SGP.32 仅为表态，无载体形态变化或具名合同。"
+    },
+    {
+      "title": "Did my eSIM activate? What happens after your user scans the QR code",
+      "url": "https://gigs.com/blog/did-my-esim-activate",
+      "reason": "动作门不过：讲 SGP.22 激活流程的技术科普，非新闻事件。"
+    },
+    {
+      "title": "Implement eSIM",
+      "url": "https://source.android.com/docs/core/connect/esim-overview",
+      "reason": "动作门不过：Android 开发者文档，非事件。"
+    }
+  ],
+  "stats": {
+    "candidates": 149,
+    "written": 1,
+    "skippedByDedup": 4
+  },
+  "finishedAt": "2026-12-17T18:54:40.698Z"
+}
