@@ -1,5 +1,510 @@
 [
   {
+    "date": "2026-12-20",
+    "startedAt": "2026-12-20T02:32:11+08:00",
+    "durationMs": 295535,
+    "fetched": 71,
+    "afterDedup": 102,
+    "passed": 2,
+    "published": 2,
+    "industries": {
+      "banking": {
+        "fetched": 37,
+        "afterDedup": 28,
+        "passed": 0,
+        "published": 0
+      },
+      "telecom": {
+        "fetched": 43,
+        "afterDedup": 37,
+        "passed": 1,
+        "published": 1
+      },
+      "identity": {
+        "fetched": 20,
+        "afterDedup": 37,
+        "passed": 1,
+        "published": 1
+      }
+    },
+    "regions": [
+      "apac",
+      "europe"
+    ],
+    "missing": [
+      "cis",
+      "mena",
+      "north-america",
+      "latam",
+      "africa"
+    ],
+    "candidates": 2,
+    "pooled": 0,
+    "fallback": false,
+    "conflicts": [],
+    "supplement": {
+      "triggered": true,
+      "items": 3,
+      "sources": [
+        "cis",
+        "mena",
+        "north-america",
+        "latam",
+        "africa"
+      ]
+    },
+    "rejected": [
+      {
+        "title": "Toss Face Pay’s 65% repeat usage signals growing adoption of biometric payments",
+        "reason": "服务量盘点：65% 重复使用率是既有 biometric 支付的用量统计，无具名机构、卡量或受理终端形态变化，非形态/机制变更",
+        "industry": "banking"
+      },
+      {
+        "title": "Christmas Movies Give Holiday Spending a Reality Check",
+        "reason": "观点稿，非事件",
+        "industry": "banking"
+      },
+      {
+        "title": "Uber and Illumia to Enable Students to Spend Campus Funds on Meals and Rides",
+        "reason": "校园基金消费场景，属渠道/场景应用，非卡栈形态变化",
+        "industry": "banking"
+      },
+      {
+        "title": "Amazon Taps Zipline to Scale Drone Deliveries in 2027",
+        "reason": "无人机配送，与凭证载体无关，范围门不收",
+        "industry": "banking"
+      },
+      {
+        "title": "How 2026 Turned B2B Payments Into a Distribution Business",
+        "reason": "B2B 支付分销观点稿，非事件",
+        "industry": "banking"
+      },
+      {
+        "title": "Fiserv Forms Security Unit to Help Banks Combat Cybersecurity Threats",
+        "reason": "银行网络安全服务部门，不落发卡/收单/令牌等环节，范围门不收",
+        "industry": "banking"
+      },
+      {
+        "title": "Researcher Finds Traditional Computers Could One Day Threaten Internet Encryption",
+        "reason": "加密研究，非支付卡链路，范围门不收",
+        "industry": "banking"
+      },
+      {
+        "title": "Stablecoin Expansion Creates New Business for Financial Crime Specialists",
+        "reason": "稳定币与金融犯罪，非卡栈，范围门不收",
+        "industry": "banking"
+      },
+      {
+        "title": "Warner Bros. Discovery Hands Invoice Errors to Seven AI Agents",
+        "reason": "AI 处理发票错误，非支付卡链路，范围门不收",
+        "industry": "banking"
+      },
+      {
+        "title": "Microsoft Copilot Paid Seat Growth Hits Record Low",
+        "reason": "Copilot 付费席位财报数据，非支付卡，范围门不收",
+        "industry": "banking"
+      },
+      {
+        "title": "European Neobank Bunq Secures Canadian Licenses to Target Cross-Border Users",
+        "reason": "银行牌照，范围门明确不收",
+        "industry": "banking"
+      },
+      {
+        "title": "Creditas traz simulação de crédito por meio de agentes de IA",
+        "reason": "AI 信贷模拟，非卡栈环节，范围门不收",
+        "industry": "banking"
+      },
+      {
+        "title": "Bradesco usa IA para sugerir valores em transferências via Pix",
+        "reason": "Pix 转账金额 AI 建议，属 A2A 非卡栈，范围门不收",
+        "industry": "banking"
+      },
+      {
+        "title": "Решения Банка России в отношении участников финансового рынка",
+        "reason": "央行市场参与者决定，统计/监管清单，非卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "Вмененная ставка валютного свопа овернайт в юанях",
+        "reason": "人民币隔夜掉期隐含利率，市场统计数据，非卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "Ставки группы MIACR",
+        "reason": "MIACR 利率，市场统计数据，非卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "Индекс и срочная версия RUONIA",
+        "reason": "RUONIA 指数，市场统计数据，非卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "Ставка RUONIA",
+        "reason": "RUONIA 利率，市场统计数据，非卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "Условия предоставления кредитов постоянного действия",
+        "reason": "常备信贷便利条件，货币政策数据，非卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "Инсайдерская информация Банка России",
+        "reason": "央行内幕信息页，非卡栈事件",
+        "industry": "banking"
+      },
+      {
+        "title": "Условия заключения сделок «валютный своп» по продаже иностранной валюты за рубли",
+        "reason": "卢布外汇掉期条件，货币政策数据，非卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "Ghana Parliament approves over GH¢421b Appropriation Bill for 2027 financial year",
+        "reason": "加纳财政拨款法案，时政，非支付卡链路",
+        "industry": "banking"
+      },
+      {
+        "title": "CLOGSAG calls for implementation of new salary structure in 2027",
+        "reason": "加纳薪资结构，时政，非支付卡链路",
+        "industry": "banking"
+      },
+      {
+        "title": "National Seed Council approves 19 new crop varieties to boost food security",
+        "reason": "加纳农作物品种批准，农业时政，非支付卡链路",
+        "industry": "banking"
+      },
+      {
+        "title": "PUWU calls for review of IPP contracts to strengthen ECG, NEDCo",
+        "reason": "加纳电力合同审查，时政，非支付卡链路",
+        "industry": "banking"
+      },
+      {
+        "title": "German trade with Canada up 12.6% as Ottawa seeks new alliances",
+        "reason": "德国与加拿大贸易统计，宏观数据，非支付卡链路",
+        "industry": "banking"
+      },
+      {
+        "title": "拉脱维亚 Handwave 在里加总部上线掌纹支付，年内启动 15 个波罗的海试点",
+        "reason": "动作门不过：掌纹支付仅在里加总部面向员工试跑，无具名受理方/商户/单笔限额/读卡器出货量，15 个波罗的海试点未具名且属年末至 2027Q1 计划；9 月 Visa 令牌化集成属既有合作推进，非首次。gateNote 自标可能被刷，缺口补不上，按默认刷处理",
+        "industry": "banking"
+      },
+      {
+        "title": "银联国际与巴基斯坦 Allied Bank 签发卡协议，扩展 UPI-PayPak 联名卡并推出 platinum 借记卡与 T Wallet",
+        "reason": "动作门不过：银联国际与巴基斯坦 Allied Bank 签约属 2020 起既有合作延续，无卡量/发卡规模/合同期/金额，新增 Platinum Debit 卡档与 T Wallet 为产品线扩展；供货与合作落地类限 SIM/eSIM/RSP 本行业不判，其余可核具体物不足。gateNote 自标可能被刷，按默认刷处理",
+        "industry": "banking"
+      },
+      {
+        "title": "FCC OKs Rocket Lab's $8B acquisition of Iridium",
+        "reason": "标的是卫星星座、L-band 频谱与发射运力，不落凭证载体/RSP/鉴权环节；且 12-15 公告、12-17 交割，早于 72h 截止点，范围门与时效门均不过。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Colombia bloqueará llamadas internacionales que suplanten números nacionales",
+        "reason": "治理的是来电号码冒用（反欺诈与呼叫路由），不落 SIM 载体或鉴权机制，范围门不过。",
+        "industry": "telecom"
+      },
+      {
+        "title": "T-Mobile strikes multi-year deal to power Serve Robotics",
+        "reason": "供货标的是移动连接服务而非 SIM/eSIM/RSP 载体，范围门不过。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Internet satelital en Bolivia: qué deben informar los proveedores a sus usuarios",
+        "reason": "卫星宽带用户告知义务，属消费者信息与频谱监管，不落鉴权链，范围门不过。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Operadoras latino-americanas demonstram interesse no Wi-Fi 7, revela MediaTek",
+        "reason": "Wi-Fi 7 接入网表态，无产品名、订单或参数，范围门与动作门均不过。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Brightspeed declares bankruptcy, but will continue operations during Chapter 11",
+        "reason": "固网宽带运营商破产重整，标的不落三条链路，范围门不过。",
+        "industry": "telecom"
+      },
+      {
+        "title": "US funds eye Telefónica's Venezuelan unit, reportedly worth up to US$375mn",
+        "reason": "仅『基金有意/据称估值』，无约束性协议、无监管批准或交割节点，并购门三项一项不满足。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Russia to Tighten Rules for Online SIM Purchases",
+        "reason": "duplicate-of-2026-11-17-telecom-02：俄数字发展部拟要求线上买卡刷脸/合格电子签名，与 11-17 同政策换源持续报道，核心机制未变、仍拟议未生效。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Has the company's eSIM chip achieved mass supply? Datang Telecom responds",
+        "reason": "投资者问答，明确 eSIM 产品尚未量供，无产品名、客户或订单，动作门不过。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Scania实测验证:eSIM连接技术正在解锁软件定义汽车新可能",
+        "reason": "厂商观点与科普软文，无首发产品名、客户或订单，动作门不过。",
+        "industry": "telecom"
+      },
+      {
+        "title": "智联万物 融合创新 AI-eSIM产业高质量发展专题研讨在京举办",
+        "reason": "12-16 研讨会演讲与 2027 规划表态，无发布、合同或产品，动作门不过。",
+        "industry": "telecom"
+      },
+      {
+        "title": "一文读懂eSIM里的关键参与者,思特奇、广和通们凭什么站上风口",
+        "reason": "股票题材梳理稿，多方公告摘抄，无窗口内新事件，动作门不过。",
+        "industry": "telecom"
+      },
+      {
+        "title": "AT&T introduces Flexible SIM; Semtech launches SGP.32 version",
+        "reason": "季度综述换源：AT&T Flexible SIM=duplicate-of-2026-11-18-telecom-01、Semtech SGP.32=duplicate-of-2026-11-10-telecom-04。",
+        "industry": "telecom"
+      },
+      {
+        "title": "中共太原市小店区委政法委员会2027—2029年度网格员通讯话费项目结果公告",
+        "reason": "主标的是通讯话费服务，SIM 为配套交付，非实体 SIM 集采本体，范围门不过。",
+        "industry": "telecom"
+      },
+      {
+        "title": "SIM数字身份多应用云平台技术研发(2026-2027)项目_中选结果公示",
+        "reason": "标的是研发服务，非实体 SIM 卡集采本体，且金额未披露，范围门不过。",
+        "industry": "telecom"
+      },
+      {
+        "title": "晋中市公安局交通管理支队配套网络租赁服务结果公告",
+        "reason": "主标的是网络租赁服务，流量卡为配套交付，非实体 SIM 集采，范围门不过。",
+        "industry": "telecom"
+      },
+      {
+        "title": "北京财贸职业学院2027年-2029年互联网接入服务采购项目中标结果公告",
+        "reason": "互联网接入服务采购，非 SIM 集采，范围门不过。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Anatel prevê avançar na regulação de IA, satélites e espectro em 2027",
+        "reason": "2027 监管计划表态，无规则文本、版本号或生效日，且频谱事项不落链路，范围门与动作门均不过。",
+        "industry": "telecom"
+      },
+      {
+        "title": "NIST advances deepfake detection initiative to strengthen forensic evidence",
+        "reason": "范围门：深伪检测属内容鉴伪，非护照/身份证/mDL 载体或核验终端。",
+        "industry": "identity"
+      },
+      {
+        "title": "Verifiable digital credentials could make bribery easier to automate, researchers warn",
+        "reason": "动作门：研究警告，无产品名、版本、金额或客户等可核具体物。",
+        "industry": "identity"
+      },
+      {
+        "title": "UK tests digital driving licenses with identity providers ahead of 2027 rollout",
+        "reason": "时效门：事件为 12 月 9 日 GDS/DVLA 测试，超 72 小时窗口。",
+        "industry": "identity"
+      },
+      {
+        "title": "New Zealand rolls out first accredited digital photo ID for age verification",
+        "reason": "duplicate-of-2026-12-19-identity-01：Kiwi Access 已发布，此为换源。",
+        "industry": "identity"
+      },
+      {
+        "title": "Toss Face Pay's 65% repeat usage signals growing adoption of biometric payments",
+        "reason": "范围门：生物支付受理，归 banking，本行业不收。",
+        "industry": "identity"
+      },
+      {
+        "title": "Innovatrics single-image face liveness earns Level 3 PAD certification",
+        "reason": "duplicate-of-2026-12-18-identity-01：Innovatrics 三级认证已发布，此为换源。",
+        "industry": "identity"
+      },
+      {
+        "title": "Experian, Mitek partner to bring layered age assurance to Ascend Platform",
+        "reason": "范围门：年龄保证面向账号核验，非三类凭证载体。",
+        "industry": "identity"
+      },
+      {
+        "title": "X9 updates biometric security standard for financial services",
+        "reason": "时效门：ANSI 10 月 15 日批准，超窗；且 X9.84-2026 已于 12-10 写过。",
+        "industry": "identity"
+      },
+      {
+        "title": "Darwinium appoints new CEO to drive US expansion, AI fraud prevention",
+        "reason": "范围门：人事变动，明确不收。",
+        "industry": "identity"
+      },
+      {
+        "title": "Transmit Security, Palo Alto Networks expand AI agent security with acquisitions",
+        "reason": "范围门：AI agent 身份安全，非自然人凭证链路。",
+        "industry": "identity"
+      },
+      {
+        "title": "Portugal aprueba su estrategia de ciberseguridad para 2027-2031",
+        "reason": "范围门：网络安全战略，非凭证链路。",
+        "industry": "identity"
+      },
+      {
+        "title": "The President is loved. But who protects the presidency?",
+        "reason": "范围门：与凭证无关的评论。",
+        "industry": "identity"
+      },
+      {
+        "title": "Parliament pays glowing tribute to late NDC stalwart Alhaji Huudu Yahya",
+        "reason": "范围门：悼念，无关。",
+        "industry": "identity"
+      },
+      {
+        "title": "EU warns against misinformation on migration",
+        "reason": "范围门：移民信息，无关。",
+        "industry": "identity"
+      },
+      {
+        "title": "How Deutsche Bank financed Cameroon surveillance machine",
+        "reason": "范围门：监控，非凭证载体。",
+        "industry": "identity"
+      },
+      {
+        "title": "La IA le devuelve al nutriólogo el tiempo para atender mejor a sus pacientes: HeyNutre",
+        "reason": "范围门：与凭证无关。",
+        "industry": "identity"
+      },
+      {
+        "title": "浙江省公安厅居民身份证制作中心2027年制证专用设备维保成交，公安部一所21.95万中标",
+        "reason": "动作门：标的是既有制证设备维保服务，不改变卡体材料、芯片或签发机制；gateNote 自述可能被终审刷掉，按刷处理。",
+        "industry": "identity"
+      },
+      {
+        "title": "拉脱维亚 Handwave 在里加总部上线掌纹支付",
+        "reason": "范围门：掌纹支付受理，归 banking；gateNote 自述可能被刷。",
+        "industry": "identity"
+      },
+      {
+        "title": "银联国际与巴基斯坦 Allied Bank 签发卡协议",
+        "reason": "范围门：银行卡发卡，归 banking；gateNote 自述可能被刷。",
+        "industry": "identity"
+      },
+      {
+        "title": "DR Congo to Resume National ID Registration Under 15-Year Agreement With Ghana's Margins",
+        "reason": "duplicate-of-2026-12-10-identity-06：DR Congo 与 Margins 的 15 年 PPP 已发布，此为换源背景稿。",
+        "industry": "identity"
+      },
+      {
+        "title": "Nepal passport services may see fresh disruption",
+        "reason": "动作门：既有五年合同付款纠纷与法庭程序，非九类动作。",
+        "industry": "identity"
+      },
+      {
+        "title": "Fiji National ID remains voluntary as Parliament unanimously passes Bill",
+        "reason": "动作门：立法通过但无承接方、金额或载体形态变化，属框架法。",
+        "industry": "identity"
+      },
+      {
+        "title": "ECOWAS Biometric ID Card: Cost, Requirements, Validity and How to Apply",
+        "reason": "duplicate-of-2026-11-13-identity-06：ENBIC 1 月 1 日通行政策已发，此为申请指南换源。",
+        "industry": "identity"
+      },
+      {
+        "title": "淄博海关综合技术服务中心电池数字护照(DPP)服务平台建设项目成交",
+        "reason": "范围门：产品数字护照非护照/身份证/mDL 三类凭证。",
+        "industry": "identity"
+      },
+      {
+        "title": "天津市公安局身份证制作中心设备购置项目_第1包合同公告，161.6万",
+        "reason": "duplicate-of-2026-12-16-identity-01：与已发富士胶片身份证膜打印机同一项目（TGPC-2026-A-0505）、同金额同供应商，仅合同公告换节点。",
+        "industry": "identity"
+      },
+      {
+        "title": "河南省公安厅居民身份证制证系统适配改造项目验收报告公示",
+        "reason": "动作门+重复：标的为服务器集采，非卡体形态；且 11-14 已发布同项目北京冠宇 250.52 万改造，本次仅验收节点。",
+        "industry": "identity"
+      },
+      {
+        "title": "神木市公安局交通警察大队车管所自助设备采购，26.6万",
+        "reason": "范围门：自助考试+体检拍照制证一体机打包采购，制证对象为驾照非三类凭证，标的不透明。",
+        "industry": "identity"
+      },
+      {
+        "title": "国家移民管理局6项出入境新政落地海南，刷脸/刷证通关",
+        "reason": "动作门：通关流程便利化与免签扩容，使用既有闸机设备，非载体形态或核验终端变化。",
+        "industry": "identity"
+      },
+      {
+        "title": "Raymond Omollo Joins Launch of e-Gates at JKIA",
+        "reason": "duplicate-of-2026-12-17-identity-01：肯尼亚 JKIA 生物闸机已发布，此为政要发文换源。",
+        "industry": "identity"
+      },
+      {
+        "title": "PM Shehbaz Launches Digital Passport Services Through PakID App And NADRA Centres",
+        "reason": "动作门：把护照申请、续签搬到 App 与 NADRA 网点属分发渠道变化，非载体形态或签发机制变化。",
+        "industry": "identity"
+      },
+      {
+        "title": "UAE Launches Unified Digital Service for Issuing and Attesting IDs, Passports",
+        "reason": "动作门：政府服务线上整合，非载体形态或签发机制变化。",
+        "industry": "identity"
+      },
+      {
+        "title": "Datasonic secures further two-year extension for RM140 mil foreign worker card supply contract",
+        "reason": "动作门：iKad 合同第二次延期，金额、数量、上限均不变，属既有能力重复。",
+        "industry": "identity"
+      },
+      {
+        "title": "雄帝科技中标湖南省公安厅电子护照一体机耗材及维保服务项目",
+        "reason": "动作门：耗材及维保服务，不改变载体形态或签发机制。",
+        "industry": "identity"
+      },
+      {
+        "title": "Koenig & Bauer and SIDHOM Inaugurate New Printing Press at GOGPO",
+        "reason": "时效门+范围门：事件 12 月 7 日超窗，且以商业包装印刷为主，证件仅泛称安全印刷。",
+        "industry": "identity"
+      },
+      {
+        "title": "Pragmatic 湃迅半导体柔性 FlexIC 芯片推进商用",
+        "reason": "范围门/行业归属：参数（37微米、600nm、数十亿产能）齐全，但公告强调的首要应用是防伪卡牌、包装与 DPP，证件护照仅为潜在方向之一，不归 identity。",
+        "industry": "identity"
+      },
+      {
+        "title": "Entrust completes iBeta PAD Level 2 and CLR Labs Level High testing",
+        "reason": "动作门：博客回顾既有认证，无新认证日期或版本号。",
+        "industry": "identity"
+      },
+      {
+        "title": "Persona adds voice attestation to biometric identity verification",
+        "reason": "范围门：账户交易反欺诈功能增补，非三类凭证载体。",
+        "industry": "identity"
+      },
+      {
+        "title": "EVS Launches AssureFaceMatch for Facial Biometric Reauthentication",
+        "reason": "范围门：账户重认证产品，非三类凭证载体。",
+        "industry": "identity"
+      },
+      {
+        "title": "prEN 40000-10 draft standard for identity management products",
+        "reason": "动作门：标准草案仍在投票前阶段，未入官方公报，无正式版本发布。",
+        "industry": "identity"
+      },
+      {
+        "title": "Ingenico pilots EUDI Wallet age checks at Paris tobacco shop",
+        "reason": "动作门：概念验证，无具名受理方数量或终端出货，属渠道入口试点。",
+        "industry": "identity"
+      },
+      {
+        "title": "Germany wants banks to get location from EUDI Wallet with every payment",
+        "reason": "动作门：11 月 9 日立场文件，非规范发布。",
+        "industry": "identity"
+      },
+      {
+        "title": "Google and Apple enter the digital identity space",
+        "reason": "动作门：钱包渠道入口盘点，无新签发或核验机制变化。",
+        "industry": "identity"
+      },
+      {
+        "title": "EU Business Wallets could save companies €150bn a year",
+        "reason": "范围门：法人身份钱包，非自然人三类凭证；且为政治协议旧闻。",
+        "industry": "identity"
+      }
+    ],
+    "failedSources": [],
+    "costUsd": 0,
+    "migrated": false
+  },
+  {
     "date": "2026-12-19",
     "startedAt": "2026-12-19T02:30:00+08:00",
     "durationMs": 6481867,

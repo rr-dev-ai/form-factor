@@ -1,0 +1,149 @@
+{
+  "fetchedFor": "2026-12-20",
+  "startedAt": "2026-12-20T01:50:29+08:00",
+  "finishedAt": "2026-12-20T01:57:00+08:00",
+  "gate": {
+    "indexFile": "content/_raw/2026-12-20.index.json",
+    "indexExists": true,
+    "fetchedFor": "2026-12-20",
+    "items": 71,
+    "checkedAt": "2026-12-20T01:50:33+08:00",
+    "passed": true
+  },
+  "matrix": {
+    "command": "node scripts/build-matrix.mjs 2026-12-20",
+    "counted": 2,
+    "excluded": { "published": 0, "outOfWindow": 0, "noDate": 12, "lowConfidence": 57 },
+    "gaps": ["cis", "mena", "north-america", "latam", "africa"],
+    "cellGaps": ["apac/banking", "apac/telecom", "europe/banking", "europe/telecom"],
+    "industryGaps": ["banking", "telecom", "identity"],
+    "at": "2026-12-20T01:50:38+08:00"
+  },
+  "phases": [
+    {
+      "phase": "R0-gnews",
+      "queryCount": 1,
+      "queries": ["node scripts/fetch-gnews.mjs 2026-12-20"],
+      "result": "19 条线索（queries 6 / parsed 77 / kept 20 / pruned 11 / deduped 1），多为运营商并购（OXIO 收购 Movistar Mexico、Orange/Bouygues/Free 收购 SFR、MTN×IHS Towers 延期）、旅游 eSIM（povo Ocean、KDDI Ocean、Nickel×Gigs）、传闻与噪音。OXIO 收购墨西哥与 12-18/12-19 已发稿同一事件线剔除；Somalia 电子护照仅公开辩论无具体物；India SIM 强制新规无一手。本轮 0 条入选。",
+      "at": "2026-12-20T01:50:59+08:00"
+    },
+    {
+      "phase": "R0-telco-watchlist",
+      "queryCount": 2,
+      "queries": [
+        "实体 SIM 卡 采购 中标 招标公告 2026年12月 运营商",
+        "operator acquisition regulatory approval eSIM RSP platform commercial launch December 2026 SIM card supply agreement"
+      ],
+      "result": "中文 SIM 采购轮多为国内流量套餐/物联网卡服务（中国邮政南京通信卡、聊城水务手机卡、河南新业物联网卡），标的是电信服务套餐非实体 SIM 卡载体，不收；globaltenders 聚合页硬排除。并购轮 OXIO 已发、MTN 铁塔超范围、Fastweb 吸收 Vodafone Italia 为运营商集团合并但事件在窗外、意大利 AGCOM 69/26/CIR（SIM→eSIM 需身份核验）发布日期 12-10 超窗。本轮 0 条入选。",
+      "at": "2026-12-20T01:51:25+08:00"
+    },
+    {
+      "phase": "R1-缺口驱动",
+      "queryCount": 6,
+      "queries": [
+        "乌兹别克 哈萨克 俄罗斯 银行卡 发卡 个性化 EMV 2026年12月 中标",
+        "\"18 December 2026\" OR \"19 December 2026\" Saudi UAE Egypt Qatar bank card issuance payment EMV",
+        "\"18 December 2026\" OR \"19 December 2026\" Nigeria Kenya Ghana bank card issuance personalization Mastercard Visa",
+        "社保卡 制卡 个人化 中标 2026年12月 银行 卡体采购",
+        "\"18 December 2026\" OR \"19 December 2026\" banco tarjeta emisión personalización pagos México Brasil Colombia",
+        "\"December 18, 2026\" OR \"December 19, 2026\" mobile driver license mDL issuance biometric ID card award contract US state"
+      ],
+      "result": "cis/banking 全为 UzCard/HUMO 产品页；mena 全为卡管理指南与市场概览；africa 命中银联-AfriGO 双品牌卡（12-19 已发稿去重）；社保卡词命中德生科技中标建行江西 591.56 万（12-16 已投）与北京银行 2027 三代社保卡（12-14 超窗）；latam 为养老金卡发放与营销页；mDL 轮德国数字驾照 12-16 上线（12-17 已发稿去重）、英国 DVLA 测试事件 12-09 超窗。本轮 0 条入选。",
+      "at": "2026-12-20T01:52:01+08:00"
+    },
+    {
+      "phase": "R2-机构驱动",
+      "queryCount": 2,
+      "archiveDirectReads": 1,
+      "queries": [
+        "\"December 18, 2026\" OR \"December 19, 2026\" card issuance EMVCo certification contactless payment terminal launch bank",
+        "biometricupdate.com/202612 归档页直读"
+      ],
+      "result": "归档页 12-18 十条：Kiwi Access 数字 ID（12-19 已发）、Innovatrics L3 认证（12-18 已发）、NIST 深伪/VC 贿赂研究稿、Experian×Mitek 年龄核验（无具体物）、Darwinium 人事、Transmit Security 收购 AI agent 安全（不落三条链路）。X9 生物识别标准 ANSI X9.84-2026 批准日 10-15 超窗。卡发行词命中银联-AfriGO（已发）、Visa 手机 POS 10 亿笔（服务量累计不收）、Klevo Fly Wallet Apple Pay（二手解读无规模，弃）。本轮 0 条入选。",
+      "basedOn": "R1 银联-AfriGO 命中后换主体；R1 垂媒检索无果改归档直读",
+      "at": "2026-12-20T01:52:14+08:00"
+    },
+    {
+      "phase": "R3-官方一手源",
+      "queryCount": 6,
+      "queries": [
+        "site:ccgp.gov.cn 身份证 制证 采购 中标 2026年12月 OR 电子护照 OR 卡体材料",
+        "\"18 de dezembro de 2026\" OR \"19 de dezembro de 2026\" emissão cartão identidade licitação adjudicacao banco",
+        "مناقصة OR ترسية بطاقة هوية OR جواز 18 ديسمبر 2026 إصدار بطاقة بنكية",
+        "тендер OR аукцион SIM-карта OR банковская карта 18 декабря 2026 выпуск персонализация",
+        "appel d'offres OR \"Ausschreibung\" carte bancaire OR passeport 18 décembre 2026 émission personnalisation",
+        "\"December 18, 2026\" tender award smart card personalization ID card production bank card issuance contract awarded"
+      ],
+      "result": "中文 ccgp 轮最高效但多超窗/范围外：湖南电子护照一体机耗材及维保（12-16 中标，维保非设备）、公安部一所塑料制品加工 1.04 亿（定标 12-16，标的『详见招标文件』不可核且超窗）、天津身份证膜打印机 161.6 万（12-15，超窗）、榆林三合一制证设备（12-17 已发）、山西身份证原材料 5362 万（12-17 18:20，12-18 已发稿去重）。浙江制证设备维保 12-19 23:53 在窗内，入选 1 条（弱）。葡语/阿语/俄语/法语/德语轮全为招标聚合站与体育/电力标；阿语轮撞 EU 第 22 轮制裁放宽俄白发卡身份凭证（12-17 通过/12-18 生效，机制变化但属制裁法规、标的物非载体形态，弃）。英语轮 DRC 15 年身份证项目 12-14 超窗。",
+      "basedOn": "R1 社保卡中标命中转 ccgp 证件采购词；R1 银联稿转西语/阿语卡发行词；全球招标站命中转多语采购术语",
+      "at": "2026-12-20T01:52:46+08:00"
+    },
+    {
+      "phase": "R4-垂媒归档直读",
+      "queryCount": 0,
+      "archiveDirectReads": 3,
+      "queries": ["idtechwire.com 首页直读", "paymentsindustryintelligence.com 首页直读", "biometricupdate.com/202612 归档页直读"],
+      "result": "idtechwire 首页 12-18 十条中 Handwave 掌纹支付（拉脱维亚，15 个波罗的海试点，Visa 令牌化，一手 PRNewswire）入选 1 条；余为 AI agent 安全、Aadhaar 注销、EES 暂停、年龄核验等观点/范围外。paymentsindustryintelligence 首页停在 12-16（Mollie AI、Samsung-Adyen、Visa 数据中心，全已发/范围外）。biometricupdate 归档见 R2。本轮 1 条入选。R4 按历史惯例以归档直读替代 query，queryCount 为 0，如实记账。",
+      "basedOn": "R1/R3 卡证搜索无果，改读垂媒首页找独家/深度报道",
+      "at": "2026-12-20T01:52:53+08:00"
+    },
+    {
+      "phase": "R5-新兴术语",
+      "queryCount": 3,
+      "queries": [
+        "\"December 18, 2026\" OR \"December 19, 2026\" SGP.32 iSIM eSIM orchestration softPOS certification launch",
+        "\"December 18, 2026\" OR \"December 19, 2026\" mDL issuance verifiable credential pilot age assurance paper-based SIM eco-SIM launch",
+        "\"December 18, 2026\" OR \"December 19, 2026\" quantum-safe card softPOS certification PCI MPoC contactless terminal launch biometric payment card"
+      ],
+      "result": "SGP.32 轮全为 POND IoT（12-18 已投）、Scania×捷德 eSIM 分析稿、科普页；mDL 轮 Kiwi Access（已发）、英国 GDS 测试（12-09 超窗）、NIST SP1800-42 二稿（11-19 发布）；quantum-safe 轮：同亨 AT100U 无人支付终端 PCI PTS 6.0 增量认证纳入 PQC（法说会 12-16、报道 12-17 00:27，距窗口起点 12-17 01:50 差约 1.4 小时超窗，记入 verifiedButDropped）、Fiserv 后量子安全部门（今日 index 第 27 条已标注，去重）。本轮 0 条入选。telecom 行业级断供延续。",
+      "basedOn": "industryGap telecom 7/7 触发新兴术语切入；quantum-safe 词由 R3 EU 制裁轮的安全主题延伸",
+      "at": "2026-12-20T01:53:19+08:00"
+    },
+    {
+      "phase": "R6-区域补充与深挖",
+      "queryCount": 4,
+      "queries": [
+        "электронный паспорт OR удостоверение личности выдача 18 декабря 2026 биометрия Узбекистан Казахстан",
+        "\"17 de diciembre de 2026\" OR \"18 de diciembre de 2026\" cédula identidad emisión biométrica licitación banco tarjeta Argentina Chile Perú",
+        "\"18 décembre 2026\" OR \"19 décembre 2026\" émission carte identité passeport biométrique bancaire Côte d'Ivoire Sénégal Cameroun Maroc",
+        "\"19 December 2026\" bank card issuance OR eSIM launch OR biometric passport OR digital ID wallet rollout"
+      ],
+      "result": "俄语轮命中乌兹别克 12-15 注册卫生部令、允许体检用电子生物护照/ID 卡/驾照替代实体（daryo 12-17 19:00 报道），但事件日 12-15 超窗、机制变化弱（单一受理场景），弃。西语轮为证件办理指南与招标聚合站。法语轮 ECOWAS ENBIC 生物身份证作旅行证件（12-13 峰会决定、12-19 已发稿去重）。英语深挖轮命中 UnionPay×Allied Bank 巴基斯坦签卡协议（12-19，UPI-PayPak 双标卡扩展+Platinum Debit Card+T Wallet）入选 1 条（弱）；Google Wallet 12 国护照 ID Pass 无明确新变化（already supports）弃；Viettel Money×Visa 越南钱包余额海外支付不落载体形态弃；Mastercard Accept 拉美 12-16 已发跳过。",
+      "basedOn": "R1/R3 各区公开词全废，改母语与本地媒体；R2 卡发行词命中后按主体换 UnionPay 系",
+      "at": "2026-12-20T01:55:00+08:00"
+    }
+  ],
+  "verifiedButDropped": [
+    { "title": "同亨 AT100U 无人支付终端 PCI PTS 6.0 增量认证纳入 PQC", "url": "https://money.udn.com/money/story/11074/9944495", "reason": "法说会 12-16、报道 12-17 00:27，距窗口起点 12-17 01:50 差约 1.4 小时超窗；有版本号与产品名但无客户/出货量" },
+    { "title": "公安部一所塑料制品加工服务 1.04 亿中标（中国安全防伪证件研制中心）", "url": "https://www.ccgp.gov.cn/cggg/zygg/zbgg/202612/t20261216_27886859.htm", "reason": "定标 12-16 11:13 超窗；标的是『塑料制品加工服务』，详情『详见招标文件』不可核，无法确认是证件卡体材料" },
+    { "title": "天津身份证制作中心 身份证膜专用打印机 161.6 万（富士胶片 EC1100）", "url": "https://www.ccgp-tianjin.gov.cn/portal/documentView.do?method=view&id=1094765860", "reason": "中标 12-15 超窗；单台设备采购无产能/工艺变化" },
+    { "title": "湖南省公安厅电子护照一体机耗材及维保 99.9 万（雄帝科技）", "url": "https://www.ccgp.gov.cn/cggg/dfgg/cjgg/202612/t20261216_27891626.htm", "reason": "中标 12-16 超窗；标的是耗材+维保（墨盒、维修费），非设备/卡体，机制变化弱" },
+    { "title": "山西身份证原材料采购 5362 万（公安部一所）", "url": "https://www.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261217_27901976.htm", "reason": "12-17 18:20 在窗，但 12-18 supplement 已发同一事件（定标公安部一所 5362 万），去重剔除" },
+    { "title": "Fiserv Post-Quantum Security Practice", "url": "https://finance.yahoo.com/technology/ai/articles/fiserv-takes-quantum-cyber-threat-140000796.html", "reason": "今日 index 第 27 条已标注 url（Fiserv Forms Security Unit），按去重规则剔除" },
+    { "title": "银联-AfriGO 双品牌卡（尼日利亚 NIBSS）", "url": "https://cn.unionpay.com/upowhtml/cn/templates/newInfo-nosub/7885004da382485e8bde5a0ba000fdd3/20261218171551.html", "reason": "12-19 supplement 已发同一事件线，去重剔除" },
+    { "title": "Google Wallet ID Pass 支持 12 国护照", "url": "https://metaadvisor.eu/news/google-apple-eudi-digital-identity-passports-12-countries-2026-12-19", "reason": "原文为 already supports，未称 12-18 新增或扩展，不满足『首次或变化』" },
+    { "title": "乌兹别克体检接受电子证件替代实体", "url": "https://daryo.uz/en/2026/12/17/uzbekistan-introduces-mandatory-annual-medical-examinations-for-social-workers", "reason": "卫生部令 12-15 注册超窗；仅单一受理场景用既有电子证件，机制变化弱，无新载体" },
+    { "title": "Viettel Money × Visa 越南钱包海外非接+QR", "url": "https://fintechnews.sg/144158/vietnam/viettel-money-visa-international-payments/", "reason": "钱包余额走 Visa 网络，不落载体形态变化，属渠道/功能扩展，范围门偏弱" },
+    { "title": "Klevo Fly Wallet Mastercard 上线 Apple Pay", "url": "https://stockwirex.com/asx-stock-news/industrials/klv-klevo-group-fly-wallet-apple-pay-december-2026", "reason": "二手解读页、无卡量/用户数/规模，常规 Apple Pay 上线无形态变化" },
+    { "title": "德国数字驾照 i-Kfz 上线", "url": "https://welivein.de/digital-driving-licence-launch", "reason": "12-16 上线，12-17 supplement 已发（德国 i-Kfz 数字驾照），去重剔除" },
+    { "title": "EU 第 22 轮制裁放宽俄白合法居留者发卡身份凭证", "url": "https://syn.by/en/state/finance/russians-belarusians-eu-bank-cards-residence-permit", "reason": "12-17 通过/12-18 生效在窗，但属制裁法规、标的物是发卡资格非载体形态，范围门偏弱；region 亦难定" }
+  ],
+  "summary": {
+    "totalQueries": 24,
+    "archiveDirectReads": 4,
+    "originalWebFetchVerifications": 9,
+    "supplementItems": 3,
+    "itemsByCell": ["europe/banking", "apac/banking", "apac/identity"],
+    "cellsFilled": {
+      "gaps": [],
+      "cellGaps": ["europe/banking", "apac/banking"],
+      "industryGaps": ["banking"]
+    },
+    "unfilled": {
+      "gaps": ["cis", "mena", "north-america", "latam", "africa"],
+      "cellGaps": ["apac/telecom", "europe/telecom"],
+      "industryGaps": ["telecom", "identity"]
+    },
+    "notes": "三层缺口同时非空但仍满格未破：gaps 五区全零、industryGaps 三行业 7/7。入选 3 条全落 banking（1 条 cellGap europe/banking、1 条 apac/banking、1 条 apac/identity），cis/mena/north-america/latam/africa 五区与 telecom 行业仍零条。窗口起点 12-17 01:50 卡掉多条一手候选（同亨差 1.4 小时、天津/湖南/公安部一所塑料均 12-15/16 超窗），周末稿荒叠加近三天已发稿吃光窗内事件是主因。R4 queryCount=0（以归档直读替代）、R0 电信清单 2 条 query，均已如实记账，未用近义 query 凑数。"
+  }
+}

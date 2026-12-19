@@ -1,0 +1,42 @@
+{
+  "fetchedAt": "2026-12-20T01:57:00+08:00",
+  "fetchedFor": "2026-12-20",
+  "gap": ["cis", "mena", "north-america", "latam", "africa"],
+  "cellGap": ["apac/banking", "apac/telecom", "europe/banking", "europe/telecom"],
+  "industryGap": ["banking", "telecom", "identity"],
+  "items": [
+    {
+      "title": "拉脱维亚 Handwave 在里加总部上线掌纹支付，年内启动 15 个波罗的海试点",
+      "url": "https://idtechwire.com/handwave-starts-taking-palm-payments-at-its-riga-office/",
+      "publishedAt": "2026-12-18T14:00:00-05:00",
+      "industry": "banking",
+      "region": "europe",
+      "actionType": "联合部署",
+      "gateNote": "当前仅在自家总部办公室面向员工试跑，真正商用是年末至 2027Q1 的 15 个波罗的海试点，且部分银行合作的协议条款仍在谈。误差：若终审要求『已在真实商户受理』而非内部测试，本条应出局；15 个试点无一是具名受理方，接近于产品演示。9 月已扩展 Visa 令牌化集成，属既有合作的落地推进而非首次。",
+      "discoveredBy": "R4 归档页直读 idtechwire（basedOn: R1 欧洲受理端无果，改读垂媒首页）",
+      "note": "落在支付受理端：Handwave 自研掌纹读卡器，以掌纹纹路+皮下静脉双图像识别并加活体检测，开户时把卡号换成 Visa 令牌，用户空手靠手掌非接支付，经 Visa 受理平台接商户既有 POS。改变的是核验介质——从卡/手机变成人体手掌，令牌化与反欺诈叠在掌纹上。原文没说：15 个试点的具名伙伴、单笔限额、商户数与读卡器出货量，也无部署成本或用户数。一手源为 PRNewswire。"
+    },
+    {
+      "title": "银联国际与巴基斯坦 Allied Bank 签发卡协议，扩展 UPI-PayPak 联名卡并推出 platinum 借记卡与 T Wallet",
+      "url": "https://pakbanker.com/unionpay-international-and-allied-bank-strengthen-partnership-to-expand-digital-payments-in-pakistan",
+      "publishedAt": "2026-12-19T12:00:00+05:00",
+      "industry": "banking",
+      "region": "apac",
+      "actionType": "供货与合作落地",
+      "gateNote": "动作门按『供货与合作落地』记，但那是限 SIM/eSIM/RSP 的类目，用在银行卡线并不贴切，终审可能按类目不符退回。改变形态/机制的成分弱：新增 UnionPay Platinum Debit Card 卡档与 T Wallet 属产品线扩展，联名卡与 SplendorX 权益都是既有合作（2020 起）的延续。误差：全文无卡量、无发卡规模、无合同期限，只剩具名双方与两个产品名，供货合作类要求『具体物』可能判不足。",
+      "discoveredBy": "补搜 \"19 December 2026\" bank card issuance（basedOn: R2 卡发行词命中 CRDB 银联稿，同线换主体）",
+      "note": "落在发卡环节：银联国际与巴基斯坦 Allied Bank 在上海签约，签综合发卡协议加速 UPI-PayPak 双标卡、引入 UnionPay Platinum Debit Card 新卡档，另上线 T Wallet。改变的是该行银联卡产品组合——新增借记卡变体与钱包入口。原文没说：卡量、发卡目标、合同期与金额，也没说新卡是否换芯片或卡基；签约日与钱包上线日均未给，publishedAt 以报道日零点占位。与 11-22 已投『银联×传音 T Wallet 巴基斯坦』同名但主体不同，须甄别。"
+    },
+    {
+      "title": "浙江省公安厅居民身份证制作中心 2027 年制证专用设备维保成交，公安部一所 21.95 万中标",
+      "url": "https://www.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261219_27914050.htm",
+      "publishedAt": "2026-12-19T23:53:00+08:00",
+      "industry": "identity",
+      "region": "apac",
+      "actionType": "授标",
+      "gateNote": "标的是『2027 年制证专用设备维保』服务，不是制卡设备采购或卡体材料，不改变载体形态或签发机制，属既有设备的维护延续。误差：竞争性采购有效供应商只有一家转单一来源，方案与标的细节全在『详见单一来源采购文件』里不可见；终审若要求『形态/机制变化』或『可核具体物』，本条只剩采购人+中标方+金额。保留作身份证制证供应链的背景条目，不伪装成硬命中。",
+      "discoveredBy": "R3 中文采购词 ccgp（basedOn: R1 社保卡中标命中，改证件制证设备招标）",
+      "note": "落在身份证签发链的制证设备维保环节：浙江省公安厅居民身份证制作中心采购 2027 年制证专用设备维保，公安部第一研究所以 21.95 万元单一来源中标。改变的是该省制证中心 2027 年度设备维护安排，不涉及卡体材料、芯片或工艺更新。原文没说：维保覆盖哪些设备、台数与服务等级，标的详情指向未公开采购文件，也无合同起止日。与 12-17 已发公安部一所两笔证件卡体材料、11-09 山西身份证原材料是不同项目（维保 vs 材料），但主题相近，终审注意重复。"
+    }
+  ]
+}
