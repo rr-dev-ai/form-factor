@@ -1,0 +1,53 @@
+{
+  "fetchedAt": "2026-12-21T01:55:16+08:00",
+  "fetchedFor": "2026-12-21",
+  "gap": ["apac", "cis", "mena", "europe", "north-america", "latam", "africa"],
+  "cellGap": [],
+  "industryGap": ["banking", "telecom", "identity"],
+  "items": [
+    {
+      "title": "刚果（金）与加纳 Margins 签 15 年 PPP，12 月恢复国民身份证登记与签发",
+      "url": "https://www.ecofinagency.com/news-digital/1912-62028-dr-congo-to-resume-national-id-registration-under-15-year-agreement-with-ghanas-margins",
+      "publishedAt": "2026-12-19T08:17:00+00:00",
+      "industry": "identity",
+      "region": "africa",
+      "actionType": "授标",
+      "gateNote": "合同实际签于 2026-06-01，PPP 项目文件 12-05 公开、12-08 由 MyJoyOnline 转述，12-19 是本稿发布日；真正的新节点是『12 月开始恢复登记并首发身份证』，事件日与发布日不完全重合，终审按事件日判时效时须留意。距授标动作门：双方、15 年期限、3570 亿中非法郎（1.17 亿美元）政府投资计划、含卡个性化设备与核验服务均具名，但 PPP 的财务条款（Margins 出资、收入分成、政府担保）全文未披露，承接方之外的金额是政府投资而非合同额。若终审要求『合同金额本身可核』，本条只剩承接方与期限两项。",
+      "discoveredBy": "R1 缺口驱动 national ID card issuance contract awarded biometric（日期锚定 19/20 December 2026）",
+      "note": "落在身份链路的签发与个性化：ONIP 与 Margins 子公司 MIDSA 以 15 年 PPP 设计、建设、融资并共同运营全国生物识别身份系统，含数据采集、重号查重、卡个性化设备与核验服务，首张身份证免费，先金沙萨试点再扩各省。改变的是签发机制的运营方——从政府独办转为 PPP 联合运营并逐步移交技术。原文没说：Margins 具体出资额、收入分成比例、首批发卡量与制卡线产能，也未披露系统总成本。覆盖 africa 的 identity 空格。"
+    },
+    {
+      "title": "海地 ONI 在北部启用区域身份证制卡中心，结束太子港独家制卡",
+      "url": "https://www.haitilibre.org/en/news-49132-haiti-regionalization-oni-puts-an-end-to-the-monopoly-of-port-au-prince.html",
+      "publishedAt": "2026-12-17T08:09:58+00:00",
+      "industry": "identity",
+      "region": "latam",
+      "actionType": "产能与工艺",
+      "gateNote": "落成典礼在 12-18（发布于 12-17，事件日在窗内、发布日早一天，终审判时效按事件日）。距动作门：有具名机构（ONI）、投资额（30 万美元，AFD 出资 8 万、ONI 自有 22 万）、覆盖区域与物理产能描述（印刷室、技术室、仓储物流），但无单条产线卡产量、无制卡机台数与型号、无供应商名，按『产能与工艺』偏弱；更像制卡环节的地域去中心化，六类里勉强贴产能。若终审要求『卡量或设备参数可核』，本条只剩金额与机构两项，可能收紧。",
+      "discoveredBy": "R6 区域补充（日期锚定 18/19 December + biometric passport issuance contract award government Europe Africa）",
+      "note": "落在身份链路的制卡与分发：ONI 在 Cap-Haïtien 的 Vaudreuil 行政综合体启用 CRICIN 区域制卡中心，30 万美元（法国开发署 AFD 经 Poto Mitan 出资 8 万，ONI 自有 22 万），服务北部、东北、西北及上阿蒂博尼特、上中部各省，含印刷室、技术室、仓储与行政办公。改变的是制卡的地理结构——过去全国身份证只在太子港印制，现下放区域中心以缩短分发链、降低断供风险。原文没说：新中心制卡机台数、日/月产能、制卡设备供应商，另三个已宣布中心（Les Cayes、Saint-Marc、纽约）无上线日期。4—11 月全国签发 46.06 万张（月均 5.76 万）是背景基数，非本中心产能。覆盖 latam 的 identity 空格。"
+    },
+    {
+      "title": "斐济在悉尼启用电子护照生物采集套件，受理 10 万旅澳侨民申请",
+      "url": "https://www.fijitrade.org/news-publication/launch-of-epassports-in-australia/",
+      "publishedAt": "2026-12-20T00:00:00+12:00",
+      "industry": "identity",
+      "region": "apac",
+      "actionType": "联合部署",
+      "gateNote": "套件在悉尼『周五』上线（12-18），12-20 发布；受理方为斐济驻悉尼总领馆与贸易委员会，属签发端官方机构，市场（澳大利亚、10 万侨民、60 万在 NSW）明确。距动作门：有具名受理方、落地市场与生物采集/芯片防 skimming 机制，但无护照芯片型号、采集设备供应商、发卡量与时间表细节；二期华盛顿/布鲁塞尔/阿布扎比/东京只列名单无日期。若终审要求『迁移到可商用产品且有产能参数』，本条偏轻，按受理端新增采集点收较稳。",
+      "discoveredBy": "R6 区域补充 20/21 December 2026 ID card passport issuance enrollment launched government",
+      "note": "落在身份链路的受理/采集端：斐济在悉尼总领馆启用新电子护照登记套件，用于采集生物数据并受理旅澳 10 万斐济公民（NSW 6 万）的护照申请；此前已在惠灵顿、伦敦高压专员公署上线同类套件，二期将在华盛顿、布鲁塞尔、阿布扎比、东京设点。改变的是采集受理的地理覆盖——从需在斐济本地办理扩展到海外使领馆现场采集并直传。原文强调电子护照芯片防篡改与防 skimming，但不披露芯片规格、采集设备厂商、单套件的产能与预算。覆盖 apac 的 identity 空格。"
+    },
+    {
+      "title": "邮储银行广东分行采购 346 台社保卡即时制卡机，德生、楚天龙、东信和平中标",
+      "url": "https://www.chinapost.com.cn/cn/report/2612/6090-1.htm",
+      "publishedAt": "2026-12-18T00:00:00+08:00",
+      "industry": "banking",
+      "region": "apac",
+      "actionType": "授标",
+      "gateNote": "中标公示 12-19、页面发布 12-18，均在窗内。授标三要素齐全：采购方（邮储广东分行）、标的（346 台即时制卡机，柜式/便携式分列）、承接方（德生科技、楚天龙、东信和平）与单价（柜式 3.22 万—4.88 万、便携 1.78 万—2.30 万）均可核，总金额未直接给出但可按单价×数量推算。这是社保卡制卡设备的采购，载体在支付链路的发卡/个性化端，符合『采购与订单』口径。无明显剔除风险；若终审要求项目总金额明示，本条需按单价与台数自行加总。",
+      "discoveredBy": "R2 机构驱动 + R3 中文采购词（社保卡 银行卡 制卡 中标 2026-12-18/19）",
+      "note": "落在支付链路的制卡/个性化：邮储银行广东省分行采购 2026—2027 年社保卡即时制卡机 346 台，其中省分行 93 台（柜式 18、便携 75）、省分公司 253 台全为便携式。德生科技、楚天龙、东信和平三家中标，柜式单价（含税）分别 4.88 万、4.498 万、3.2205 万元，便携式 1.78 万、2.30 万、1.8645 万元。改变的是即时制卡设备的布点规模与供应商份额——便携机型占 328/346，指向网点/外拓现场发卡。原文没说：三家各自中标台数分配、合同总金额、设备型号与产能（卡/小时）、交付时间表。覆盖 apac 的 banking 空格。"
+    }
+  ]
+}

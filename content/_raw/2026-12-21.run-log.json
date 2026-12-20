@@ -1,0 +1,142 @@
+{
+  "fetchedFor": "2026-12-21",
+  "startedAt": "2026-12-21T01:50:50+08:00",
+  "finishedAt": "2026-12-21T01:55:16+08:00",
+  "gate": {
+    "indexFile": "content/_raw/2026-12-21.index.json",
+    "indexExists": true,
+    "fetchedFor": "2026-12-21",
+    "items": 22,
+    "checkedAt": "2026-12-21T01:50:50+08:00",
+    "passed": true
+  },
+  "matrix": {
+    "command": "node scripts/build-matrix.mjs 2026-12-21",
+    "counted": 0,
+    "excluded": {
+      "published": 0,
+      "outOfWindow": 0,
+      "noDate": 3,
+      "lowConfidence": 19
+    },
+    "gaps": ["apac", "cis", "mena", "europe", "north-america", "latam", "africa"],
+    "cellGaps": [],
+    "industryGaps": ["banking", "telecom", "identity"],
+    "at": "2026-12-21T01:50:58+08:00"
+  },
+  "phases": [
+    {
+      "phase": "R0-gnews",
+      "queryCount": 1,
+      "queries": ["node scripts/fetch-gnews.mjs 2026-12-21"],
+      "result": "16 条线索（queries 6 / parsed 75 / kept 17 / pruned 14 / deduped 1）。几乎全为运营商并购（Bouygues/Orange/Free 收购 SFR 217 亿美元、OXIO 完成收购 Movistar Mexico、Fastweb 吸收 Vodafone Italia、MTN×IHS Towers 延期）、SIM 换补卡教程（Nepal Telecom、印度 SIM 强制论）、旅游 eSIM 与传闻。SFR 收购 12-20 已发（telecom-01）；OXIO 11-29/11-30 已多次作为超窗弃用；Somalia 电子护照仅公开辩论无具体物。本轮 0 条入选。",
+      "at": "2026-12-21T01:51:06+08:00"
+    },
+    {
+      "phase": "R0-telco-watchlist",
+      "queryCount": 2,
+      "queries": [
+        "SIM card eSIM tender award operator contract December 19/20 2026",
+        "operator SIM card supply contract awarded million cards personalization December 18/19 2026"
+      ],
+      "result": "命中鄂尔多斯供电 SIM 租赁框架（12-17，179.4 万，服务期 2027 全年，属物联网卡租赁非载体采购）、铜仁无线电管理局 9 张 SIM＋终端（12-17）、上海铁路公安局通讯服务成交（12-18，中国电信，17.97 万，服务非卡体）、坦桑尼亚 TIE 手机采购（12-18）、SFR 收购（12-20 已发）。telecom 继续零条入选，旅游 eSIM 与运营商并购占满结果位。",
+      "at": "2026-12-21T01:52:26+08:00"
+    },
+    {
+      "phase": "R1-缺口驱动",
+      "queryCount": 6,
+      "basedOn": "matrix gaps 七区全列、cellGaps 空、三行业 7/7，按区＋链路产品词发，日期锚定 18—20 日",
+      "queries": [
+        "社保卡 制卡 个人化 中标 2026年12月 采购",
+        "\"19 December 2026\" OR \"20 December 2026\" national ID card issuance contract awarded biometric",
+        "\"19 December 2026\" OR \"20 December 2026\" card personalization issuance contract bank EMV",
+        "\"19 December 2026\" OR \"20 December 2026\" SIM card eSIM tender award operator contract",
+        "身份证 制证 采购 中标 单一来源 2026-12-19 OR 2026-12-18 公安部 第一研究所 卡体",
+        "\"18 December 2026\" biometric passport OR identity card issuance contract award government Europe Africa"
+      ],
+      "result": "命中多为 12-14/15/17 出窗公告（德生科技江西社保卡 591.56 万、山西身份证原材料 5362 万、天津身份证设备 161.6 万、塑料制品加工 1.04 亿），浙江制证设备维保 21.95 万（12-19 发布）为纯维保延续。印尼 InterBio 400 万 ABIS 许可（12-16）与 12-18 已发同线。可用：DR Congo×Margins 15 年 PPP（12-19，含卡个性化设备）。其余落在聚合页与产品页。",
+      "at": "2026-12-21T01:53:10+08:00"
+    },
+    {
+      "phase": "R2-机构驱动",
+      "queryCount": 4,
+      "basedOn": "R1 中文采购词命中但多为出窗，改走发卡处理商与银行官网/新闻室直查",
+      "queries": [
+        "\"December 19 2026\" OR \"December 20 2026\" EMVCo certification card OR softPOS OR tokenization issuer processor launch",
+        "\"December 18 2026\" OR \"December 19 2026\" bank credit union new card program issuer processor Enfuce Velera CorServ Marqeta Fiserv FIME",
+        "\"19 December 2026\" debit card launch contactless EMV bank issuer Europe Asia launch new card",
+        "社保卡 银行卡 制卡 personalization 中标 2026年12月18日 OR 12月19日 采购结果"
+      ],
+      "result": "发卡处理商查询全为统计页/产品页（Embedded Finance Index、foresightiq、simplifylabs、lidX SoftPOS）。Visa Tap to Phone 10 亿笔为服务量盘点非形态变化。UnionPay×Allied Bank 巴基斯坦 Platinum Debit（12-19/20）与 12-20 supplement 已投同线，剔除。可用：邮储银行广东分行 346 台即时制卡机中标（12-18/19，三家单价齐全）。",
+      "at": "2026-12-21T01:54:05+08:00"
+    },
+    {
+      "phase": "R3-官方一手源",
+      "queryCount": 3,
+      "basedOn": "R1/R2 中文采购词有效，沿用并补葡语采购术语；卡塔尔招标页打不开",
+      "queries": [
+        "\"18 de dezembro de 2026\" OR \"19 de dezembro de 2026\" emissão cartão personalização contrato licitação banco",
+        "身份证 制证 采购 中标 单一来源 公安部第一研究所 2026-12-18/19",
+        "monaqasat 794/2026 安全印刷材料 智能卡 招标 19/12/2026"
+      ],
+      "result": "葡语命中坦桑尼亚 UnionPay×CRDB（12-18，12-19 已发同线）、卡塔尔 794/2026 安全印刷材料招标（含智能卡活动代码，公告 19/12，但 monaqasat 页面 WebFetch 打不开，按硬排除弃用）。中文采购词命中均为已发/超窗。本轮 0 条入选。",
+      "at": "2026-12-21T01:54:30+08:00"
+    },
+    {
+      "phase": "R4-行业垂直媒体",
+      "queryCount": 0,
+      "archiveReads": 3,
+      "basedOn": "R1—R3 聚合页多为已发/出窗，改读垂媒归档页直取一手",
+      "archives": [
+        "https://www.biometricupdate.com/202612",
+        "https://paymentsindustryintelligence.com/",
+        "https://idtechwire.com/"
+      ],
+      "result": "biometricupdate /202612 停在 12-19，前四条（数字身份关键基建、FinCEN 3190 亿、德国 facial recognition、Infinite×Socure）今日 index 均已标注；其余为 deepfake/VC 行贿/观点稿。paymentsindustryintelligence 停在 12-20，Airwallex、Revolut、Stockpile 三条今日 index 已标注，Mollie/Samsung-Adyen/Visa 数据中心均 12-16 已发。idtechwire 停在 12-18，Kiwi Access 12-19 已发、Innovatrics 12-18 已发、Handwave 12-20 已投。本轮 0 条入选。",
+      "at": "2026-12-21T01:54:50+08:00"
+    },
+    {
+      "phase": "R5-新兴术语",
+      "queryCount": 1,
+      "basedOn": "telecom 行业级断供，试新兴术语轮找 RSP/SGP.32 产品化节点",
+      "queries": ["SGP.32 eIM iSIM eSIM orchestration launch December 2026 GSMA certification"],
+      "result": "命中 POND IoT SGP.32（12-15/16，11-10 已投同线）、G+D×Rivian×AT&T SGP.32（2026-03 旧稿）、Scania eSIM 综述。telecom 连续第 22 天公开新闻流无对应新事件，本轮 0 条入选。",
+      "at": "2026-12-21T01:55:00+08:00"
+    },
+    {
+      "phase": "R6-区域补充",
+      "queryCount": 5,
+      "basedOn": "前五轮 gaps 区仅 apac/latam/africa 有果，cis/mena/europe/north-america 仍空，换母语与本地主体重发",
+      "queries": [
+        "\"19 de diciembre de 2026\" OR \"20 de diciembre de 2026\" tarjeta emisión personalización contrato banco",
+        "\"18 December 2026\" OR \"December 19 2026\" national ID card personalization contract signed chip biometric UAE Saudi Jordan Egypt Qatar",
+        "\"20 December 2026\" OR \"21 December 2026\" ID card passport issuance personalization enrollment launched government",
+        "\"December 19 2026\" debit card launch contactless EMV bank issuer Europe Asia",
+        "laospost Laos mobile digital ID registration Vientiane December 20 2026"
+      ],
+      "result": "西语拉美全为银行产品页/促销。海地 ONI 区域制卡中心（12-18 落成、30 万美元、AFD 出资）入选；斐济悉尼电子护照生物采集套件（12-18 上线、12-20 发布）入选。老挝万象移动数字身份登记无具体物（无卡量/供应商/规模）弃用。南非 GPW 电子护照招标发布于 12-15，超 72h 窗弃用。mena/europe/north-america 无新硬线索。",
+      "at": "2026-12-21T01:55:16+08:00"
+    }
+  ],
+  "verifiedButDropped": [
+    {"title": "UnionPay×Allied Bank 巴基斯坦 Platinum Debit 签卡协议", "url": "https://startupply.io/newsroom/unionpay-and-allied-bank-sign-card-deal-add-platinum-debit-card-for-pakistan", "reason": "12-20 supplement 已投同线（UPI-PayPak 双标卡＋Platinum Debit），去重剔除"},
+    {"title": "Ethio telecom×Mastercard×Dashen Bank telebirr 虚拟卡＋Pay Local", "url": "https://thepaypers.com/payments/news/ethio-telecom-mastercard-and-dashen-bank-launch-telebirr-virtual-card", "reason": "12-18-banking-01 已发同线，去重剔除"},
+    {"title": "坦桑尼亚 UnionPay×CRDB SimBanking 发实体卡与虚拟预付卡", "url": "https://www.channelnewsasia.com/media-release/unionpay-international-launch-physical-debit-and-virtual-prepaid-cards-simbanking-app-boost-tanzania-china-trade-and-travel-6725486", "reason": "12-19-banking-03 已发同线，去重剔除"},
+    {"title": "法国三运营商收购 SFR 203.5 亿欧元约束性协议", "url": "https://www.bez-kabli.pl/en/sfr-buyers-sign-e20-35-billion-deal-to-split-french-mobile-network", "reason": "12-20-telecom-01 已发同线，去重剔除"},
+    {"title": "南非 GPW 生物电子护照生产线招标 GPW-2026/27-10", "url": "https://www.itweb.co.za/article/top-ict-tenders-gpw-prepares-for-biometric-e-passports/WnpNgq21D8RMVrGd", "reason": "报道 12-15，早于 72h 窗起点 12-18 01:50，超窗"},
+    {"title": "卡塔尔 794/2026 安全与门禁印刷材料三年招标", "url": "https://monaqasat.mof.gov.qa/TendersOnlineServices/TenderDetails/657041", "reason": "原文 WebFetch fetch failed 打不开，按硬排除弃用"},
+    {"title": "老挝万象移动数字身份证登记", "url": "https://laospost.com/laos-expands-mobile-digital-identification-card-registration-across-vientiane-capital-districts", "reason": "无卡量/供应商/规模等具体物，不达补位最低判据"},
+    {"title": "印尼 InterBio 400 万 ABIS 许可第三份", "url": "https://www.biometricupdate.com/202612/interbio-wins-contract-for-4m-additional-biometric-licenses-for-indonesias-national-id", "reason": "12-18 已发（印尼 Dukcapil 400 万 ABIS 授权），去重剔除"},
+    {"title": "Stripe Vault 支付凭证存储", "url": "https://stablecoin.club/daily", "reason": "仅聚合页摘要，官网原文 URL 返回 404，无法 WebFetch 核对，弃用"}
+  ],
+  "summary": {
+    "candidatesFound": 4,
+    "gapsFilled": ["africa/identity", "latam/identity", "apac/identity", "apac/banking"],
+    "gapsUnfilled": {
+      "regions": ["cis", "mena", "europe", "north-america"],
+      "industries": ["telecom"],
+      "note": "七区全空中只落到 apac、latam、africa 三区；telecom 七区零条，行业级断供延续约第 22 天；cellGaps 为空（被 gaps 吸收）"
+    },
+    "clockNote": "R0/R1/R2/R3/R4/R5/R6 每轮结束均有 date -Iseconds 实测；总耗时约 4 分 26 秒，预算 30 分钟未用满，瓶颈是源侧供给与周末稿荒。R4 以三次归档页直读替代 query（queryCount=0），已如实记账，未用近义 query 凑数。"
+  }
+}
