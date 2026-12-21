@@ -1,0 +1,31 @@
+{
+  "fetchedAt": "2026-12-22T01:55:11+08:00",
+  "fetchedFor": "2026-12-22",
+  "gap": ["apac", "cis", "mena", "europe", "north-america", "latam", "africa"],
+  "cellGap": [],
+  "industryGap": ["banking", "telecom", "identity"],
+  "items": [
+    {
+      "title": "Authsignal 推出便携 Identity Terminal，把数字凭证核验与支付受理合到一台终端",
+      "url": "https://www.biometricupdate.com/202612/authsignal-introduces-digital-id-verification-terminal-for-in-person-transactions",
+      "publishedAt": "2026-12-21T12:14:00-05:00",
+      "industry": "identity",
+      "region": "global",
+      "actionType": "产品化节点",
+      "gateNote": "落在身份链路受理侧：把原来只在手机钱包里的 mDL／数字凭证核验，做成一台带屏便携终端，支持 NFC／蓝牙／QR 出示、电子护照核验、选择性披露（只证明已满 18 岁），并可选本机人脸比对＋支付处理，可通过 Terminal API 接入 POS。有明确产品名（Identity Terminal）、形态参数（触控屏、Wi-Fi/4G、独立或接 POS）与标准（ISO 18013-5/-7、OpenID4VP）。离动作门的差距：公司只提供 early access，未给出具名采购方、落地市场、装机量与单价；合作方 Bustle 是酒店软件商、iProov 提供人脸比对，均非运营方或受理机构的采购落地。新西兰 Kiwi Access 与 NEC/Verifone 8 万台终端的核验是同源背景，非本产品已部署规模。终审若按「无具名受理方＋无规模」收紧，可能刷掉。",
+      "discoveredBy": "归档页直读：biometricupdate 首页 12-21 条目（R4 归档页直读）",
+      "note": "落在身份链路的受理环节，载体是便携核验终端而非卡或证件本身。机制变化在于把数字凭证的密码学核验、签发方验真与撤销检查放到服务端，终端负责 NFC/QR 取凭证、可选本机人脸比对，并在同一台设备上完成支付受理，POS 可在交易前发起身份核验并拿回结果。这改变了线下受理必须分别摆一台读卡终端和一台 POS 的格局。原文没说：终端的具名采购方、单价、已装机数量与具体落地市场，只说与酒店软件商 Bustle 合作做年龄核验并开放 early access；与 iProov 的人脸比对、Kiwi Access 支持属能力描述，不是已签约规模。"
+    },
+    {
+      "title": "波兰众议院通过欧洲数字身份钱包法案，mObywatel Europa 进入认证与通报阶段",
+      "url": "https://idtechwire.com/polands-sejm-passes-european-digital-identity-wallet-bill/",
+      "publishedAt": "2026-12-21T00:00:00+01:00",
+      "industry": "identity",
+      "region": "europe",
+      "actionType": "标准与认证",
+      "gateNote": "落在身份链路的签发侧（国家钱包凭证的签发与跨境出示）。可核事实：众议院 238:22 通过、168 弃权，数字事务部负责提供波兰版 EUDI 钱包并命名 mObywatel Europa，mObywatel 现有 1350 万用户，108 家机构申请参加 9 月起的测试（81 家在波兰、27 家在欧盟其他地区）。离动作门的差距：这是立法程序节点，不是规范版本发布或认证落地；法案还要过参议院，钱包也尚未完成认证与对欧委会通报，签发未上线。若终审按「只有立法通过、无签发日与技术参数」收紧，本条可能只作背景；留作 europe/identity 全线空白期的候选，不伪装成硬命中。",
+      "discoveredBy": "归档页直读：idtechwire 首页 12-21 条目（R4 归档页直读）",
+      "note": "落在身份凭证的签发与跨境受理环节。机制变化是把国家身份证 App 的凭证按欧盟 EUDI 钱包框架对外签发，设立依赖方登记册，允许在其他成员国向企业与政府机构出示身份、职业资格与合格电子签名，并做选择性披露（核验年龄而不暴露完整生日与地址）；mObywatel 现有功能无论是否启用欧洲钱包都继续可用。原文没说：钱包上线日期、认证完成时间、发卡量与预算；数字事务部长 Gawkowski 明说仍需完成认证并通报欧委会，旅行仍须实体证件。众议院投票在 12-18、idtechwire 12-21 报道无时刻，publishedAt 以当地零点占位，均在窗内，交终审确认。"
+    }
+  ]
+}

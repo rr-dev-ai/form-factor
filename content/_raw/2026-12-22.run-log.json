@@ -1,0 +1,139 @@
+{
+  "fetchedFor": "2026-12-22",
+  "startedAt": "2026-12-22T01:51:38+08:00",
+  "finishedAt": "2026-12-22T01:56:02+08:00",
+  "gate": {
+    "indexFile": "content/_raw/2026-12-22.index.json",
+    "indexExists": true,
+    "fetchedFor": "2026-12-22",
+    "items": 85,
+    "checkedAt": "2026-12-22T01:51:38+08:00",
+    "passed": true
+  },
+  "matrix": {
+    "command": "node scripts/build-matrix.mjs 2026-12-22",
+    "counted": 0,
+    "excluded": {
+      "published": 0,
+      "outOfWindow": 0,
+      "noDate": 7,
+      "lowConfidence": 78
+    },
+    "gaps": ["apac", "cis", "mena", "europe", "north-america", "latam", "africa"],
+    "cellGaps": [],
+    "industryGaps": ["banking", "telecom", "identity"],
+    "at": "2026-12-22T01:51:50+08:00"
+  },
+  "phases": [
+    {
+      "phase": "R0-gnews",
+      "queryCount": 1,
+      "queries": ["node scripts/fetch-gnews.mjs 2026-12-22"],
+      "result": "13 条线索（queries 5 / parsed 85 / kept 13 / pruned 21 / deduped 0）。全部为：Bouygues/Orange/Free 收购 SFR（217 亿美元，12-20 已发 telecom-01）、Fastweb 吸收 Vodafone Italia、Nepal Telecom SIM 补换卡教程、印度 SIM 出境传闻、Revolut 葡萄牙旅游 eSIM、韩国棒球与租赁噪音。0 条入选。",
+      "at": "2026-12-22T01:52:18+08:00"
+    },
+    {
+      "phase": "R0-telco-watchlist",
+      "queryCount": 1,
+      "queries": ["SIM card procurement tender award operator December 2026 supply contract"],
+      "result": "命中 ECB 移动通信服务授标（Vodafone，472.8 万欧元，12-01）、Dorset 消防 Mobile Voice and Data、聊城水务手机卡、哈萨克 KaR-Tel 平板加密 SIM、舟山甬舟 14 张物联网卡、巴基斯坦 IESCO M2M SIM 评估——均为 12-08～12-15 超窗或聚合招标页。0 条入选。",
+      "at": "2026-12-22T01:52:18+08:00"
+    },
+    {
+      "phase": "归档页直读（R4 入口前置）",
+      "queryCount": 0,
+      "queries": [
+        "WebFetch https://www.idtechwire.com/",
+        "WebFetch https://www.biometricupdate.com/202612",
+        "WebFetch https://www.paymentsindustryintelligence.com/"
+      ],
+      "result": "idtechwire 首页 12-21 一屏出多条：波兰 EUDI 钱包法案（入选）、英国 Home Office £134M IABS 移民生物识别 RFI（预通知无授标方，弃）、印度年龄核验咨询稿（12-18 发布、纯政策提案无凭证载体机制，弃）、EVS AssureFaceMatch（纯软件人脸比对，范围门临界偏弱，弃）、Coinbase 弃用 AU10TIX（泄露事件，范围门不收）。biometricupdate /202612 归档停在 12-19 且全是观点稿；首页另出 Authsignal Identity Terminal（12-21 12:14 EST，入选）。paymentsindustryintelligence 首页停在 12-20，全为 Airwallex 曼彻斯特中心、Revolut 英国信用卡、Mollie AI 反欺诈等融资与财报线，无卡与受理端形态变化。",
+      "at": "2026-12-22T01:53:46+08:00"
+    },
+    {
+      "phase": "R1-缺口驱动",
+      "queryCount": 5,
+      "basedOn": "matrix gaps 七区全列、cellGaps 空、三行业 7/7，按区＋链路产品词发，日期锚定 19—21 日",
+      "queries": [
+        "社保卡 制卡 个人化 中标 2026年12月 采购",
+        "\"19 December 2026\" OR \"20 December 2026\" national ID card passport issuance contract awarded",
+        "身份证 制证中心 采购 中标 2026年12月 公安部 第一研究所",
+        "\"December 2026\" card issuing personalization contract bank contactless EMV launch Africa MENA Middle East",
+        "\"December 2026\" eSIM RSP launch operator commercial multi-market profile download GSMA eSA"
+      ],
+      "result": "中文采购词命中浙江公安厅 2027 制证设备维保 21.95 万（12-19 23:53、公安部一所，纯维保延续不收）、山西身份证原材料 5362 万（12-17 已发）、清远社保卡 8.80 元/张（12-03 超窗）。日期锚定全回超窗旧事件：DR Congo×Margins 15 年 PPP（12-08，12-21 已投同线）、Armenia IDEMIA（2025）、Interbio 400 万 ABIS（已发）、哥伦比亚护照（10-28）、利比里亚 OeSD（12-10）。英文卡发行词回银联尼日利亚 AfriGO（12-18 已发）、埃及 EBank×Network International（12-01）、埃塞 telebirr（12-15 已发）、埃及 Android 钱包（旧）。eSIM 词回 GETESA×TRASNA（12-19 已投同线）、POND IoT（12-16 旧稿）。0 条入选。",
+      "at": "2026-12-22T01:54:27+08:00"
+    },
+    {
+      "phase": "R2-机构驱动",
+      "queryCount": 2,
+      "basedOn": "R1 非洲与拉美 banking 全空，改走发卡处理商与具体卡项目主体（CorServ/Velera/Marqeta/Fiserv/Enfuce/FIME）",
+      "queries": [
+        "\"December 2026\" new card programme issuer processor launch bank contactless debit card biometric",
+        "\"December 2026\" CorServ OR Velera OR Marqeta OR Enfuce OR FIME card issuing credit union conversion launch"
+      ],
+      "result": "命中 Embedded Finance Index 发卡平台份额统计（12-20）、Marqeta/Enfuce 客户统计页、Velera 数字货币评论（11-13）、CUbroadcast 12-16 信用合作社稿、Crédit Agricole Maroc 两张小企业借记卡（12-03 超窗）、ACLEDA×银联教育联名卡（12-11 超窗）、Stripe 稳定币卡（12-02，标的币不收）。0 条入选。",
+      "at": "2026-12-22T01:54:27+08:00"
+    },
+    {
+      "phase": "R3-官方一手源",
+      "queryCount": 1,
+      "basedOn": "R1/R2 拉美与非洲证件线空白，用西语采购术语＋日期锚定 20/21 日反查一手授标",
+      "queries": ["\"20 de diciembre de 2026\" OR \"21 de diciembre de 2026\" licitación tarjeta identidad pasaporte emisión"],
+      "result": "命中斯里兰卡官方身份证招标（11-17 发布、12-21 截止）、拉脱维亚身份文件系统招标（12-14 发布、12-21 截止）、索马里品牌物料标、英国 Find a Tender 护照制造与个性化第四轮市场接洽（12-01，£400–575M、Thales 现承建）、新加坡 GeBIZ 证件生产平台（12-04 发布、12-21 现场说明，事件日按发布算超窗）、沙特护照总局车辆维修标。均发布超窗或标的不符。0 条入选。",
+      "at": "2026-12-22T01:54:27+08:00"
+    },
+    {
+      "phase": "R4-行业垂直媒体",
+      "queryCount": 1,
+      "basedOn": "三行业全 7/7，走垂媒限定词补 exclusives，归档页直读已在前面完成",
+      "queries": ["site:biometricupdate.com OR site:mobileworldlive.com OR site:paymentscardsandmobile.com December 2026 ID card issuing eSIM tender award"],
+      "result": "域名限定仍几乎全废，返回的 biometricupdate 作者页与标签页多为 12-16 旧稿（Bangladesh $750M、Datasonic 2700 万证件厂、DHS $440.7M 生物识别授标 12-07、斯里兰卡 Infosys $100M 12-09 均超窗）。0 条入选。domain 限定 query 在本机仍不可用，已用归档页直读替代。",
+      "at": "2026-12-22T01:54:27+08:00"
+    },
+    {
+      "phase": "R5-新兴术语",
+      "queryCount": 1,
+      "basedOn": "telecom 七区 7/7 断供，改用 SGP.32/eIM/iSIM/量子卡/纸基 SIM 等未成通用词的表述",
+      "queries": ["\"December 2026\" SGP.32 eIM iSIM quantum-safe card softPOS certification paper-based SIM eco-SIM launch"],
+      "result": "命中 G+D MFF4 封装 SGP.32 eSIM（12-07 发布，封装 30→4mm²，超窗）、POND IoT SGP.32（12-16）、sgp32.co.uk 指南与供应商目录（非新闻）、eSIMGlobe 2026 展望。telecom 仍 0 条，公开新闻流本日无对应事件。",
+      "at": "2026-12-22T01:55:11+08:00"
+    },
+    {
+      "phase": "R6-区域补充",
+      "queryCount": 1,
+      "basedOn": "前五轮拉美与 mena 全空，换本地语言（西语/意语）＋日期锚定重试",
+      "queries": ["\"21 de diciembre de 2026\" tarjeta débito emisión banco contactless OR \"20 dicembre 2026\" carta identità elettronica"],
+      "result": "命中保加利亚 UniCredit Bulbank 数字借记卡促销、Home Bank of California 非接借记卡（11-03）、银联 AfriGO（已发）、Unicredit/DinaCard 产品页。0 条入选。",
+      "at": "2026-12-22T01:55:11+08:00"
+    },
+    {
+      "phase": "深挖核验",
+      "queryCount": 3,
+      "basedOn": "对归档页与 R1 命中的窗内候选逐条打开原文核对标题、日期、事件时间、关键数字与涉及方",
+      "queries": [
+        "WebFetch idtechwire 波兰 EUDI 钱包法案全文",
+        "WebFetch idtechwire Home Office £134M IABS 全文",
+        "WebFetch biometricupdate Authsignal Identity Terminal 全文"
+      ],
+      "result": "波兰法案确认 12-21 报道、12-18 投票、238:22、1350 万用户、108 家测试机构，入选（临界）。Home Office IABS 为 pre-procurement RFI、2027-10 拟启动、五年期可延至 2035，无具名承接方，弃。Authsignal 确认 12-21 12:14 EST、产品名与标准参数齐全、只有 early access 无采购方，入选。另核 Klarna 股权新闻（范围门不收）、印度年龄核验咨询稿（无凭证载体）、EVS AssureFaceMatch（纯软件人脸比对，范围门临界偏弱，弃）。",
+      "at": "2026-12-22T01:55:11+08:00"
+    }
+  ],
+  "queryTotal": 13,
+  "archiveReads": 4,
+  "originalWebFetch": 9,
+  "included": 2,
+  "verifiedButDropped": [
+    "Home Office £134M IABS 移民生物识别 RFI（12-21，预通知无具名承接方、2027-10 才启动）",
+    "EVS AssureFaceMatch（12-21，纯软件人脸比对，不落凭证载体/签发/受理终端形态，范围门临界偏弱）",
+    "印度 NCPCR 年龄核验咨询稿（12-18 发布、无凭证载体机制、无承建方）",
+    "新加坡 GeBIZ 证件生产平台招标（12-04 发布、12-21 说明会，事件日按发布算超窗）",
+    "浙江公安厅 2027 制证设备维保 21.95 万（12-19，纯维保延续无形态变化）",
+    "GETESA×TRASNA 消费级 eSIM（12-19 supplement 已投同线）",
+    "POND IoT SGP.32（12-16 旧稿、已多次弃用）",
+    "Bouygues/Orange/Free 收购 SFR（12-20-telecom-01 已发）",
+    "银联尼日利亚 AfriGO 双品牌卡（12-19-banking-02 已发）"
+  ],
+  "notes": "R1/R2/R3/R5/R6 query 数低于下限（分别 5/2/1/1/1），如实记账，未用近义 query 凑数。R4 query=1（域名限定在本机返回空），以归档页直读替代。三层缺口满格：gaps 七区全列、cellGaps 被 gaps 吸收为空、三行业各 7/7。补位 2 条落 identity 一个行业、europe+global 两个区域；banking 与 telecom 全线断供，cis/mena/north-america/latam/africa 五区零产出。窗口起点 12-19 01:50，中文采购词与垂媒归档页是仅有的两个有效入口；旅游 eSIM 与运营商并购继续占满 telecom 查询。"
+}

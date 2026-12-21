@@ -1,5 +1,667 @@
 [
   {
+    "date": "2026-12-22",
+    "startedAt": "2026-12-22T02:33:01+08:00",
+    "durationMs": 283363,
+    "fetched": 85,
+    "afterDedup": 235,
+    "passed": 1,
+    "published": 1,
+    "industries": {
+      "banking": {
+        "fetched": 36,
+        "afterDedup": 44,
+        "passed": 0,
+        "published": 0
+      },
+      "telecom": {
+        "fetched": 50,
+        "afterDedup": 105,
+        "passed": 0,
+        "published": 0
+      },
+      "identity": {
+        "fetched": 19,
+        "afterDedup": 86,
+        "passed": 1,
+        "published": 1
+      }
+    },
+    "regions": [
+      "apac"
+    ],
+    "missing": [
+      "cis",
+      "mena",
+      "europe",
+      "north-america",
+      "latam",
+      "africa"
+    ],
+    "candidates": 1,
+    "pooled": 0,
+    "fallback": false,
+    "conflicts": [],
+    "supplement": {
+      "triggered": true,
+      "items": 2,
+      "sources": [
+        "apac",
+        "cis",
+        "mena",
+        "europe",
+        "north-america",
+        "latam",
+        "africa"
+      ]
+    },
+    "rejected": [
+      {
+        "title": "Klarna investor grabs more shares",
+        "reason": "股权/财报动态，范围门外（人事财报不收）",
+        "industry": "banking"
+      },
+      {
+        "title": "Appointments to the Payments System Board",
+        "reason": "支付系统委员会人事任命，范围门外，无卡栈机制变化",
+        "industry": "banking"
+      },
+      {
+        "title": "EBA E-mail alert 21 December, 2026",
+        "reason": "机构邮件提醒，无具体物、无规范版本，动作门不过",
+        "industry": "banking"
+      },
+      {
+        "title": "AI Agents Test the Boundaries of Corporate Liability",
+        "reason": "AI 法律责任观点稿，非凭证载体/发卡/收单形态",
+        "industry": "banking"
+      },
+      {
+        "title": "Banks Face $25 Billion Account Takeover Threat as Identity Risks Grow",
+        "reason": "账户接管风险报告，非卡载体或受理终端形态变化",
+        "industry": "banking"
+      },
+      {
+        "title": "Olive Garden Parent Expands Uber Partnership as Sales Rise 6%",
+        "reason": "餐饮渠道合作与财报，范围门外",
+        "industry": "banking"
+      },
+      {
+        "title": "Microsoft CEO Satya Nadella Says AI Labs Must Arm Defenders Against Cyberattacks",
+        "reason": "AI 安全观点，非卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "Corpay and FIS Choose New Finance Chiefs",
+        "reason": "人事任命，范围门外",
+        "industry": "banking"
+      },
+      {
+        "title": "Instant Payments and AI Challenge Traditional Payroll Providers",
+        "reason": "即时支付/薪资 A2A 赛道，非卡清算链路",
+        "industry": "banking"
+      },
+      {
+        "title": "Google, Meta and Apple Compete to Shape What Consumers Buy",
+        "reason": "AI 购物观点稿，无卡栈具体物",
+        "industry": "banking"
+      },
+      {
+        "title": "How Much AI Demand Would Survive Without Supplier Financing?",
+        "reason": "观点分析，非卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "RSA President: The Encryption Clock Was Always Ticking. AI Sped It Up.",
+        "reason": "加密观点稿，非卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "Theme Parks Turn to AI, Sensors and Robots to Keep Rides Running",
+        "reason": "主题公园 AI 应用，与凭证链路无关",
+        "industry": "banking"
+      },
+      {
+        "title": "Kapital obtiene 80 mdd de Fasanara Capital para financiar a pymes colombianas",
+        "reason": "中小企业融资/放贷，属银行牌照与融资类，范围门外",
+        "industry": "banking"
+      },
+      {
+        "title": "Pepkor strengthens board with Mteto Nyati appointment",
+        "reason": "人事任命，范围门外",
+        "industry": "banking"
+      },
+      {
+        "title": "Банк России разработал права для ЦФА, допущенных к организованным торгам",
+        "reason": "数字金融资产（ЦФА）交易权利，证券类，非卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "Рынок киберстрахования не вырастет в 2026 г. из-за демпинга",
+        "reason": "网络保险市场统计，非卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "Данные как новый продукт на рынке недвижимости. Как меняется бизнес-модель классифайдов",
+        "reason": "房地产数据商业模式，非卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "Оценка трендовой инфляции в ноябре 2026 года",
+        "reason": "通胀统计，非卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "Инфляция в России № 11 (131) Ноябрь 2026 года",
+        "reason": "通胀报告，非卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "Таксономия XBRL Банка России (версия 8.1.0.5)",
+        "reason": "XBRL 监管报送数据标准，非卡规范，范围门拦",
+        "industry": "banking"
+      },
+      {
+        "title": "Предварительная таксономия XBRL Банка России (версия 8.1.0.7)",
+        "reason": "XBRL 报送数据标准，非卡规范，范围门拦",
+        "industry": "banking"
+      },
+      {
+        "title": "Мониторинг предприятий № 12 Декабрь 2026 года",
+        "reason": "企业监测统计，非卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "Положение Банка России от 05.11.2026 № 898-П",
+        "reason": "11-05 发布已超窗，且为证券类规定，非卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "Решение Совета директоров Банка России о требованиях к деятельности депозитариев",
+        "reason": "存管机构证券账户要求，证券清算，非卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "Основные направления развития финансового рынка Российской Федерации на 2027 год",
+        "reason": "宏观金融政策方向，非卡栈具体物",
+        "industry": "banking"
+      },
+      {
+        "title": "Денежные агрегаты",
+        "reason": "货币供应量统计，非卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "Перечень профессиональных участников рынка ценных бумаг",
+        "reason": "证券参与者名单，非卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "Проекты нормативных документов Банка России для публичного обсуждения",
+        "reason": "监管征求意见汇总，无卡栈具体标的",
+        "industry": "banking"
+      },
+      {
+        "title": "Обеспечение по операциям РЕПО c Банком России в валюте Российской Федерации",
+        "reason": "回购担保操作，非卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "Депозиты банков в Банке России",
+        "reason": "银行存款统计，非卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "Аналитический обзор рынка кредитования субъектов малого и среднего предпринимательства",
+        "reason": "中小企业信贷分析，非卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "Условия проведения Банком России депозитных операций постоянного действия",
+        "reason": "存款操作条件，非卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "Информация о ценных бумагах, принимаемых в обеспечение по кредитам Банка России",
+        "reason": "证券信息，非卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "Ticket number 20000 wins GH¢5m ultimate prize in The Luckiest Season Four draw",
+        "reason": "彩票抽奖，与凭证链路无关",
+        "industry": "banking"
+      },
+      {
+        "title": "Perseus Mining awards scholarship to 180 tertiary students for 26/27 academic year",
+        "reason": "奖学金，非卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "When ministerial power overrides accountability: The ILGS Governing Council",
+        "reason": "时政评论，与凭证链路无关",
+        "industry": "banking"
+      },
+      {
+        "title": "Low trade insurance uptake exposes Ghanaian businesses to risks",
+        "reason": "贸易保险，非卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "PAPSS can reduce cost of intra-African trade - Fintech operator",
+        "reason": "表态稿且 PAPSS 属 A2A 跨境清算，非卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "Fintech innovations said to reduce cost, delays in cross-border payments",
+        "reason": "表态稿，无具名机构/具体物，动作门不过",
+        "industry": "banking"
+      },
+      {
+        "title": "Trade minister urges Ghanaians to patronise made-in-Ghana products",
+        "reason": "时政表态，非卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "Authsignal 推出便携 Identity Terminal，把数字凭证核验与支付受理合到一台终端",
+        "reason": "主体为 mDL/数字身份核验终端，落 identity 受理侧；且仅 early access、无具名采购方与规模，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "波兰众议院通过欧洲数字身份钱包法案，mObywatel Europa 进入认证与通报阶段",
+        "reason": "国家数字身份钱包签发，属 identity 链路；立法节点非规范落地，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "邮储银行广东分行采购 346 台社保卡即时制卡机",
+        "reason": "12-21 池未采用件，事件日 12-17 早于窗口下界 12-19 02:30，超 72h 窗，不复用",
+        "industry": "banking"
+      },
+      {
+        "title": "AT&T、T-Mobile、Verizon 在 AST SpaceMobile 找到 D2D 盟友",
+        "reason": "范围/动作门：三运营商与 AST 的 D2D 联盟表态，无具名落地市场、无卡型或鉴权链具体物，属星座与频谱的表态稿，不落载体/RSP/鉴权机制",
+        "industry": "telecom"
+      },
+      {
+        "title": "SFR 落入竞争对手之手，203.5 亿欧元交易",
+        "reason": "duplicate-of-2026-12-20-telecom-01：法国财团 12-19 签约束性 SPA 收购 SFR，本条为同一交易换源",
+        "industry": "telecom"
+      },
+      {
+        "title": "MCom 将 5G 拍卖剩余资金投建 AI 数据中心",
+        "reason": "范围门：5G 拍卖资金用途与 AI 数据中心，频谱拍卖与算力基建均不落三条链路",
+        "industry": "telecom"
+      },
+      {
+        "title": "Telefónica 与西班牙国家警察测试量子通信保障关键通信",
+        "reason": "范围门：量子加密通信试点，标的是通信保密技术，不落 SIM/eSIM 载体、RSP 或鉴权机制",
+        "industry": "telecom"
+      },
+      {
+        "title": "Private 5G in 2026: Nokia and Ericsson reshuffle the deck",
+        "reason": "动作门：专网 5G 年度综述，无具体事件与可核物，且核心网/基站不落范围门",
+        "industry": "telecom"
+      },
+      {
+        "title": "Boldyn Networks 拿下希思罗机场多年期 5G 合作",
+        "reason": "范围门：机场 5G 网络建设，基站与网络覆盖不落凭证载体环节",
+        "industry": "telecom"
+      },
+      {
+        "title": "Google 以 Humboldt 海缆结束 2026，首次直连南美与亚洲大洋洲",
+        "reason": "范围门：海底光缆基建，与凭证载体无关",
+        "industry": "telecom"
+      },
+      {
+        "title": "俄罗斯 3G 网络流量创纪录下降",
+        "reason": "动作门：网络流量统计盘点，属服务量数据，不是形态或机制变化",
+        "industry": "telecom"
+      },
+      {
+        "title": "俄罗斯云基础设施攻击数 2027 年将增长",
+        "reason": "范围门：云安全攻击预测，与凭证载体无关",
+        "industry": "telecom"
+      },
+      {
+        "title": "MWCapital 与 GSMA 推出 Connect Health 医疗健康项目",
+        "reason": "范围门：MWC 医疗健康主题项目，无凭证载体/RSP/鉴权链路标的",
+        "industry": "telecom"
+      },
+      {
+        "title": "AT&T 因 2024 年数据泄露投入 7500 万美元网络安全",
+        "reason": "范围门：企业数据安全整改投资，不落 SIM/eSIM 载体或鉴权机制",
+        "industry": "telecom"
+      },
+      {
+        "title": "恒宝股份：全系列 eSIM 产品通过 GSMA eSA 国际权威认证",
+        "reason": "动作门：股票题材通稿，只有「近日」无具体认证日期，无版本号、发证细节、客户或订单；「首家基于 28nm」为公司自述，无一手认证清单可核",
+        "industry": "telecom"
+      },
+      {
+        "title": "汇顶科技荣获 2026 年度 eSIM 芯片领航企业",
+        "reason": "时效门+动作门：发布 12-17 早于 72h 截止点；GSE20 集成 eSE 与双认证为既有产品再宣传，获奖非九类动作，无具名客户或量产数据",
+        "industry": "telecom"
+      },
+      {
+        "title": "捷德推出支持 SGP.32 的 MFF4 封装 eSIM 产品",
+        "reason": "时效门：发布 2026-12-07，事件日早于 72h 截止点约 15 天；封装微缩虽有参数，但已超窗",
+        "industry": "telecom"
+      },
+      {
+        "title": "捷德携手亚马逊云科技推出云端 eSIM 解决方案",
+        "reason": "时效门+动作门：发布 12-17 早于 72h 截止点；AT&T 仅为表态、无具名商用落地或卡量",
+        "industry": "telecom"
+      },
+      {
+        "title": "POND IoT 宣布支持 SGP.32，扩大全球 IoT 远程 eSIM 管理",
+        "reason": "时效门+动作门：发布 12-16 早于 72h 截止点；为既有多运营商能力加 SGP.32 支持，无新版本、客户或订单，12-16 已拦同事件",
+        "industry": "telecom"
+      },
+      {
+        "title": "TRASNA 为赤道几内亚 GETESA 上线消费级 eSIM",
+        "reason": "时效门：事件日 12-04 早于 72h 截止点；无卡量、渗透率或具名规模，12-19 已拦同事件",
+        "industry": "telecom"
+      },
+      {
+        "title": "俄罗斯拟收紧线上购买 SIM 卡与 eSIM 规则",
+        "reason": "duplicate-of-2026-11-17-telecom-02：俄数字发展部要求远程开卡认合格电子签名/生物识别、3-15 停用未核验用户，同一政策换源报道，核心机制未变且仍拟议未生效",
+        "industry": "telecom"
+      },
+      {
+        "title": "马拉维 Kwenda 推出覆盖 195 国的旅行 eSIM 数据",
+        "reason": "范围门：旅行 eSIM 零售，QR 码购买+套餐，属渠道与资费促销",
+        "industry": "telecom"
+      },
+      {
+        "title": "鄂尔多斯供电公司 2027 年 SIM 卡租赁服务框架协议采购",
+        "reason": "范围门：标的为按月度计费的 SIM 物联网卡/流量卡租赁服务，主标的是通信服务，非实体 SIM 卡集采本体",
+        "industry": "telecom"
+      },
+      {
+        "title": "中国邮政江苏南京分公司 2027-2028 年通信卡服务招标",
+        "reason": "范围门：通信卡套餐服务（流量+通话+来电名片），主标的是资费服务，SIM 卡为配套交付",
+        "industry": "telecom"
+      },
+      {
+        "title": "中国铁塔鄂尔多斯分公司 2027 年流量卡采购预公示",
+        "reason": "范围门+时效门：预公示无卡型卡量承接方，且发布 12-17 早于 72h 截止点；标的为流量卡服务",
+        "industry": "telecom"
+      },
+      {
+        "title": "泰州市网格化移动终端网络套餐服务中标公告",
+        "reason": "范围门+时效门：主标的是 1139 套手机卡流量套餐+配套终端，SIM 为配套；发布 12-16 早于 72h 截止点",
+        "industry": "telecom"
+      },
+      {
+        "title": "菲律宾 DICT Bayanihan SIM 采购（带 6 个月批量流量）",
+        "reason": "时效门+来源：RFQ 聚合页、发布于 12-18 早于 72h 截止点，无一手公告与卡型卡量中标方，12-15/12-16 已拦同 RFQ",
+        "industry": "telecom"
+      },
+      {
+        "title": "深圳南山区移动智能采集终端与通信服务采购中标",
+        "reason": "范围门：主标的是移动采集终端与通信服务，SIM 为配套交付，非实体 SIM 集采",
+        "industry": "telecom"
+      },
+      {
+        "title": "铜仁无线电管理局移动执法终端通信服务采购",
+        "reason": "范围门：9 张 SIM 卡+2 年套餐+9 台终端打包，主标的是通信服务，SIM 为配套",
+        "industry": "telecom"
+      },
+      {
+        "title": "蚌埠特殊教育中心智能学生卡采购成交",
+        "reason": "范围门：智能学生卡（电子学生证）定位通信服务，主标的是终端+平台+4G 套餐，非实体 SIM 集采",
+        "industry": "telecom"
+      },
+      {
+        "title": "东信和平：数字身份底座，通信反诈前端治理核心赛道",
+        "reason": "动作门+时效门：股票题材研报稿，非新闻事件；发布 12-17 早于 72h 截止点；所提中标中移国际 eSIM 平台为旧事",
+        "industry": "telecom"
+      },
+      {
+        "title": "UK use of migrant images for facial age estimation tests draws legal threat",
+        "reason": "范围门：针对移民照片的年龄估算测试与法律争议，非三类凭证的载体、签发或受理",
+        "industry": "identity"
+      },
+      {
+        "title": "AI agents expose gaps in digital public infrastructure trust frameworks",
+        "reason": "范围门：AI 智能体授权与信任框架，非自然人凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Simprints gets OpenAI Foundation grant for biometric child ID and malnutrition research",
+        "reason": "动作门：研究资助，无产品名、版本号、采购方或规模",
+        "industry": "identity"
+      },
+      {
+        "title": "Massachusetts ties access to popular social media features to age assurance",
+        "reason": "范围门：社媒账号年龄核验，标的是账号非三类凭证",
+        "industry": "identity"
+      },
+      {
+        "title": "South Korea says smart glasses should alert bystanders during real-time AI analysis",
+        "reason": "范围门：智能眼镜隐私提示，不涉及凭证载体或核验终端",
+        "industry": "identity"
+      },
+      {
+        "title": "EU acknowledges biometric data gaps as UK lawmakers praise ETA rollout",
+        "reason": "范围门与动作门：观点与数据缺口盘点，无新机制或具体物",
+        "industry": "identity"
+      },
+      {
+        "title": "Authsignal 推出便携 Identity Terminal，把数字凭证核验与支付受理合到一台终端",
+        "reason": "补位 gateNote 自述可能被终审刷掉，默认按刷：未补上具名受理方、落地市场与装机量",
+        "industry": "identity"
+      },
+      {
+        "title": "波兰众议院通过欧洲数字身份钱包法案，mObywatel Europa 进入认证与通报阶段",
+        "reason": "动作门：仅为立法程序节点，无规范版本、认证完成或签发日",
+        "industry": "identity"
+      },
+      {
+        "title": "海地在北部启用区域身份证制卡中心，终结太子港独家制卡",
+        "reason": "时效门：事件在 12-18，至 12-22 已约 84 小时，超出 72 小时窗口；昨日终审已标 expired",
+        "industry": "identity"
+      },
+      {
+        "title": "Fiji e-passport enrolment kit launched in Sydney",
+        "reason": "duplicate-of-2026-12-21-identity-02：同一悉尼电子护照采集套件发布，换信源重写不算新事件",
+        "industry": "identity"
+      },
+      {
+        "title": "Civil Status Department Upgrades Smart ID Card Tech",
+        "reason": "动作门：只称技术规格升级，无版本号、材料参数、供应商与换发规模",
+        "industry": "identity"
+      },
+      {
+        "title": "Laos Launches Nationwide LAeID Digital Identity System for Government Transactions",
+        "reason": "动作门：无版本号、技术参数、供应商或发证量，不足以核实形态或机制变化",
+        "industry": "identity"
+      },
+      {
+        "title": "Laos Expands Mobile Digital Identification Card Registration Across Vientiane Capital Districts",
+        "reason": "动作门：移动采集队增设受理点，未改变证件载体或核验机制",
+        "industry": "identity"
+      },
+      {
+        "title": "Goa gets Centre's approval for trusted traveller programme",
+        "reason": "时效门：批准事件在 8 月，仅 12-21 的实际投用节点可用",
+        "industry": "identity"
+      },
+      {
+        "title": "TAT sets rules for automated immigration gates at 3 Thai airports",
+        "reason": "动作门：12-21 只是旅行提示，资格扩大源自 8-24 命令、9-18 已生效，非新事件",
+        "industry": "identity"
+      },
+      {
+        "title": "NAIA E-Gates 2026 Guide: 78 Immigration Gates This Christmas Rush",
+        "reason": "duplicate-of-2026-12-12-identity-02：NAIA 78 台电子闸机扩容已发布，本条是换源重述",
+        "industry": "identity"
+      },
+      {
+        "title": "Govt introduces self-service passport clearance gates at JKIA",
+        "reason": "duplicate-of-2026-12-17-identity-01：肯尼亚 JKIA 10 台闸机为同一启用事件",
+        "industry": "identity"
+      },
+      {
+        "title": "Digital driving license to debut in Germany's i-Kfz app in December",
+        "reason": "duplicate-of-2026-12-17-identity-02：德国 i-Kfz 数字驾照已发布，本条为旧稿换源",
+        "industry": "identity"
+      },
+      {
+        "title": "New Zealand rolls out first accredited digital photo ID for age verification",
+        "reason": "duplicate-of-2026-12-19-identity-01：Kiwi Access 数字照片身份证已发布",
+        "industry": "identity"
+      },
+      {
+        "title": "InterBio wins contract for 4M additional biometric licenses for Indonesia's national ID",
+        "reason": "动作门：2026 年第三次同类 ABIS 许可续约，无新增市场、卡型或机制变化",
+        "industry": "identity"
+      },
+      {
+        "title": "Home Office Seeks Supplier Input on £134M Immigration Biometrics Contract",
+        "reason": "动作门：初步市场接洽（RFI），非授标，拟 2027-10 才启动",
+        "industry": "identity"
+      },
+      {
+        "title": "UK prepares to tender estimated £480M biometric passport contract in January",
+        "reason": "时效门与动作门：12-01 第四轮市场接洽、12-08 已截止，主标 2027-01 才发布",
+        "industry": "identity"
+      },
+      {
+        "title": "North Carolina details December launch for NC Wallet mobile ID",
+        "reason": "动作门：官方已把公开发布推迟至 2027 年春季，12 月并无实际上线事件",
+        "industry": "identity"
+      },
+      {
+        "title": "Supply and Installation of Passport Control Booths at Larnaca and Paphos Airports",
+        "reason": "时效门：11-23 发布，12-21 仅为截标日，无新授标或变化",
+        "industry": "identity"
+      },
+      {
+        "title": "Implementation and Comprehensive Maintenance of Secured Documents Production Platform",
+        "reason": "时效门与动作门：12-04 发布，12-21 仅为现场说明会，尚未授标",
+        "industry": "identity"
+      },
+      {
+        "title": "Interior Ministry's CPI to buy materials for 24 bn tenge",
+        "reason": "时效门与动作门：12-08 报道，且为 2026 年计划金额而非已签合同",
+        "industry": "identity"
+      },
+      {
+        "title": "贵州农商联合银行 IT 资产设备统一技术选型入围候选人公示",
+        "reason": "动作门：候选人公示无金额与数量，且制卡机、身份证阅读器属银行柜台链路",
+        "industry": "identity"
+      },
+      {
+        "title": "阿勒泰地区红山嘴口岸联检大厅智能查验设备采购及安装项目（二次）中标公告",
+        "reason": "范围门：标的为智能化卫检查验通道，非证件核验终端或制证设备",
+        "industry": "identity"
+      },
+      {
+        "title": "沈阳市公安局身份证一体机运维服务（第二次）竞争性磋商公告",
+        "reason": "动作门：既有 222 台设备的维保服务，无形态或机制变化",
+        "industry": "identity"
+      },
+      {
+        "title": "公安部鉴定中心 XXHBZ202603 项目成交公告",
+        "reason": "范围门：标的为执法鉴定设备，不落在三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "太原市公安局小店分局执法办案系统迭代升级项目结果公告",
+        "reason": "范围门：执法办案系统，身份核验设备只是配套件",
+        "industry": "identity"
+      },
+      {
+        "title": "新疆出入境边防检查总站便携式拉曼光谱检测仪采购中标公告",
+        "reason": "范围门：物证检测仪器，非证件载体或核验终端",
+        "industry": "identity"
+      },
+      {
+        "title": "大庆消防救援机动支队购置安装库房智能安防设备项目成交公告",
+        "reason": "范围门：库房安防中的身份识别产品，非公民证件受理",
+        "industry": "identity"
+      },
+      {
+        "title": "政务服务部分模块智能化改造建设项目成交公告",
+        "reason": "范围门：交通政务信息化改造，与三类凭证无关",
+        "industry": "identity"
+      },
+      {
+        "title": "淄博海关电池数字护照（DPP）服务平台建设项目成交公告",
+        "reason": "范围门：电池产品数字护照，非护照/身份证/mDL",
+        "industry": "identity"
+      },
+      {
+        "title": "南航把 40 条国际及地区航线的签证核验搬上手机",
+        "reason": "时效门：服务自 12-18 上线，至 12-22 03:10 已超 72 小时",
+        "industry": "identity"
+      },
+      {
+        "title": "海南自由贸易港出入境新政落地",
+        "reason": "动作门：用既有边检快捷通道刷脸刷证，核验终端形态未变；前日已按同因刷",
+        "industry": "identity"
+      },
+      {
+        "title": "Trust Stamp 与 Seiko Solutions 签署技术合作协议",
+        "reason": "动作门：无采购方、金额或落地规模，商用仍在 2027 财年探索",
+        "industry": "identity"
+      },
+      {
+        "title": "Kuwait's central bank pilots one shared ID check for banks",
+        "reason": "范围门：银行 eKYC 账户核验，非三类凭证的签发或受理链路",
+        "industry": "identity"
+      },
+      {
+        "title": "DHS makes first awards under $440.7M biometrics contract",
+        "reason": "时效门：12-07 授标，至 12-22 已超窗，且 12-09 已按同一 IDIQ 处理",
+        "industry": "identity"
+      },
+      {
+        "title": "Philippines Clears ₱2.48 Billion National ID Partnership for Competitive Challenge",
+        "reason": "时效门：9-09 批准、12 月仍处比较挑战阶段，12-21 无新节点",
+        "industry": "identity"
+      },
+      {
+        "title": "项目全周期电子身份平台建设项目合作单位遴选预成交结果公示",
+        "reason": "时效门与范围门：12-17 公示且标的为通用身份平台，无三类凭证细节",
+        "industry": "identity"
+      },
+      {
+        "title": "DRC selects Ghana firm for 15-year national ID system",
+        "reason": "duplicate-of-2026-12-10-identity-06：15 年 PPP 与 12 月启动已发布，本条为换源重述",
+        "industry": "identity"
+      },
+      {
+        "title": "Nigeria Launches ECOWAS Biometric Identity Card, Becomes Seventh Member State",
+        "reason": "时效门与动作门：Cards 11-28 发布、互认 2027-01-01 生效，12-21 仅为科普稿",
+        "industry": "identity"
+      },
+      {
+        "title": "Marta Kos welcomes Armenia's new biometric identification system",
+        "reason": "时效门：新证件系统 11-01 投运，本条为欧盟官员会见的表态",
+        "industry": "identity"
+      },
+      {
+        "title": "CPA unveils seven APCs at Saipan airport",
+        "reason": "时效门：原文为 9 年前旧稿，非本周事件",
+        "industry": "identity"
+      },
+      {
+        "title": "浙江省公安厅居民身份证制作中心 2027 年制证专用设备维保成交结果公告",
+        "reason": "动作门：21.95 万元维保服务，未改变制证设备形态或工艺",
+        "industry": "identity"
+      },
+      {
+        "title": "北京出入境边防检查总站大兴机场边检站查验设施设备维保服务项目竞争性磋商公告",
+        "reason": "动作门：既有查验设施维保，非新设备部署或形态变化",
+        "industry": "identity"
+      }
+    ],
+    "failedSources": [],
+    "costUsd": 0,
+    "migrated": false
+  },
+  {
     "date": "2026-12-21",
     "startedAt": "2026-12-21T02:32:00+08:00",
     "durationMs": 77645,
