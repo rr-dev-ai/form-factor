@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-22T20:15:27.825Z",
+  "selected": [
+    {
+      "industry": "banking",
+      "slug": "landbank-philippines-tenders-100000-emv-cards",
+      "score": 0.6,
+      "reason": "manual",
+      "region": "apac",
+      "sourceDate": "2026-12-23"
+    },
+    {
+      "industry": "identity",
+      "slug": "pakistan-nadra-qr-cnic-rollout",
+      "score": 0.72,
+      "reason": "manual",
+      "region": "apac",
+      "sourceDate": "2026-12-23"
+    },
+    {
+      "industry": "identity",
+      "slug": "altay-hongshanzui-port-inspection-terminals-award",
+      "score": 0.58,
+      "reason": "manual",
+      "region": "apac",
+      "sourceDate": "2026-12-23"
+    }
+  ],
+  "alternates": [],
+  "expired": [
+    {
+      "slug": "postal-savings-guangdong-social-security-card-printers",
+      "eventAt": "2026-12-17T16:00:00.000Z",
+      "hours": 124
+    },
+    {
+      "slug": "haiti-oni-northern-regional-id-card-printing-center",
+      "eventAt": "2026-12-17T08:09:58.000Z",
+      "hours": 132
+    }
+  ],
+  "gaps": [
+    {
+      "region": "cis",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "mena",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "europe",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "north-america",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "latam",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "africa",
+      "note": "池内 0 条"
+    }
+  ],
+  "unaccounted": [],
+  "conflicts": [
+    {
+      "kind": "undated",
+      "detail": "banking/landbank-philippines-tenders-100000-emv-cards 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true,
+      "resolution": "原文 PhilGEPS Published Date 22-Dec-2026 12:00 AM，与 supplement 一致，在 72h 窗内，补 publishedAt 后 manual 调入"
+    },
+    {
+      "kind": "undated",
+      "detail": "identity/pakistan-nadra-qr-cnic-rollout 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true,
+      "resolution": "24 News HD 原文 Published 10:03 PM, 22 Dec, 2026，NADRA X 公告同日，在窗内，补 publishedAt 后 manual 调入"
+    },
+    {
+      "kind": "undated",
+      "detail": "identity/altay-hongshanzui-port-inspection-terminals-award 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true,
+      "resolution": "阿勒泰公共资源交易网原文信息时间 2026-12-21，在窗内，补 publishedAt 后 manual 调入"
+    },
+    {
+      "kind": "undated",
+      "detail": "identity/gansu-border-inspection-checkpoint-data-integration-award 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true,
+      "resolution": "范围门不通过：既有查验设备数据接入与接口对接，未披露新增/更换核验终端，属信息化系统集成，移入 identity 池 rejected，不调入"
+    }
+  ]
+}

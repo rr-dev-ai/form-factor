@@ -1,0 +1,171 @@
+{
+  "fetchedFor": "2026-12-23",
+  "startedAt": "2026-12-23T01:50:36+08:00",
+  "finishedAt": "2026-12-23T01:53:28+08:00",
+  "gate": {
+    "index": "content/_raw/2026-12-23.index.json",
+    "fetchedFor": "2026-12-23",
+    "itemCount": 96,
+    "passed": true,
+    "checkedAt": "2026-12-23T01:50:36+08:00"
+  },
+  "matrix": {
+    "included": 2,
+    "dropped": { "published": 0, "outOfWindow": 0, "noDate": 9, "lowConfidence": 85 },
+    "gap": ["apac", "cis", "mena", "europe", "north-america", "latam"],
+    "cellGap": ["africa/banking", "africa/telecom"],
+    "industryGap": ["banking", "telecom", "identity"],
+    "at": "2026-12-23T01:50:42+08:00"
+  },
+  "phases": [
+    {
+      "phase": "R0-gnews",
+      "queryCount": 1,
+      "queries": ["node scripts/fetch-gnews.mjs 2026-12-23"],
+      "result": "6 组 RSS 查询、parsed 80、kept 11。线索为 Macedonia one.Vip 并购、SFR 收购（12-20 已发）、iPhone 18 SIM 托盘传闻、techpana 国民 ID 强制购 SIM、尼泊尔 Rs20 学生 SIM 促销、铁路多网 eSIM 科普、DR Congo 身份证（已在今日 index 标注）、棒球与租赁噪音。0 条入选。",
+      "at": "2026-12-23T01:50:48+08:00"
+    },
+    {
+      "phase": "R0-telco-watchlist",
+      "queryCount": 3,
+      "queries": [
+        "\"22 December 2026\" OR \"21 December 2026\" SIM card procurement tender operator awarded",
+        "\"December 2026\" eSIM RSP platform commercial launch operator SGP.32",
+        "\"December 2026\" SIM card supply agreement card manufacturer operator million SIMs"
+      ],
+      "result": "命中肯尼亚 KETRB 通话卡招标（12-14 发布、12-21 截止）、巴西 Justica Federal 移动服务含 SIM/eSIM（12-07）、克罗地亚 TED 含 SIM 框架（12-01）、巴基斯坦 IESCO M2M SIM 评估（12-08）、联通华盛 100 万张贴片卡直采（12-09）、Camtel 85.42 万张 SIM（11-26）、POND IoT SGP.32（12-16 已投）、G+D MFF4（12-07）、Soracom SGP.32 商发（旧稿）。全部超窗或已投，0 条入选。",
+      "at": "2026-12-23T01:51:03+08:00"
+    },
+    {
+      "phase": "R1",
+      "queryCount": 8,
+      "queries": [
+        "\"22 December 2026\" OR \"21 December 2026\" bank card issuance personalization Asia award",
+        "\"22 December 2026\" OR \"21 December 2026\" SIM card tender eSIM operator India Philippines Indonesia",
+        "\"22 December 2026\" OR \"21 December 2026\" biometric passport ID card issuance Kazakhstan Uzbekistan Russia",
+        "\"22 December 2026\" OR \"21 December 2026\" card issuing payment passkey bank Saudi UAE Egypt Qatar",
+        "\"22 December 2026\" OR \"21 December 2026\" eID wallet biometric passport issuance Europe",
+        "\"22 December 2026\" OR \"21 December 2026\" card issuing credit union processor POS US Canada",
+        "\"22 de diciembre de 2026\" OR \"21 de diciembre de 2026\" emisión tarjeta identidad pasaporte banco",
+        "\"22 December 2026\" OR \"21 December 2026\" bank card issuance POS acquiring Nigeria Kenya Ghana South Africa"
+      ],
+      "result": "命中 SIB×Mastercard 21 币种旅行预付卡（入选，mena/banking）、CPI×CU*Answers Card@Once（12-15 出窗）、EU 制裁发卡豁免（12-18 生效/12-22 确认，入选 europe/banking）、AfriGO×UnionPay（12-19 已发同线弃）、罗马尼亚 RO Wallet 12-22 beta（11 月预告、无 12-22 一手确认，弃）、欧盟 EUDI 钱包 12-24 截止评论稿（非事件，弃）；其余为营销页与招标聚合页。",
+      "at": "2026-12-23T01:51:17+08:00"
+    },
+    {
+      "phase": "R2",
+      "queryCount": 7,
+      "queries": [
+        "中国政府采购网 社保卡 制卡 个人化 中标 2026年12月22日",
+        "公安厅 身份证 制证中心 采购 中标 2026年12月22日",
+        "\"RO Wallet\" beta \"22 December 2026\" OR \"22 decembrie 2026\"",
+        "\"CPI\" \"CU*Answers\" \"Card@Once\" 2026 instant issuance",
+        "\"Sharjah Islamic Bank\" Mastercard \"21 currencies\" prepaid card December 2026",
+        "\"22 December 2026\" OR \"21 December 2026\" emissão cartão banco Brasil México Peru Chile",
+        "Camtel OR MTN OR Airtel OR Safaricom SIM card tender award \"December 2026\""
+      ],
+      "result": "命中浙江身份证膜打印机维保 105 万（入选，apac/identity）、邮储山西三代社保卡招标（12-01 出窗）、清远/建行江西/珠海社保卡旧标、SIB 多币种卡多源印证、CPI×CU*Answers 12-15 出窗、RO Wallet 仅 11 月预告无 12-22 实证、拉美全是权益营销与分期规则调整；Camtel 为 11-26 旧标。",
+      "at": "2026-12-23T01:51:29+08:00"
+    },
+    {
+      "phase": "R3",
+      "queryCount": 6,
+      "basedOn": "R1/R2 的区域+产品词大量落营销页与卡权益页，改用当地语言采购术语直查官方招标站；R2 中文 ccgp 已出浙江硬标，故保留中文日期锚定。",
+      "queries": [
+        "licitación adjudicación \"tarjetas\" personalización banco \"diciembre 2026\"",
+        "edital licitação \"cartão\" emissão personalização \"22 de dezembro de 2026\" OR \"21 de dezembro de 2026\"",
+        "مناقصة ترسية بطاقة بنكية أو هوية \"ديسمبر 2026\"",
+        "\"Tenders Electronic Daily\" \"SIM cards\" contract award \"December 2026\"",
+        "\"2026年12月22日\" 中标公告 社保卡 OR 身份证 OR 制卡 OR 个人化",
+        "тендер OR Ausschreibung \"SIM-карт\" OR \"SIM-Karten\" \"декабрь 2026\" OR \"Dezember 2026\""
+      ],
+      "result": "PhilGEPS 官方页命中菲律宾土地银行 10 万张 EMV 卡个人化招标 PHP 890 万、12-22 发布（入选 apac/banking）；西语轮顺带撞出该条，与「采购术语价值在撞一手项目页」的历史规律一致。其余为乌兹别克 MX2100 芯片适配（12-12）、波兰 SIM 招标（12-08）、捷克 150 SIM（12-02）、德国 Debitkarte（09-16）、中文旧标，全超窗。",
+      "at": "2026-12-23T01:51:41+08:00"
+    },
+    {
+      "phase": "R4",
+      "queryCount": 3,
+      "basedOn": "R1/R2 的三语通用搜索对身份线与支付线只回已发同线和营销页，改查 idtechwire / biometricupdate / paymentsindustryintelligence 归档页并用一条垂媒定向词反查一手通讯社。",
+      "queries": [
+        "biometricupdate \"December 22, 2026\" OR \"December 21, 2026\" identity credential passport",
+        "paymentscardsandmobile OR paymentsindustryintelligence \"December 2026\" card issuing tokenization launch",
+        "mobileworldlive OR telecomreview \"December 2026\" eSIM SIM card RSP launch"
+      ],
+      "archiveReads": [
+        "WebFetch https://www.idtechwire.com/",
+        "WebFetch https://www.biometricupdate.com/202612",
+        "WebFetch https://www.paymentsindustryintelligence.com/"
+      ],
+      "result": "归档三站 12-21/22 条目几乎全部已在今日 index 标注或 12-22 已弃（Coinbase/AU10TIX、Home Office £134M、波兰法案、Authsignal、印度年龄核验、EVS）。定向词反查到 Petra 约旦智能身份证技术规格升级（入选 mena/identity，弱候选）；payments 线 Revolut 英国信用卡无形态变化弃；MWL eSIM 报告与旧稿弃。",
+      "at": "2026-12-23T01:51:51+08:00"
+    },
+    {
+      "phase": "R5",
+      "queryCount": 3,
+      "basedOn": "R0/R1 的电信关键词被旅游 eSIM 与 IDC MarketScape 综述占满，改用 SGP.32/iSIM/eSIM orchestration 与 mDL/age assurance/softPOS/PQC 等新兴术语带日期锚定。",
+      "queries": [
+        "\"SGP.32\" OR \"iSIM\" OR \"eSIM orchestration\" \"December 21, 2026\" OR \"December 22, 2026\" commercial",
+        "\"mDL issuance\" OR \"verifiable credential\" OR \"age assurance\" \"December 22, 2026\" pilot launch",
+        "\"softPOS\" OR \"quantum-safe card\" OR \"eco-SIM\" OR \"paper-based SIM\" certification \"December 2026\""
+      ],
+      "result": "中文 eSIM 产业动态 12-21 摘出紫光同芯 eSIM 2.0（存储 +25%、主频 +60%、PQC、卫星鉴权）与捷德 AWS 云端 eSIM（12-17 出窗）；紫光同芯经官网原文核验后入选 apac/telecom 并显式标注事件日 12-16 超窗风险。其余为 sgp32.co.uk 等综述页、NIST SP 1800-42 旧草案、SoftPOS 认证科普页。",
+      "at": "2026-12-23T01:52:01+08:00"
+    },
+    {
+      "phase": "R6",
+      "queryCount": 5,
+      "basedOn": "前五轮在 cis/latam/north-america/africa 与 africa/telecom 仍为零，按本地语言（俄/西/阿）与本地机构词重试，不再原样重发英文产品词。",
+      "queries": [
+        "\"22 декабря 2026\" OR \"21 декабря 2026\" банковская карта выпуск удостоверение личности",
+        "\"22 de diciembre de 2026\" OR \"21 de diciembre de 2026\" banco tarjeta emisión cédula identidad",
+        "\"22 ديسمبر 2026\" OR \"21 ديسمبر 2026\" إصدار بطاقة بنكية هوية وطنية",
+        "\"December 22, 2026\" OR \"December 21, 2026\" credit union card issuing instant issuance partner US",
+        "\"22 December 2026\" OR \"21 December 2026\" SIM card eSIM launch operator Africa Nigeria Kenya Ghana"
+      ],
+      "result": "俄语轮命中 EU 制裁发卡豁免（与 R1 同线，入选 europe/banking）；西语、阿语轮全为银行办卡页、日历与泰国纪念钞；北美轮只回 12-15 CPI×CU*Answers 出窗稿；非洲 telecom 轮被 sunsy/esimstar/triposim/inboxesim 旅游站占满。cis/latam/north-america/africa 仍零。",
+      "at": "2026-12-23T01:52:26+08:00"
+    },
+    {
+      "phase": "深挖与原文核验",
+      "queryCount": 4,
+      "basedOn": "对 R3/R2/R5/R4 命中的 PhilGEPS、浙江 ccgp、紫光同芯官网、Petra、fintechnews、BB.LV、河南 ccgp 逐条 WebFetch；另追查中国 12-22 护照招标、美国州级 mDL 实际发布与北卡 NC Wallet 是否如期上线。",
+      "queries": [
+        "紫光同芯 eSIM 2.0 AI eSIM 存储提升25% 主频提升60% 2027 ICT行业趋势年会",
+        "\"December 22, 2026\" OR \"December 21, 2026\" \"passport\" OR \"national ID\" issuance tender awarded",
+        "\"December 21, 2026\" OR \"December 22, 2026\" bank \"card issuance\" OR \"issuer processor\" partnership launched",
+        "\"NC Wallet\" \"December 21\" OR \"December 22\" OR \"December 2026\" launch NCDMV mobile ID"
+      ],
+      "result": "核验入选 7 条并写入 supplement；河南外办智能护照保管柜单一来源 174 万（12-22 16:14）由此命中入选。剔除：紫光同芯原始研讨会 12-16 出窗但官网 12-21 首发参数已按先例标注收录；北卡 NC Wallet 已推迟至 2027 春，弃；MoonPay Cards 为稳定币发卡项目，按范围门弃；Mox Earn 为卡关联优惠 API、Revolut 英国信用卡为权益分档，均属营销弃；AfriGO×UnionPay 12-19 已发、CPI×CU*Answers 12-15 出窗、邮储山西 12-01 出窗、埃及 Android 钱包 12-07 出窗、印尼 ABIS 等均记入 verifiedButDropped。",
+      "at": "2026-12-23T01:53:02+08:00"
+    }
+  ],
+  "queryTotal": 39,
+  "archiveReads": 3,
+  "originalWebFetch": 10,
+  "included": [
+    "apac/banking LANDBANK 10 万张 EMV 卡个人化招标（PhilGEPS 12-22）",
+    "apac/identity 河南外办智能护照保管柜及管理系统单一来源 174 万（ccgp 12-22）",
+    "apac/identity 浙江身份证膜打印机维保 105 万（ccgp 12-22）",
+    "apac/telecom 紫光同芯 eSIM 2.0 芯片参数披露（官网 12-21）",
+    "mena/banking SIB×Mastercard 21 币种旅行预付卡（fintechnews.media 12-21）",
+    "mena/identity 约旦 CSPD 智能身份证技术规格升级（Petra 12-21）",
+    "europe/banking 欧盟第 22 轮制裁放宽俄白合法居留者发卡（BB.LV 12-22）"
+  ],
+  "verifiedButDropped": [
+    "AfriGO×UnionPay 国际双标借记卡（12-18 发布，12-19-banking-02 已发同线）",
+    "CPI×CU*Answers Card@Once 接入近 300 家信用社（12-15 发布，超 72h）",
+    "紫光同芯 eSIM 2.0 研讨会原始日期 12-16（已按官网 12-21 首发参数收录并标注风险）",
+    "邮储银行山西省分行三代社保卡制卡公开招标（12-01 发布，超窗）",
+    "MoonPay Cards 稳定币 Visa 发卡项目（12-21，标的不落三条链路）",
+    "Revolut 英国首款信用卡（12-20，仅权益分档与虚拟卡，无形态机制变化）",
+    "Mox Bank×Mastercard Mox Earn（12-21，卡关联优惠 API、营销分发）",
+    "捷德×AWS 云端 eSIM 兼容 SGP.32（12-17，超窗）",
+    "北卡 NC Wallet mDL（已推迟至 2027 春，无窗内上线事件）",
+    "罗马尼亚 RO Wallet 12-22 beta（11 月预告，无 12-22 一手确认；且与 11-15 已投同项目）",
+    "Camtel 85.42 万张 SIM 授标（11-26，超窗且 11-28/11-30 已投）",
+    "POND IoT SGP.32 支持（12-16，超窗且 12-18 已投）",
+    "Mastercard 埃及 Android 发卡行钱包（12-07，超窗且 12-19 已发同线）",
+    "techpana 国民 ID 强制购 SIM 与尼泊尔 Rs20 学生 SIM 促销（无具体供货/机制变化）"
+  ],
+  "notes": "R0 固定轮 6 组 gnews RSS 取 11 条线索 + 3 组电信清单；六轮条件搜索均达 query 下限（R1 8 / R2 7 / R3 6 / R4 3+3 归档直读 / R5 3 / R6 5），R3 起 basedOn 已逐轮写明。每轮结束均执行 date -Iseconds 实测。telecom 行业级断供出现松动（紫光同芯 1 条，但存在事件日超窗风险）；cis、latam、north-america、africa 与 africa/banking、africa/telecom 仍全空。"
+}
