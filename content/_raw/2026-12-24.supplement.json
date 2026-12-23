@@ -1,0 +1,53 @@
+{
+  "fetchedAt": "2026-12-24T01:54:51+08:00",
+  "fetchedFor": "2026-12-24",
+  "gap": ["apac", "cis", "mena", "europe", "north-america", "latam", "africa"],
+  "cellGap": [],
+  "industryGap": ["banking", "telecom", "identity"],
+  "items": [
+    {
+      "title": "Maroc Telecom 与贝宁国有运营商 SBIN 签署收购合并协议，合并后持股 61%",
+      "url": "https://en.yabiladi.com/investir/details/211404/maroc-telecom-signs-deal-merge.html",
+      "publishedAt": "2026-12-23T11:19:05Z",
+      "industry": "telecom",
+      "region": "africa",
+      "actionType": "收购与并购",
+      "gateNote": "规模与股权可核（合并后逾 1100 万移动用户、Maroc Telecom 持 61%），但交易金额未披露、监管批准尚未完成，仅有规模与交易节点两项可核；终审若要求金额或交割节点，可能收紧。",
+      "discoveredBy": "gnews:telecom operator acquisition OR merger when:7d",
+      "note": "落在电信链路的运营商股权与分发主体层面。Moov Africa Benin 将收购贝宁国有运营商 SBIN 并随后合并，Maroc Telecom 持股 61%，合并后逾 1100 万移动用户（SBIN 逾 600 万、Moov 逾 500 万），业务由移动扩展至固话与光纤，尚待监管批准。原文未披露交易金额、剩余 39% 股权归属与交割时间表，也未提及 SIM/eSIM 或 RSP 机制变化。"
+    },
+    {
+      "title": "Ecobank Ghana 联合 Visa 与 Swoo Pay 上线手机非接支付，Visa 卡经令牌化入钱包",
+      "url": "https://newsthemegh.com/ecobank-ghana-introduces-contactless-mobile-payments-through-visa-and-swoo-pay",
+      "publishedAt": "2026-12-23T12:00:00+08:00",
+      "industry": "banking",
+      "region": "africa",
+      "actionType": "联合部署",
+      "gateNote": "有具名银行、卡组织、钱包方与落地市场，上线日 12-22 明确；但缺发卡量、接入商户数与交易限额，且属既有 Visa 卡入钱包令牌化受理，终审可能按常规钱包合作或渠道功能收紧。",
+      "discoveredBy": "deep-dive:\"December 22, 2026\" OR \"December 23, 2026\" payment card OR EMV OR POS certification OR launch OR bank",
+      "note": "落在支付链路的受理与令牌化环节。Ecobank Ghana 的 Visa 借记卡与预付卡经 Visa Token Service 生成数字令牌，装入 Swoo Pay 钱包后在支持 NFC 的 Android、HarmonyOS 手机上拍机完成非接 POS 支付，无需出示实体卡，12-22 上线。原文未给发卡量、商户覆盖数、交易限额及钱包发卡处理方，Garmin Pay 等可穿戴仅列为待定后续；原文仅标日期无时刻，以当地中午占位。"
+    },
+    {
+      "title": "中国香港入境处扩展自助申请及领证服务站，11 岁起可自助补领身份证与特区护照",
+      "url": "https://www.info.gov.hk/gia/general/202612/23/P2026122300620.htm",
+      "publishedAt": "2026-12-23T19:50:00+08:00",
+      "industry": "identity",
+      "region": "apac",
+      "actionType": "无",
+      "gateNote": "属既有自助签发与受理终端的适用年龄及业务类别扩展，不涉卡体材料、芯片或签发机制变化，九类动作均不贴；终审可能按服务流程调整收紧，但公告与生效日（12-24）均在窗内且为官方一手。",
+      "discoveredBy": "deep-dive:\"December 23, 2026\" OR \"23 December 2026\" national identity card OR biometric passport OR eID launched OR awarded",
+      "note": "落在身份链路的签发与受理终端环节。将军澳入境处总部的申请与领证服务站自 12-24 起把永久性居民身份证换领、遗失补领及特区护照补领的最低自助年龄由 18 岁降至 11 岁，新增签证身份书换领与领取，护照自助领取降至 16 岁，并允许父母代 11 至 17 岁子女领证。原文未公布服务站台数、办证量或设备供应商，也不涉及证件卡体与芯片改动。"
+    },
+    {
+      "title": "东营市人社局社保卡一卡通配套设备采购定标，中国联通东营分公司中标 198.21 万元",
+      "url": "http://ggzy.dongying.gov.cn/jyxx/005001/005001005/20261223/8908bd19-2cf1-4cd8-ad82-08d9e6a73a19.html",
+      "publishedAt": "2026-12-23T00:00:00+08:00",
+      "industry": "banking",
+      "region": "apac",
+      "actionType": "授标",
+      "gateNote": "采购人、标的名称、金额 198.209 万元、中标人、定标日 12-22 均可核；但公告正文未列设备清单（在招标文件附件），无法确认是否含社保卡读写或即时制卡受理终端，终审可能按平台通用设备刷掉。",
+      "discoveredBy": "R2:\"2026年12月23日\" 社保卡 OR 身份证 OR 制卡 OR 个人化 中标 OR 采购",
+      "note": "项目为社会保障卡居民服务一卡通平台配套设备采购，对应社保卡受理与服务侧设备环节。东营市人社局 12-22 定标、12-23 公告，中国联合网络通信东营市分公司以 198.209 万元中标（预算 218.32 万元，另有中国移动等四家未中标），合同签订后三个月内到货安装验收。原文未公开分项设备清单与数量，亦未说明是否涉及制卡机、读卡器或卡体个人化，附件需编辑核实；发布时间仅标日期无时刻，以当地零点占位。"
+    }
+  ]
+}

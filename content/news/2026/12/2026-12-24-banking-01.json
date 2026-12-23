@@ -1,0 +1,79 @@
+{
+  "id": "2026-12-24-banking-01",
+  "slug": "ecobank-ghana-visa-swoo-pay-tokenized-contactless",
+  "industry": "banking",
+  "region": "africa",
+  "regions": [],
+  "tags": [
+    "issuing",
+    "tokenization",
+    "digital-wallet",
+    "acquiring"
+  ],
+  "status": "published",
+  "publishedAt": "2026-12-24T04:17:35+08:00",
+  "ingestedAt": "2026-12-24T02:30:36+08:00",
+  "originalLang": "en",
+  "sources": [
+    {
+      "name": "News Ghana",
+      "url": "https://newsthemegh.com/ecobank-ghana-introduces-contactless-mobile-payments-through-visa-and-swoo-pay",
+      "lang": "en",
+      "publishedAt": "2026-12-23T12:00:00+08:00"
+    }
+  ],
+  "title": {
+    "zh": "加纳 Ecobank 联合 Visa 与 Swoo Pay 上线令牌化非接支付",
+    "en": "Ecobank Ghana launches tokenized Visa card contactless payments with Swoo Pay",
+    "es": "Ecobank Ghana lanza pagos sin contacto con tarjetas Visa tokenizadas junto a Swoo Pay"
+  },
+  "summary": {
+    "zh": "Ecobank Ghana 于 2026 年 12 月 22 日联合 Visa 与钱包服务商 Swoo Pay 上线手机非接支付，该行 Visa 借记卡与预付卡经 Visa Token Service 换成数字令牌写入钱包，可在加纳支持非接的 POS 终端上以手机付款。",
+    "en": "Ecobank Ghana launched mobile contactless payments with Visa and Swoo Pay on 22 December 2026. Eligible Ecobank Visa debit and prepaid cards are tokenized through Visa Token Service into the Swoo Pay wallet for taps at contactless POS terminals in Ghana.",
+    "es": "Ecobank Ghana lanzó el 22 de diciembre de 2026 pagos móviles sin contacto con Visa y Swoo Pay. Las tarjetas Visa de débito y prepago elegibles se tokenizan mediante Visa Token Service en la billetera Swoo Pay para pagos en terminales POS sin contacto en Ghana."
+  },
+  "body": [
+    {
+      "kind": "h",
+      "text": {
+        "zh": "加纳上线的卡片令牌化路径",
+        "en": "How the Ghana card tokenization path works",
+        "es": "Cómo funciona la ruta de tokenización en Ghana"
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "Ecobank Ghana、Visa 与数字钱包服务商 Swoo Pay 于 2026 年 12 月 22 日推出面向该行 Visa 借记卡与预付卡持卡人的手机非接支付服务。持卡人把符合资格的 Ecobank Visa 卡添加到 Swoo Pay 钱包后，可在支持非接的 POS 终端上用兼容 NFC 的 Android、HarmonyOS 等手机完成付款，无需出示实体卡。",
+        "en": "Ecobank Ghana, Visa and digital wallet provider Swoo Pay launched a mobile contactless payment service on 22 December 2026 for holders of Ecobank Visa debit and prepaid cards. Cardholders add eligible cards to the Swoo Pay wallet and pay at contactless POS terminals using NFC-enabled Android, HarmonyOS and other supported phones without presenting the physical card.",
+        "es": "Ecobank Ghana, Visa y el proveedor de billeteras digitales Swoo Pay lanzaron el 22 de diciembre de 2026 un servicio de pago móvil sin contacto para titulares de tarjetas Visa de débito y prepago de Ecobank. Los titulares añaden tarjetas elegibles a la billetera Swoo Pay y pagan en terminales POS sin contacto con teléfonos Android, HarmonyOS y otros compatibles con NFC, sin mostrar la tarjeta física."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "Visa Token Service 在这项服务中把卡片主账号替换成数字令牌，交易时向商户传递令牌而非真实卡号。Ecobank Ghana 表示，该服务可用于配备兼容终端的超市、餐厅、药店等零售商户；公告未披露发卡量、接入商户数或单笔交易限额。",
+        "en": "Visa Token Service replaces the card primary account number with a digital token in this service, so merchants receive the token instead of the real card number during a transaction. Ecobank Ghana said the service works at supermarkets, restaurants, pharmacies and other retail outlets with compatible terminals; the announcement did not disclose card numbers, merchant counts or transaction limits.",
+        "es": "Visa Token Service sustituye el número de cuenta principal de la tarjeta por un token digital, de modo que los comercios reciben el token y no el número real de la tarjeta en cada transacción. Ecobank Ghana indicó que el servicio funciona en supermercados, restaurantes, farmacias y otros comercios con terminales compatibles; el anuncio no reveló volumen de tarjetas, número de comercios ni límites por operación."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "Ecobank Ghana 提到后续阶段可能把非接支付延伸至 Garmin Pay、Fidesmo Pay、Tappy Pay、Digiseq 和 Swatch Pay 等可穿戴钱包，同时明确这些选项取决于产品就绪、技术伙伴协议及监管与运营审批，目前尚未上线。",
+        "en": "Ecobank Ghana said later phases could extend contactless payments to wearable wallets including Garmin Pay, Fidesmo Pay, Tappy Pay, Digiseq and Swatch Pay, while stating that these options depend on product readiness, partner agreements and regulatory and operational approvals and are not currently available.",
+        "es": "Ecobank Ghana señaló que fases posteriores podrían ampliar los pagos sin contacto a billeteras wearables como Garmin Pay, Fidesmo Pay, Tappy Pay, Digiseq y Swatch Pay, aunque precisó que estas opciones dependen de la disponibilidad del producto, acuerdos con socios tecnológicos y aprobaciones regulatorias y operativas, y aún no están activas."
+      }
+    }
+  ],
+  "whyItMatters": {
+    "zh": "Visa Token Service 把 Ecobank Ghana 的借记卡与预付卡转成可写入第三方钱包的数字令牌，意味着加纳发卡行无需自建钱包或受理网络，就能让持卡人进入支持 NFC 的手机非接终端。对 Swoo Pay 一类钱包方，令牌化接入带来发卡行卡源而无需自行承担发卡资质；对区域收单机构与终端商，上线增加了需要兼容的令牌化钱包种类。眼前影响集中在加纳的卡片与钱包互操作链路，中长期能否把同一卡源铺到手表等可穿戴载体，仍取决于合作协议与监管审批。公告未给出发卡量、商户覆盖与限额，暂不足以估算交易迁移规模。",
+    "en": "Visa Token Service turns Ecobank Ghana debit and prepaid cards into digital tokens that a third-party wallet can hold. That lets a Ghanaian issuer reach NFC contactless POS terminals without building its own wallet or acceptance network, while Swoo Pay gains issuer-backed card credentials without taking on an issuing licence. Acquirers and terminal providers in Ghana now have one more tokenized wallet to support. The immediate effect is on card-to-wallet interoperability in Ghana; extending the same card credentials to watches and other wearables depends on partner agreements and regulatory approvals. With no card volume, merchant coverage or transaction limits disclosed, the scale of volume migration cannot yet be estimated.",
+    "es": "Visa Token Service convierte las tarjetas de débito y prepago de Ecobank Ghana en tokens digitales que puede alojar una billetera de terceros. Así, un emisor ghanés llega a los terminales POS sin contacto con NFC sin construir su propia billetera ni red de aceptación, mientras Swoo Pay obtiene credenciales respaldadas por un emisor sin asumir una licencia de emisión. Los adquirentes y proveedores de terminales de Ghana deben admitir una billetera tokenizada más. El efecto inmediato se centra en la interoperabilidad tarjeta-billetera en Ghana; llevar esas mismas credenciales a relojes y otros wearables dependerá de acuerdos entre socios y aprobaciones regulatorias. Sin datos de volumen de tarjetas, cobertura de comercios ni límites por operación, aún no puede estimarse la magnitud del traslado de transacciones."
+  },
+  "confidence": 0.55,
+  "ai": {
+    "model": "claude-opus-6",
+    "promptVersion": "2026-12-24-banking"
+  }
+}

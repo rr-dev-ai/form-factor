@@ -1,0 +1,83 @@
+{
+  "id": "2026-12-24-telecom-01",
+  "slug": "vodafone-germany-cross-os-esim-profile-reuse",
+  "industry": "telecom",
+  "region": "europe",
+  "regions": [],
+  "tags": [
+    "esim",
+    "rsp"
+  ],
+  "status": "published",
+  "publishedAt": "2026-12-24T04:17:44+08:00",
+  "ingestedAt": "2026-12-24T02:50:53+08:00",
+  "originalLang": "en",
+  "sources": [
+    {
+      "name": "KarloBag",
+      "url": "https://karlobag.eu/en/technology/vodafone-expands-esim-transfer-between-android-and-iphone-in-germany-for-contrac-1k1cy",
+      "lang": "en",
+      "publishedAt": "2026-12-23T08:22:00+01:00"
+    },
+    {
+      "name": "Vodafone",
+      "url": "https://www.vodafone.com/news/services/vodafone-and-google-partner-to-launch-e-sim-transfer-experience-for-google-pixel-9a-smartphone",
+      "lang": "en",
+      "publishedAt": "2025-04-14T00:00:00Z"
+    }
+  ],
+  "title": {
+    "zh": "沃达丰德国开放 iPhone 与安卓间免二维码 eSIM 转移",
+    "en": "Vodafone Germany opens QR-code-free eSIM transfer between iPhone and Android",
+    "es": "Vodafone Alemania habilita la transferencia de eSIM sin QR entre iPhone y Android"
+  },
+  "summary": {
+    "zh": "沃达丰德国 12 月 23 日把 eSIM Profile Re-Use 扩展到 iPhone 与安卓之间，合约用户可在新机初始设置时免二维码、免 ePIN 迁移现有 profile；首批支持 Pixel 系列与 iOS 27.3 及以上 iPhone，转移后旧机 profile 自动停用并移除。",
+    "en": "Vodafone Germany extended eSIM Profile Re-Use to transfers between iPhone and Android on 23 December. Contract subscribers can move an existing profile during new-phone setup without an activation QR code or ePIN; the first wave covers Pixel models and iPhones on iOS 27.3 or later, and the old profile is deactivated and removed after the move.",
+    "es": "Vodafone Alemania amplió el 23 de diciembre eSIM Profile Re-Use a los traslados entre iPhone y Android. Los abonados con contrato pueden mover un perfil existente durante la configuración inicial del equipo nuevo sin código QR ni ePIN; la primera fase cubre modelos Pixel e iPhone con iOS 27.3 o posterior, y el perfil antiguo se desactiva y elimina al completar el traslado."
+  },
+  "body": [
+    {
+      "kind": "p",
+      "text": {
+        "zh": "沃达丰德国于 2026 年 12 月 23 日开放 iPhone 与安卓手机之间的双向 eSIM 直接转移，面向合约用户，可在不申请新 eSIM、不获取激活二维码或 ePIN 的情况下把现有号码搬到新机。此前沃达丰德国的这一免二维码转移仅在相同操作系统的设备之间可用。",
+        "en": "Vodafone Germany opened two-way direct eSIM transfer between iPhone and Android handsets on 23 December 2026 for contract customers, letting them move an existing number to a new device without ordering a new eSIM or obtaining an activation QR code or ePIN. Until now, this QR-code-free transfer on Vodafone Germany's network worked only between devices running the same operating system.",
+        "es": "Vodafone Alemania habilitó el 23 de diciembre de 2026 la transferencia directa bidireccional de eSIM entre iPhone y dispositivos Android para clientes con contrato, sin pedir una nueva eSIM ni obtener un código QR o ePIN de activación. Hasta entonces, este traslado sin código QR en la red de Vodafone Alemania solo funcionaba entre equipos con el mismo sistema operativo."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "eSIM Profile Re-Use 的机制是复用旧机上已有的 profile，而不是在运营商侧重新签发一份配置。沃达丰与谷歌依据 GSMA TS.43 标准共同开发该技术，2024 年 7 月扩展到三星手机、2025 年 4 月 14 日随 Pixel 9a 在德国上线；此次变化把适用范围从同系统换机扩到跨系统换机。",
+        "en": "eSIM Profile Re-Use reuses the profile already installed on the old handset instead of issuing a fresh configuration from the operator. Vodafone developed the mechanism with Google on the GSMA TS.43 standard, extending it to Samsung phones in July 2024 and to the Pixel 9a in Germany on 14 April 2025; the 23 December change widens its scope from same-OS upgrades to cross-OS swaps.",
+        "es": "eSIM Profile Re-Use reutiliza el perfil ya instalado en el equipo anterior en lugar de emitir una configuración nueva desde el operador. Vodafone desarrolló el mecanismo con Google sobre la norma GSMA TS.43, lo extendió a los teléfonos Samsung en julio de 2024 y al Pixel 9a en Alemania el 14 de abril de 2025; el cambio del 23 de diciembre amplía su alcance de renovaciones dentro del mismo sistema a cambios entre sistemas."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "跨系统转移需要两台手机靠近，在新机初始设置阶段发起，新机须设置屏幕锁；转移成功后原有 profile 在新机激活、旧机上的安装自动停用并删除。首批覆盖多款 Google Pixel 与运行 iOS 27.3 或更高版本的 iPhone，三星机型已宣布后续支持但未给日期，CallYa 预付费用户暂不适用。",
+        "en": "Cross-OS transfer requires both phones to be next to each other and to start during the new phone's initial setup, with a screen lock configured on the new device. On completion the profile activates on the new handset while the old installation is deactivated and deleted automatically. The first wave covers multiple Google Pixel models and iPhones running iOS 27.3 or later; Samsung support is announced without a date, and CallYa prepaid customers are excluded for now.",
+        "es": "El traslado entre sistemas exige tener ambos teléfonos próximos e iniciarlo durante la configuración inicial del equipo nuevo, con bloqueo de pantalla activado. Al finalizar, el perfil se activa en el equipo nuevo y la instalación antigua se desactiva y elimina automáticamente. La primera fase cubre varios modelos Google Pixel e iPhone con iOS 27.3 o posterior; el soporte para Samsung está anunciado sin fecha y los clientes prepago CallYa quedan excluidos por ahora."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "德国市场上，Deutsche Telekom 与 1&1 此前已支持 iPhone 与安卓之间的直接 eSIM 转移，瑞士 Swisscom 以及奥地利 A1、Magenta 也在支持名单内。沃达丰德国此次补齐跨系统能力，其区别点是继续沿用 profile 复用而非重新下发，用户换机时无需再向运营商申请补发流程。",
+        "en": "In Germany, Deutsche Telekom and 1&1 already supported direct eSIM transfers between iPhone and Android, while Swisscom in Switzerland and A1 and Magenta in Austria are also listed as supporting them. Vodafone Germany's addition closes the cross-OS gap while keeping profile reuse rather than re-issuance, so subscribers changing handsets avoid the operator's replacement process.",
+        "es": "En Alemania, Deutsche Telekom y 1&1 ya admitían transferencias directas de eSIM entre iPhone y Android, mientras que Swisscom en Suiza y A1 y Magenta en Austria también figuran en la lista de compatibilidad. La incorporación de Vodafone Alemania cubre la brecha entre sistemas manteniendo la reutilización del perfil en lugar de la reemisión, de modo que los abonados evitan el proceso de reposición del operador."
+      }
+    }
+  ],
+  "whyItMatters": {
+    "zh": "profile 复用从同系统扩展到跨系统，直接改变换机时的 eSIM 供给流程：沃达丰德国合约用户不再因换到另一操作系统而触发重新签发与 QR 码核验，运营商侧减少补发工单与客服介入，设备侧则把换机门槛从操作系统一致转为机型与系统版本达标。Pixel 系列与 iOS 27.3 成为首批门槛，CallYa 预付费与三星机型被排除在首期之外，意味着这一能力在短期内仍受套餐类型与终端清单双重限制。对 eSIM 相关的集成商而言，可复用的跨系统 profile 迁移降低了换机环节的失败率，但旧机 profile 自动删除也要求换机前完成凭证与数据备份，否则原设备会立即失去移动连接。",
+    "en": "Extending profile reuse from same-OS to cross-OS switches changes how eSIMs are provisioned during a handset upgrade: Vodafone Germany contract customers no longer trigger re-issuance and QR-code verification when moving to another platform, cutting the operator's reissue tickets and support contacts. The requirement shifts from matching operating systems to meeting handset and OS-version lists, with Pixel models and iOS 27.3 in the first wave while CallYa prepaid and Samsung devices stay out. For integrators working on eSIM transfer flows, cross-OS reuse reduces migration failures, but automatic deletion on the old device means credentials and data must be backed up before the switch or the previous handset loses mobile connectivity immediately.",
+    "es": "Extender la reutilización del perfil de cambios dentro del mismo sistema a cambios entre sistemas modifica el suministro de eSIM al renovar el terminal: los clientes con contrato de Vodafone Alemania ya no activan una reemisión ni una verificación con código QR al pasar a otra plataforma, lo que reduce las solicitudes de reposición y la intervención de atención al cliente. El requisito pasa de coincidir en sistema operativo a cumplir listas de modelos y versiones, con Pixel e iOS 27.3 en la primera fase y CallYa prepago y Samsung excluidos. Para los integradores de flujos de transferencia eSIM, la reutilización entre plataformas reduce fallos de migración, pero la eliminación automática en el equipo antiguo obliga a respaldar credenciales y datos antes del cambio para no perder la conexión móvil."
+  },
+  "confidence": 0.62,
+  "ai": {
+    "model": "claude-opus-6",
+    "promptVersion": "editor-telecom-2026-12-24"
+  }
+}

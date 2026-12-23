@@ -1,0 +1,184 @@
+{
+  "fetchedFor": "2026-12-24",
+  "startedAt": "2026-12-24T01:50:21+08:00",
+  "finishedAt": "2026-12-24T01:54:51+08:00",
+  "gate": {
+    "index": "content/_raw/2026-12-24.index.json",
+    "fetchedFor": "2026-12-24",
+    "itemCount": 106,
+    "passed": true,
+    "checkedAt": "2026-12-24T01:50:28+08:00"
+  },
+  "matrix": {
+    "included": 0,
+    "dropped": {
+      "published": 0,
+      "outOfWindow": 0,
+      "noDate": 7,
+      "lowConfidence": 99
+    },
+    "gap": ["apac", "cis", "mena", "europe", "north-america", "latam", "africa"],
+    "cellGap": [],
+    "industryGap": ["banking", "telecom", "identity"],
+    "at": "2026-12-24T01:50:33+08:00"
+  },
+  "phases": [
+    {
+      "phase": "R0-gnews",
+      "queryCount": 1,
+      "queries": ["node scripts/fetch-gnews.mjs 2026-12-24"],
+      "result": "6 组 RSS 查询、parsed 74、kept 19、pruned 18、deduped 1、items 18。命中 Maroc Telecom×SBIN 贝宁合并（入选）、WhatsApp 印度 SIM binding（事件 12-18 出窗）、techpana 国民 ID 强制购 SIM（无具体变更）、DR Congo 国民身份证（12-10 已发同线）、Baraka 等旅游 eSIM 与棒球噪音；其余 0 条入选。",
+      "at": "2026-12-24T01:50:39+08:00"
+    },
+    {
+      "phase": "R0-telco-watchlist",
+      "queryCount": 3,
+      "queries": [
+        "\"Maroc Telecom\" SBIN Benin merger agreement December 2026",
+        "\"SIM card\" procurement OR tender OR award \"December 2026\" operator",
+        "\"eSIM\" OR \"RSP\" supply agreement operator \"December 2026\" -travel -esimkite -mobimatter"
+      ],
+      "result": "定位 Maroc Telecom×SBIN 一手转述（TRT Afrika / Yabiladi）并 WebFetch 核对 61% 持股、逾 1100 万用户、待监管批准；SIM 采购查询全为 12-01～12-16 超窗标（中国铁塔、IESCO、VNPT、PhilGEPS、TED 克罗地亚）；eSIM/RSP 查询全被 MobiMatter 旅游站占满。1 条入选。",
+      "at": "2026-12-24T01:51:06+08:00"
+    },
+    {
+      "phase": "R1",
+      "queryCount": 7,
+      "queries": [
+        "\"22 December 2026\" OR \"23 December 2026\" bank card issuance OR \"smart card\" OR passport China OR India OR Philippines",
+        "\"23 декабря 2026\" OR \"22 декабря 2026\" банковская карта OR удостоверение личности OR SIM-карт",
+        "\"22 December 2026\" OR \"23 December 2026\" \"card\" issuing OR \"national ID\" UAE OR Saudi OR Egypt OR Jordan",
+        "\"22 December 2026\" OR \"23 December 2026\" \"eID\" OR \"passport\" OR \"card issuing\" OR \"EMV\" Europe",
+        "\"22 December 2026\" OR \"23 December 2026\" \"card issuing\" OR \"mDL\" OR \"SoftPOS\" OR \"EMV\" United States OR Canada",
+        "\"22 de diciembre de 2026\" OR \"23 de diciembre de 2026\" tarjeta emisión OR personalización OR \"documento de identidad\"",
+        "\"22 December 2026\" OR \"23 December 2026\" \"SIM card\" OR \"ID card\" OR \"bank card\" Africa OR Nigeria OR Kenya OR Ghana"
+      ],
+      "result": "命中 NADRA 12-25 二维码身份证（12-23 已发同线）、EU 第 22 轮制裁放宽发卡（12-23 已发）、墨西哥 SIM 登记指南无具体变更、巴基斯坦 PTA SIM 核验（12-18 出窗）、EUDI 钱包 12-24 截止评论稿；其余为银行营销页与旅游站。0 条入选。",
+      "at": "2026-12-24T01:51:23+08:00"
+    },
+    {
+      "phase": "R2",
+      "queryCount": 5,
+      "queries": [
+        "PRNewswire OR BusinessWire \"December 23, 2026\" OR \"December 22, 2026\" card issuing OR EMV OR tokenization OR ID card",
+        "Finopotamus OR CorServ OR Velera OR Enfuce OR Fiserv \"card\" \"December 2026\" credit union issuing personalization",
+        "\"2026年12月23日\" 社保卡 OR 身份证 OR 制卡 OR 个人化 中标 OR 采购",
+        "IDEMIA OR Thales OR \"G+D\" OR Veridos OR PERURI \"December 2026\" passport OR \"ID card\" OR eSIM contract",
+        "\"December 23, 2026\" OR \"December 22, 2026\" bank \"debit card\" OR \"credit card\" OR \"prepaid card\" launch OR issues"
+      ],
+      "result": "命中东营市社保卡一卡通配套设备成交公告（12-22 定标/12-23 公告，198.209 万元，入选并标注设备清单待核）；MoonPay Cards 稳定币发卡（范围门弃）、Fiserv×Amex Clover 卡（12-16 出窗且 12-19 已发）、Crédit Agricole×Enfuce（11-17 已发）、广州社保卡招标（12-03 出窗且 12-04 已发）。1 条入选。",
+      "at": "2026-12-24T01:51:41+08:00"
+    },
+    {
+      "phase": "R3",
+      "queryCount": 6,
+      "basedOn": [
+        "R1 拉美/多米尼加 cédula 结果 → 西语 licitación/adjudicación",
+        "R0 巴西 askTender 结果 → 葡语 edital/licitação",
+        "R1 MENA 证件结果 → 阿语 مناقصة/ترسية",
+        "R2 东营成交公告 → 中文 ccgp 按日直查",
+        "R1 克罗地亚 TED SIM 标 → 德语 Ausschreibung/TED",
+        "R1 俄语 CIS 结果 → 俄语 тендер/закупка"
+      ],
+      "queries": [
+        "\"licitación\" OR \"adjudicación\" \"tarjetas\" OR \"cédula\" \"diciembre 2026\" banco OR registro",
+        "\"edital\" OR \"licitação\" \"cartão\" \"dezembro de 2026\" emissão OR personalização",
+        "\"مناقصة\" OR \"ترسية\" \"بطاقة الهوية\" OR \"بطاقة بنكية\" ديسمبر 2026",
+        "site:ccgp.gov.cn \"2026年12月23日\" 身份证 OR 制证 OR 智能卡 OR 卡体 中标",
+        "\"Ausschreibung\" OR \"Tenders Electronic Daily\" \"SIM-Karten\" OR \"Personalausweis\" Dezember 2026",
+        "\"тендер\" OR \"закупка\" \"SIM-карт\" OR \"банковских карт\" \"декабрь 2026\""
+      ],
+      "result": "延续「采购词价值在撞一手项目」规律：阿语轮撞出 PhilGEPS LANDBANK 10 万张 EMV 卡（12-23 已发同线）与成都银行制卡个人化（12-08 出窗）；中文 ccgp 给出浙江身份证膜打印机维保（12-23 已投）与天津、榆林旧标；其余四语全回招标聚合站与过期公告。0 条入选。",
+      "at": "2026-12-24T01:51:52+08:00"
+    },
+    {
+      "phase": "R4",
+      "queryCount": 3,
+      "archiveReads": 3,
+      "basedOn": [
+        "R1/R3 无 identity 硬命中 → idtechwire.com 归档直读",
+        "R1/R3 无 window 内身份授权 → biometricupdate /202612 归档直读",
+        "R1/R3 无 card 授权 → paymentsindustryintelligence.com 归档直读",
+        "R4 归档页条目 → 定向词反查"
+      ],
+      "queries": [
+        "idtechwire \"December 22, 2026\" OR \"December 23, 2026\" passport OR \"ID card\" OR wallet",
+        "\"biometricupdate\" \"December 22, 2026\" OR \"December 23, 2026\"card issuance OR \"mobile driver\" OR \"eID\" OR passport",
+        "\"paymentscardsandmobile\" OR \"fintechnews\" OR \"mobileworldlive\" \"December 2026\" SIM tender OR card issuing OR eSIM"
+      ],
+      "result": "idtechwire 首页给出 CBP 三排乘员出境人脸拍摄 RFI（后经去重与今日 index 的 biometricupdate 同事件线冲突剔除）、WAKI 沙特学校人脸支付案例（三年 accumulated、非窗内新变化）；biometricupdate 12-22/23 十条多为观点稿及已在 index 标注的 Trust Stamp×Seiko；payments 首页停在 12-20。0 条入选。",
+      "at": "2026-12-24T01:52:07+08:00"
+    },
+    {
+      "phase": "R5",
+      "queryCount": 3,
+      "basedOn": ["R0/R1 telecom 全空 → SGP.32/eIM/iSIM 术语切入", "R4 identity 弱命中 → 新兴身份术语", "R1 卡体材料线索 → 量子安全卡/eco-SIM 术语"],
+      "queries": [
+        "\"SGP.32\" OR \"eIM\" OR \"iSIM\" \"December 2026\" operator launch OR certified OR commercial",
+        "\"mDL issuance\" OR \"verifiable credential\" OR \"age assurance\" \"December 22, 2026\" OR \"December 23, 2026\"",
+        "\"quantum-safe card\" OR \"softPOS certification\" OR \"eco-SIM\" OR \"paper-based SIM\" 2026"
+      ],
+      "result": "SGP.32 全为 POND IoT（12-15/16 已投）、G+D MFF4（12-07）与 sgp32.co.uk 综述；mDL 全为 NIST SP 1800-42 与欧盟实施条例旧稿；量子卡全为中移互联网×紫光同芯 11 月旧稿。0 条入选。",
+      "at": "2026-12-24T01:52:47+08:00"
+    },
+    {
+      "phase": "R6",
+      "queryCount": 4,
+      "basedOn": ["R1/R3 各语本地语言近全废 → 12-23 母语日期锚定重投，不复用原 query"],
+      "queries": [
+        "\"23 декабря 2026\" карта OR паспорт OR удостоверение выпуск OR закупка OR банк",
+        "\"23 de dezembro de 2026\" cartão OR \"documento de identidade\" emissão OR banco OR contrato",
+        "\"23 ديسمبر 2026\" بطاقة OR جواز سفر إصدار OR بنك OR ترسية",
+        "\"23 de diciembre de 2026\" tarjeta OR cédula emisión OR banco OR contrato"
+      ],
+      "result": "四语全为节日营业时间、汇率表、养老金发放日与公积金/社保卡办理指南，无凭证形态或机制变化。0 条入选。",
+      "at": "2026-12-24T01:53:36+08:00"
+    },
+    {
+      "phase": "deep-dive",
+      "queryCount": 14,
+      "basedOn": ["R2/R3 中文采购词有效 → 按 12-23 精确日期与 ccgp 编号深挖", "R1/R6 Africa/banking、apac/identity 全空 → 按 12-22/23 事件日与官方新闻室反查"],
+      "queries": [
+        "\"2026年12月23日\" \"中标\" OR \"成交\" \"社会保障卡\" OR \"身份证\" 制卡 OR 个人化 OR 设备",
+        "\"December 23, 2026\" \"SIM cards\" OR \"UICC\" OR \"eSIM\" contract OR award OR tender OR supply",
+        "\"December 23, 2026\" \"passport\" OR \"national ID\" contract OR awarded OR issued OR launched",
+        "\"December 22, 2026\" OR \"December 23, 2026\" \"payment card\" OR \"EMV\" OR \"POS\" certification OR launch OR bank",
+        "\"National ID card now mandatory for obtaining SIM cards and opening bank accounts\" techpana",
+        "\"WhatsApp begins testing SIM binding in India ahead of January 1 deadline\" varindia",
+        "\"t20261223\" ccgp 身份证 OR 社保卡 OR 制卡 OR 卡体 OR 个人化",
+        "\"December 23, 2026\" OR \"23 December 2026\" \"card\" \"issuer\" OR \"acquiring\" OR \"passport\" OR \"ID card\" Africa OR \"Latin America\" OR \"Middle East\"",
+        "\"December 23, 2026\" \"PRNewswire\" OR \"GlobeNewswire\" \"card\" \"token\" OR \"issuing\" OR \"EMV\" OR \"passport\"",
+        "\"December 23, 2026\" OR \"December 22, 2026\" \"national identity card\" OR \"biometric passport\" OR \"eID\" launched OR awarded",
+        "\"23 декабря 2026\" \"НСПК\" OR \"Мир\" OR \"Сбербанк\" OR \"МВД\" карта OR паспорт",
+        "\"23 de diciembre de 2026\" \"RENIEC\" OR \"Registraduría\" OR \"INE\" OR \"Banxico\" OR \"cédula\" OR \"tarjeta\"",
+        "\"入境處擴自助申請及領取服務範圍\" 2026年12月23日 個人證件服務站",
+        "\"东营市\" \"社会保障卡居民服务\" \"设备采购\" 2026 招标 终端 读卡"
+      ],
+      "result": "命中 Ecobank Ghana×Visa×Swoo Pay 12-22 上线（入选）、中国香港入境处 12-24 自助服务站扩展官方新闻公报（入选）、东营项目招标公告核对预算 218.32 万元（支撑入选）。其余剔除：Handwave ISO 27001（信息安全认证非凭证机制）、Payments NZ Rules v73（11-20 生效出窗）、SEPCO 90,900 张 M2M SIM 与美使馆基辅 948 线 RFQ（12-02～12-11 出窗）、FNB 南非 240 网点（8 月旧稿）、NADRA 二维码身份证（12-23 已发）。",
+      "at": "2026-12-24T01:54:51+08:00"
+    }
+  ],
+  "queryTotal": 46,
+  "archiveReads": 4,
+  "originalWebFetch": 13,
+  "included": [
+    "africa/telecom Maroc Telecom 收购合并贝宁 SBIN，61% 持股、逾 1100 万用户（Yabiladi 12-23）",
+    "africa/banking Ecobank Ghana×Visa×Swoo Pay 手机非接令牌化支付 12-22 上线（newsthemegh 12-23）",
+    "apac/identity 中国香港入境处 12-24 扩展自助申请与领证服务站至 11 岁（info.gov.hk 12-23 19:50）",
+    "apac/banking 东营市社保卡一卡通配套设备成交 198.209 万元（ggzy.dongying 12-23，设备清单待核）"
+  ],
+  "verifiedButDropped": [
+    "CBP BIOVEXEXIT-2026 出境三排乘员人脸拍摄 RFI（ID Tech 12-22）：与今日 index 已标注 biometricupdate 同事件线，按去重规则剔除",
+    "Trust Stamp×Seiko Solutions 日本生物认证合作扩展（biometricupdate 12-23 08:15 EST）：URL 已在今日 index 标注，且无具名部署",
+    "WAKI×Innovatrics 沙特 180 所学校人脸支付案例（ID Tech 12-21）：三年累计运营数据，非 72h 内新变化",
+    "WhatsApp 印度 SIM binding 测试（varindia 12-22 转载）：原始事件 12-18（India Today），超窗",
+    "Handwave ISO/IEC 27001:2022 认证（PRNewswire 12-22，证书 11-27 签发）：通用信息安全管理体系认证，不落三条链路认证口径",
+    "Payments NZ Rules v73（11-20 生效，12-23 报道）：允许压印或印刷 PAN，事件日超窗",
+    "SEPCO 90,900 张 M2M SIM 框架预审（12-07 发布，12-25 截止）、美国驻基辅使馆 948 线 SIM/eSIM RFQ（12-02 发布）：均超窗",
+    "南非 FNB×DHA 240 网点 Smart ID 服务（TLDR Africa）：2026-08-03 旧稿",
+    "NADRA 12-25 二维码身份证（12-23-banking/identity 已发同线）、EU 第 22 轮制裁发卡豁免（12-23 已发）、PhilGEPS LANDBANK 10 万张 EMV 卡（12-23 已发）",
+    "MoonPay Cards 稳定币 Visa 发卡（12-21）：标的不落三条链路",
+    "Fiserv×Amex Clover 卡（12-16 出窗且 12-19 已发）、浙江身份证膜打印机维保 105 万（12-23 已投）、广州社保卡招标 440.98 万（12-03 出窗且 12-04 已发）"
+  ],
+  "notes": "R0 gnews 18 条留 18、电信清单 3 组；六轮 query 数 R1 7 / R2 5 / R3 6 / R4 3+3 归档直读 / R5 3 / R6 4，均达下限，R3 起 basedOn 已逐轮写明，每轮结束均执行 date -Iseconds 实测。另做 14 条定向深挖。matrix 计入 0 条（106 条中低置信 99、无日期 7），21 格全空；补位 4 条落 africa/telecom、africa/banking、apac/identity、apac/banking。cis、mena、europe、north-america、latam 五区三行业仍全空，telecom 只落 africa 一格。"
+}

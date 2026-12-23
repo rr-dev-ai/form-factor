@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-23T20:15:35.911Z",
+  "selected": [
+    {
+      "industry": "telecom",
+      "slug": "vodafone-germany-cross-os-esim-profile-reuse",
+      "score": 0.62,
+      "reason": "region-floor",
+      "region": "europe",
+      "sourceDate": "2026-12-24"
+    },
+    {
+      "industry": "identity",
+      "slug": "yadong-border-inspection-verification-award",
+      "score": 0.52,
+      "reason": "region-floor",
+      "region": "apac",
+      "sourceDate": "2026-12-24"
+    },
+    {
+      "industry": "identity",
+      "slug": "texas-dps-launches-texasdldirect-virtual-issuance",
+      "score": 0.68,
+      "reason": "region-floor",
+      "region": "north-america",
+      "sourceDate": "2026-12-24"
+    },
+    {
+      "industry": "identity",
+      "slug": "india-oci-first-applicants-us-biometrics-vfs-global",
+      "score": 0.54,
+      "reason": "industry-floor",
+      "region": "north-america",
+      "sourceDate": "2026-12-24"
+    },
+    {
+      "industry": "identity",
+      "slug": "grcbank-xinchuang-four-in-one-card-reader-fingerprint-award",
+      "score": 0.48,
+      "reason": "fill",
+      "region": "apac",
+      "sourceDate": "2026-12-24"
+    },
+    {
+      "industry": "banking",
+      "slug": "ecobank-ghana-visa-swoo-pay-tokenized-contactless",
+      "score": 0.55,
+      "reason": "manual",
+      "region": "africa",
+      "sourceDate": "2026-12-24"
+    }
+  ],
+  "alternates": [],
+  "expired": [],
+  "gaps": [
+    {
+      "region": "cis",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "mena",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "latam",
+      "note": "池内 0 条"
+    }
+  ],
+  "unaccounted": [],
+  "conflicts": [
+    {
+      "kind": "undated",
+      "detail": "banking/ecobank-ghana-visa-swoo-pay-tokenized-contactless 的 sources 缺 publishedAt，无法判定时效",
+      "resolution": "原文 December 23, 2026 发布、12-22 上线，补 publishedAt=2026-12-23T12:00:00+08:00 后 manual 调入",
+      "resolved": true
+    }
+  ]
+}
