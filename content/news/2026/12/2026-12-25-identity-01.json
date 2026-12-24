@@ -1,0 +1,62 @@
+{
+  "id": "2026-12-25-identity-01",
+  "slug": "national-immigration-administration-haixin-liveness-software-award",
+  "industry": "identity",
+  "region": "apac",
+  "regions": [],
+  "tags": [
+    "biometrics",
+    "liveness",
+    "verification"
+  ],
+  "status": "published",
+  "publishedAt": "2026-12-25T04:18:12+08:00",
+  "ingestedAt": "2026-12-25T03:11:00+08:00",
+  "originalLang": "zh",
+  "sources": [
+    {
+      "name": "中国政府采购网",
+      "url": "https://www.ccgp.gov.cn/cggg/zygg/zbgg/202612/t20261224_27941910.htm",
+      "lang": "zh",
+      "publishedAt": "2026-12-24T17:57:00+08:00"
+    }
+  ],
+  "title": {
+    "zh": "国家移民管理局 98 万元采购海鑫智圣人脸活体检测软件",
+    "en": "China's immigration agency buys 980,000 yuan of Haixin liveness detection software",
+    "es": "La Administración Nacional de Inmigración de China compra software de detección de vida de Haixin por 980.000 yuanes"
+  },
+  "summary": {
+    "zh": "中国政府采购网 12 月 24 日公告，国家移民管理局以 98 万元向北京海鑫智圣技术有限公司采购人脸活体深度伪造检测软件，含 Harmony、iOS、Android、H5 四套端侧 SDK 与服务端人脸活体防伪检测，单价分别为 10 万元与 58 万元。",
+    "en": "China's government procurement portal announced on December 24 that the National Immigration Administration awarded Beijing Haixin Zhisheng Technology a 980,000 yuan contract for face liveness and deepfake detection software, covering four client-side SDKs (Harmony, iOS, Android, H5) and a server-side anti-spoofing module, priced at 100,000 yuan and 580,000 yuan each.",
+    "es": "El portal de contratación pública de China anunció el 24 de diciembre que la Administración Nacional de Inmigración adjudicó a Beijing Haixin Zhisheng Technology un contrato de 980.000 yuanes para software de detección de vida facial y falsificaciones profundas, con cuatro SDK de cliente (Harmony, iOS, Android, H5) y un módulo servidor de detección de vida, a 100.000 y 580.000 yuanes respectivamente."
+  },
+  "body": [
+    {
+      "kind": "p",
+      "text": {
+        "zh": "中国政府采购网 12 月 24 日发布中标公告，国家移民管理局人脸活体深度伪造检测软件采购项目（编号 ZKXJTC-2026-H082）由北京海鑫智圣技术有限公司中标，中标金额 98 万元，中标人综合得分 92.90 分，代理服务费 0.882 万元。",
+        "en": "China's government procurement portal published the award notice on December 24 for the National Immigration Administration's face liveness and deepfake detection software project (ZKXJTC-2026-H082), won by Beijing Haixin Zhisheng Technology for 980,000 yuan. The winning bidder scored 92.90, and the agency fee was 8,820 yuan.",
+        "es": "El portal de contratación pública de China publicó el 24 de diciembre la adjudicación del proyecto de software de detección de vida facial y falsificaciones profundas de la Administración Nacional de Inmigración (ZKXJTC-2026-H082), ganado por Beijing Haixin Zhisheng Technology por 980.000 yuanes. La adjudicataria obtuvo 92,90 puntos y la comisión de agencia fue de 8.820 yuanes."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "公告列明五项标的各 1 套：鑫模态人脸活体检测软件（Harmony 版）V1.0、移动端人脸活体检测软件（iOS 版）V3.0、移动端人脸活体检测软件（Android 版）V3.0、H5 活体人像识别软件 V3.0，单价均为 10 万元；海鑫人脸活体检测身份识别系统（身份鉴别系统）V3.0 单价 58 万元。国家移民管理局负责出入境证件签发与口岸查验，公告未披露部署口岸、终端台数与上线时间。",
+        "en": "The notice lists five items, one unit each: Xinmotai face liveness detection software (Harmony edition) V1.0, mobile face liveness detection software (iOS edition) V3.0, mobile face liveness detection software (Android edition) V3.0 and H5 liveness portrait recognition software V3.0, each at 100,000 yuan, plus the Haixin face liveness detection identity recognition system V3.0 at 580,000 yuan. The National Immigration Administration handles exit-entry document issuance and border inspection; the notice gives no deployment ports, terminal counts or rollout date.",
+        "es": "El anuncio detalla cinco partidas, una unidad cada una: Xinmotai (edición Harmony) V1.0, software móvil de detección de vida facial para iOS V3.0 y Android V3.0, y software H5 V3.0, a 100.000 yuanes cada uno, más el sistema de identificación con detección de vida facial Haixin V3.0 a 580.000 yuanes. La Administración Nacional de Inmigración gestiona la emisión de documentos de salida y entrada y la inspección fronteriza; el anuncio no indica puestos de despliegue, número de terminales ni fecha de puesta en servicio."
+      }
+    }
+  ],
+  "whyItMatters": {
+    "zh": "国家移民管理局把人脸活体与深度伪造检测软件写入统一采购清单，五项端侧与服务端 SDK 都标明版本号和单价，给证件核验链上的供应商提供了可核的价格与部署口径。对北京海鑫智圣而言，端侧 Harmony、iOS、Android、H5 与服务端防伪检测同时中标，移动采集与后台比对两条路径需要保持同一套活体判定标准；对口岸与证件受理系统集成商而言，后续对接要核对这五个版本的接口与深度伪造识别阈值。公告未给出闸机或受理终端型号，实际装机规模与更新周期仍待后续合同披露。",
+    "en": "The National Immigration Administration's bundled purchase of face liveness and deepfake detection software, with version numbers and unit prices for all five client and server SDKs, gives suppliers on the identity verification chain a verifiable pricing and deployment reference. For Beijing Haixin Zhisheng, winning both the client-side Harmony, iOS, Android and H5 modules and the server-side anti-spoofing module means mobile capture and back-end comparison must share one liveness decision standard. Integrators serving border checkpoints and document acceptance counters will need to check the interfaces and deepfake thresholds of these five versions. The notice names no gate or terminal model, so installed scale and replacement timing remain undisclosed.",
+    "es": "La compra conjunta de software de detección de vida facial y falsificaciones profundas por la Administración Nacional de Inmigración, con versiones y precios unitarios para los cinco SDK de cliente y servidor, ofrece a los proveedores de la cadena de verificación de identidad una referencia verificable de precios y despliegue. Para Beijing Haixin Zhisheng, adjudicarse los módulos de cliente Harmony, iOS, Android y H5 junto con el módulo servidor implica que la captura móvil y la comparación en back-end deben compartir un mismo criterio de prueba de vida. Los integradores de puestos fronterizos y ventanillas de documentos deberán revisar las interfaces y umbrales de detección de estas cinco versiones. El anuncio no nombra modelos de torniquetes ni terminales, por lo que la escala instalada y los plazos de renovación siguen sin revelarse."
+  },
+  "confidence": 0.68,
+  "ai": {
+    "model": "claude-opus-6",
+    "promptVersion": "identity-editor-2026-12-25"
+  }
+}

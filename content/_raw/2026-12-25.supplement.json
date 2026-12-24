@@ -1,0 +1,75 @@
+{
+  "fetchedAt": "2026-12-25T01:53:42+08:00",
+  "fetchedFor": "2026-12-25",
+  "gap": ["apac", "cis", "mena", "europe", "north-america", "latam", "africa"],
+  "cellGap": [],
+  "industryGap": ["banking", "telecom", "identity"],
+  "items": [
+    {
+      "title": "亚美尼亚推进 ICAO PKD 接入以支撑生物护照跨国验真",
+      "url": "https://www.biometricupdate.com/202612/armenia-advances-icao-pkd-integration-for-biometric-passport-authentication",
+      "publishedAt": "2026-12-23T10:26:00-05:00",
+      "industry": "identity",
+      "region": "cis",
+      "actionType": "标准与认证",
+      "gateNote": "属 ICAO 公钥目录参与与 CSCA 证书交接，不是新规范版本或认证等级发布；原文未给议会批准日与实际入目录日，若终审按版本号与发证方硬判，可收紧为「无」。",
+      "discoveredBy": "R4 归档直读 biometricupdate /202612",
+      "note": "落在证件验真与跨国受理环节：亚美尼亚新生物护照/身份证系统投用后，议会批准加入 ICAO PKD 及费用分摊协议，已列为第 112 个参与方；需向 ICAO 交存 CSCA 证书，由私营合作方承担 1.59 万美元注册费与年费，技术团队拟赴加拿大交接公钥。原文未给议会批准日、目录激活日及境外 eGate 互通时间表。"
+    },
+    {
+      "title": "德国数字身份钱包 d-you 获 BSI 有条件放行，仅达「实质性」保证等级",
+      "url": "https://www.biometricupdate.com/202612/germanys-digital-id-wallet-gets-conditional-clearance-but-falls-short-of-eus-high-assurance-level",
+      "publishedAt": "2026-12-23T13:53:00-05:00",
+      "industry": "identity",
+      "region": "europe",
+      "actionType": "产品化节点",
+      "gateNote": "BSI 12-22 仅就「实质性」等级有条件放行，未达 EU「高」等级认证，商用上线定在 2027-01-02；若终审要求正式认证或已上线，本条会被收紧，原文亦未公布待整改条件清单与期限。",
+      "discoveredBy": "R4 归档直读 biometricupdate /202612",
+      "note": "落在身份凭证签发与钱包受理环节：德国联邦信息安全局 12-22 对 d-you 有条件无异议，允许按 eIDAS 中间级「实质性」保证上线，覆盖开户与手机合同等商业场景，但不足以进入要求「高」等级的政务服务；政府须正式接受剩余风险，2027 上半年拟把 256 位椭圆曲线密钥升至 384/521 位并引入后量子混合套件。原文未公布 BSI 报告全文。"
+    },
+    {
+      "title": "陕西铜川市医保局 128.27 万元采购 202 台医保刷脸支付终端",
+      "url": "https://www.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261224_27936050.htm",
+      "publishedAt": "2026-12-24T09:14:00+08:00",
+      "industry": "identity",
+      "region": "apac",
+      "actionType": "授标",
+      "gateNote": "采购方、标的（202 台）、金额（128.27 万元）与承接方四项齐全，属硬命中；但公告未列活体检测等级、芯片参数与部署网点/上线时间，若终审要求载体或核验机制变化细节，可能按常规终端采购收紧。",
+      "discoveredBy": "R3 中文采购词 \"社保卡\" OR \"居民身份证\" \"中标结果\" OR \"成交公告\" \"2026-12-24\"",
+      "note": "落在身份生物识别核验与支付受理终端环节：铜川市医疗保障局以综合评分法采购 Ewill-ST-V1P 刷脸支付终端 202 台、单价 6350 元、总额 128.27 万元，中标方易联众易维科技，代理服务费 1.811 万元，把医保身份核验与刷脸扣款合到柜台终端。原文未披露设备芯片、活体等级、网点清单与交付时间表。"
+    },
+    {
+      "title": "巴基斯坦央行要求特定用途支付卡上线与续发前须获事前书面批准",
+      "url": "https://www.sbp.org.pk/circulars/pspod-circular-letter-no-02-of-2026",
+      "publishedAt": "2026-12-23T00:00:00+05:00",
+      "industry": "banking",
+      "region": "apac",
+      "actionType": "无",
+      "gateNote": "属发卡准入程序变化，九类动作均不贴；原文无承接方、卡量或载体/机制参数，若终审按「无具体物」或「非形态变化」收紧，本条会出局；publishedAt 以当地零点占位，通函未标时刻。",
+      "discoveredBy": "R4 定向词 \"December 24, 2026\" OR \"December 23, 2026\" \"card\" \"issuing\" OR \"personalization\" OR \"eSIM\" press release",
+      "note": "落在发卡准入与卡片产品审批环节：巴基斯坦国家银行 12-23 发出 PSP&OD 2026 年第 02 号通函，依 2007 年支付系统与电子资金划转法第 3(1) 条，要求银行、小额信贷银行与电子货币机构发行或续发特定用途借记/信用卡前至少提前两个月申请书面批准，提交用途、合作方、结算与风控方案；普通卡豁免，即时生效。原文未给罚则细则与过渡期。"
+    },
+    {
+      "title": "中国移动关闭物联卡实名认证入口，华为随行 WiFi 5 eSIM 未实名卡无法激活",
+      "url": "https://www.163.com/dy/article/LESC0QE60511CPVM.html",
+      "publishedAt": "2026-12-23T23:17:05+08:00",
+      "industry": "telecom",
+      "region": "apac",
+      "actionType": "无",
+      "gateNote": "属运营商临时实名认证渠道收紧，不是 eUICC profile、RSP 或鉴权机制的规范变化，九类动作均不贴；为快科技转载且未给恢复时间，若终审按「渠道/运营政策」收紧，本条会出局。",
+      "discoveredBy": "R1 缺口驱动 \"23 декабря 2026\" OR \"24 декабря 2026\" \"SIM-карт\" OR \"eSIM\" OR \"удостоверение личности\"",
+      "note": "落在 eSIM/物联卡激活与实名鉴权环节：华为智慧生活 12-23 20:58 紧急通知，中国移动物联卡实名认证入口于当晚 21:40 关闭，未完成实名的华为随行 WiFi 5 eSIM（内置中移物联卡、双网自动切换）无法激活，已实名用户与联通版不受影响；12-04 起华为 App 已停办中移新卡实名。原文未说明入口恢复时间与存量未实名卡后续处置方案。"
+    },
+    {
+      "title": "马尔代夫总统批准自愿数字身份法，十二个月后生效并设数字钱包审批",
+      "url": "https://idtechwire.com/maldives-president-ratifies-voluntary-digital-identity-law/",
+      "publishedAt": "2026-12-23T00:00:00+05:00",
+      "industry": "identity",
+      "region": "apac",
+      "actionType": "无",
+      "gateNote": "属立法批准，生效需宪报公布后 12 个月，尚无已签发凭证、承建方或钱包产品，九类动作均不贴；若终审按「无具体物/未落地」收紧，本条出局；publishedAt 以当地零点占位。",
+      "discoveredBy": "R4 归档直读 idtechwire 首页",
+      "note": "落在数字身份签发与钱包准入环节：总统穆伊兹批准议会 12-14 通过的自愿数字身份法，登记者获数字身份号或令牌并可自愿用于政企交易，合法居留外国人亦可登记；法律在宪报公布 12 个月后生效，生效后 6 个月内须将顺序编号改为唯一标识并出台细则，由 Maldives Digital Service 审批数字钱包、对接国家登记与签证库。原文未给宪报公布日与首批钱包名单。"
+    }
+  ]
+}

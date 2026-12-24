@@ -1,0 +1,193 @@
+{
+  "fetchedFor": "2026-12-25",
+  "startedAt": "2026-12-25T01:50:29+08:00",
+  "finishedAt": "2026-12-25T01:53:42+08:00",
+  "gate": {
+    "index": "content/_raw/2026-12-25.index.json",
+    "fetchedFor": "2026-12-25",
+    "itemCount": 90,
+    "passed": true,
+    "checkedAt": "2026-12-25T01:50:36+08:00"
+  },
+  "matrix": {
+    "included": 0,
+    "dropped": {
+      "published": 0,
+      "outOfWindow": 0,
+      "noDate": 4,
+      "lowConfidence": 86
+    },
+    "gap": ["apac", "cis", "mena", "europe", "north-america", "latam", "africa"],
+    "cellGap": [],
+    "industryGap": ["banking", "telecom", "identity"],
+    "at": "2026-12-25T01:50:41+08:00"
+  },
+  "phases": [
+    {
+      "phase": "R0-gnews",
+      "queryCount": 1,
+      "queries": ["node scripts/fetch-gnews.mjs 2026-12-25"],
+      "result": "6 组 RSS 查询、parsed 71、kept 14、pruned 18、deduped 1、items 13。命中 Maroc Telecom×SBIN 贝宁合并（12-24 supplement 已投，跳过）、WhatsApp 印度 SIM binding（12-24 run-log 记原始事件 12-18 出窗）、techpana 尼泊尔 SIM 实名指南（无新变更）、DR Congo 国民身份证（12-21 supplement 已投同线）；其余为旅游 eSIM 与杂项。0 条入选。",
+      "at": "2026-12-25T01:50:46+08:00"
+    },
+    {
+      "phase": "R0-telco-watchlist",
+      "queryCount": 6,
+      "queries": [
+        "\"SIM card\" tender OR \"purchase order\" OR \"supply agreement\" operator December 2026",
+        "eSIM RSP \"SGP.32\" commercial launch OR deployment \"December 2026\"",
+        "telecom operator acquisition regulatory approval \"December 2026\" merger",
+        "\"paper-based SIM\" OR \"recycled SIM\" OR \"eco SIM\" deployment operator 2026",
+        "\"SIM card\" \"supply agreement\" OR \"long-term agreement\" operator card maker \"December 2026\"",
+        "eSIM OR RSP \"SGP.32\" OR \"remote SIM provisioning\" \"23 December 2026\" OR \"24 December 2026\""
+      ],
+      "result": "全为 12-01～12-16 旧事件与常青页：APOCa 纸基 SIM（12-01）、POND IoT SGP.32（12-15/16）、G+D MFF4（12-07）、FCC 批准 Rocket Lab×Iridium（12-15）、英国批准 BT×TalkTalk（12-16）、联通华盛握奇 100 万张贴片卡（12-09）、Camtel 85.42 万张 SIM（11-26）、FCC 控制权清单。0 条入选。",
+      "at": "2026-12-25T01:51:19+08:00",
+      "atNote": "与 R1 同批并发发出，共用该实测点，未单独打点"
+    },
+    {
+      "phase": "R1",
+      "queryCount": 7,
+      "queries": [
+        "\"23 December 2026\" OR \"24 December 2026\" \"SIM card\" OR \"eSIM\" OR \"card issuance\" India OR Philippines OR China",
+        "\"23 декабря 2026\" OR \"24 декабря 2026\" \"SIM-карт\" OR \"eSIM\" OR \"удостоверение личности\"",
+        "\"23 December 2026\" OR \"24 December 2026\" \"SIM card\" OR \"card issuance\" OR \"digital ID\" Saudi OR UAE OR Egypt OR Jordan",
+        "\"23 December 2026\" OR \"24 December 2026\" eSIM OR \"card personalisation\" OR \"EUDI wallet\" Europe",
+        "\"December 23, 2026\" OR \"December 24, 2026\" \"SIM card\" OR \"mobile driver's license\" OR \"card issuance\" US OR Canada",
+        "\"23 de diciembre de 2026\" OR \"24 de diciembre de 2026\" \"tarjeta\" OR \"eSIM\" OR \"emisión\" banco OR operador",
+        "\"23 December 2026\" OR \"24 December 2026\" \"SIM card\" OR \"national ID\" OR \"card issuance\" Africa OR Nigeria OR Kenya OR Ghana"
+      ],
+      "result": "命中 EUDI 12-24 法定截止与多国钱包评论稿（非单一事件）、中国移动关闭物联卡实名入口影响华为随行 WiFi 5 eSIM（入选）；其余被 tea.green/inboxesim/triposim 等旅游 eSIM 站与银行营销页占满。1 条入选。",
+      "at": "2026-12-25T01:51:19+08:00"
+    },
+    {
+      "phase": "R2",
+      "queryCount": 5,
+      "queries": [
+        "Enfuce OR CorServ OR Velera OR Marqeta OR Fiserv \"card issuing\" OR \"personalization\" \"December 2026\"",
+        "PRNewswire OR BusinessWire \"card issuance\" OR \"eSIM\" OR \"national ID\" \"December 24, 2026\"",
+        "\"2026年12月24日\" 社保卡 OR 身份证 OR 制卡 中标 OR 成交 公告",
+        "NIMC OR NADRA OR Dukcapil OR \"National Identification Authority\" \"December 2026\" \"card\" issuance OR tender",
+        "GSMA OR EMVCo OR ICAO OR \"PCI SSC\" \"December 2026\" certification OR specification card OR eSIM"
+      ],
+      "result": "机构驱动命中 NADRA 12-25 二维码身份证（12-23-identity-01 已发同线）、河南省社保卡制卡设备统一管理平台（12-24 18:49，纯管理软件暂未入选）、广东省邮储即时制卡机（12-18 已发）；其余为厂商常青页与旧发卡协议。0 条入选。",
+      "at": "2026-12-25T01:51:33+08:00"
+    },
+    {
+      "phase": "R3",
+      "queryCount": 6,
+      "basedOn": [
+        "R1 拉美旅游 eSIM 污染 → 西语 licitación/adjudicación 改打卡类项目",
+        "R1 拉美与 R2 菲律宾招标页 → 葡语 edital/licitação",
+        "R1 MENA 旅游 eSIM 污染 → 阿语 مناقصة/ترسية",
+        "R1 俄语 CIS 旅游 eSIM 污染 → 俄语 тендер/госзакупка",
+        "R1 欧洲 EUDI 截止稿 → 法语/德语 appel d'offres/Ausschreibung",
+        "R2 河南、广东中文采购线索 → 中文 12-24 中标/成交按日直查"
+      ],
+      "queries": [
+        "licitación OR adjudicación \"tarjetas\" \"diciembre de 2026\" banco OR registro",
+        "licitação OR edital \"cartão\" \"dezembro de 2026\" emissão OR personalização",
+        "مناقصة OR ترسية \"بطاقة\" \"ديسمبر 2026\" إصدار OR تخصيص",
+        "тендер OR \"госзакупка\" \"SIM-карт\" OR \"удостоверений\" \"декабрь 2026\"",
+        "\"appel d'offres\" OR \"Ausschreibung\" \"carte\" OR \"Ausweis\" \"décembre 2026\" OR \"Dezember 2026\"",
+        "\"社保卡\" OR \"居民身份证\" \"中标结果\" OR \"成交公告\" \"2026-12-24\" OR \"2026年12月24日\""
+      ],
+      "result": "中文轮直接命中铜川市医保刷脸支付终端 202 台/128.27 万元中标（入库）；PhilGEPS LANDBANK 10 万张 EMV 卡为 12-23 已发同线，湖北省一卡通平台 248.29 万元属软件平台未收；其余五语全回招标聚合站与超窗标。1 条入选。",
+      "at": "2026-12-25T01:51:47+08:00"
+    },
+    {
+      "phase": "R4",
+      "queryCount": 2,
+      "archiveReads": [
+        "https://idtechwire.com/",
+        "https://www.biometricupdate.com/202612",
+        "https://www.paymentsindustryintelligence.com/"
+      ],
+      "basedOn": [
+        "R1 欧洲 EUDI 12-24 截止与 d-you 讨论 → 定向查 EUDI 当日上线/登记",
+        "R2 通稿与中文采购线索 → 定向查 12-23/24 一手发卡与卡个性化通稿"
+      ],
+      "queries": [
+        "\"EUDI Wallet\" \"24 December 2026\" OR \"December 24, 2026\" launch OR register OR live",
+        "\"December 24, 2026\" OR \"December 23, 2026\" \"card\" \"issuing\" OR \"personalization\" OR \"eSIM\" press release"
+      ],
+      "result": "归档页直读贡献最大：biometricupdate /202612 给出亚美尼亚 ICAO PKD（入库）、德国 d-you BSI 有条件放行（入库）、卢森堡 Walletz 待立法与刚果（金）登记启动（事件 12-17 出窗）；idtechwire 给出马尔代夫数字身份法（入库）与 Seiko×Trust Stamp（12-24 已记同线弃）；payments 线 Visa Tap to Phone 十亿笔属累计服务量弃；定向词给出巴基斯坦央行第 02 号通函（入库）。4 条入选。",
+      "at": "2026-12-25T01:52:07+08:00"
+    },
+    {
+      "phase": "R5",
+      "queryCount": 3,
+      "basedOn": [
+        "R0 SGP.32 全为 12-15/16 旧稿 → 收窄到 12-23/24 日期锚定",
+        "R4 EUDI 12-24 截止与 d-you 条件放行 → 新兴凭证术语定日期",
+        "R0 APOCa 12-01 出窗 → softPOS/eco-SIM/支付通行密钥换角度"
+      ],
+      "queries": [
+        "\"SGP.32\" OR \"iSIM\" OR \"eSIM orchestration\" \"December 23, 2026\" OR \"December 24, 2026\"",
+        "\"mDL issuance\" OR \"verifiable credential\" OR \"age assurance\" OR \"quantum-safe card\" \"December 23, 2026\" OR \"December 24, 2026\"",
+        "\"softPOS\" OR \"eco-SIM\" OR \"paper-based SIM\" OR \"payment passkey\" \"December 2026\" certification OR launch"
+      ],
+      "result": "全为 SGP.32 常青指南、NIST SP 1800-42 旧稿、Beam×Mypinpad 12-08 与 banknbox 埃及 12-13 旧稿；0 条入选。",
+      "at": "2026-12-25T01:52:21+08:00",
+      "atNote": "与 R6 同批并发发出，共用该实测点"
+    },
+    {
+      "phase": "R6",
+      "queryCount": 4,
+      "basedOn": [
+        "R1 拉美旅游 eSIM 占满 → 西语改用本土日期＋证件/卡发行词",
+        "R1 MENA 旅游 eSIM 占满 → 改打海湾与埃及具体国家名",
+        "R1 非洲旅游 eSIM 占满 → 改打尼日利亚/肯尼亚/加纳本地词",
+        "R4 Visa Tap to Phone 累计数据 → 北美改查 12-23/24 发卡与终端项目"
+      ],
+      "queries": [
+        "\"23 de diciembre de 2026\" OR \"24 de diciembre de 2026\" tarjeta emisión OR banco OR \"identidad\" México OR Brasil OR Colombia",
+        "\"23 December 2026\" OR \"24 December 2026\" \"Saudi\" OR \"UAE\" OR \"Egypt\" OR \"Qatar\" \"card\" OR \"payment\" OR \"identity\"",
+        "\"23 December 2026\" OR \"24 December 2026\" \"Nigeria\" OR \"Kenya\" OR \"Ghana\" OR \"South Africa\" \"SIM\" OR \"card\" OR \"ID\"",
+        "\"December 23, 2026\" OR \"December 24, 2026\" \"mobile driver's license\" OR \"card issuing\" OR \"SIM\" credit union OR state DMV OR TSA"
+      ],
+      "result": "MENA/拉美/非洲仍全为旅游 eSIM、福利卡指南与节假日营业公告；北美仅见北卡 NC Wallet 2026-08 旧预告与罗德岛 DMV 信用卡系统故障。0 条入选。",
+      "at": "2026-12-25T01:52:21+08:00"
+    },
+    {
+      "phase": "深挖",
+      "queryCount": 5,
+      "basedOn": [
+        "R0 gnews DR Congo 国民身份证标题 → 反查 ONIP 登记启动原文与时间",
+        "R0 gnews techpana 尼泊尔 SIM 实名标题 → 反查 Nagarik App 原文",
+        "R4 巴基斯坦央行通函 → 反查 SBP 官网一手",
+        "R6 北美/拉美空白 → 再查卡组织与终端项目",
+        "R0/R5 电信空窗 → 去掉旅游词再查运营商商用"
+      ],
+      "queries": [
+        "\"DR Congo\" \"National Identity Cards\" \"December 2026\" ONIP issuance starts",
+        "\"Nagarik App\" \"SIM\" \"own name\" Nepal December 2026",
+        "\"PSP&OD Circular Letter No. 02 of 2026\" OR \"specific purpose payment card\" \"State Bank of Pakistan\" December 23 2026",
+        "\"December 23, 2026\" OR \"December 24, 2026\" Visa OR Mastercard \"card\" bank launch issuance",
+        "\"23 December 2026\" OR \"24 December 2026\" operator \"SIM\" OR \"eSIM\" \"-travel\" commercial launch"
+      ],
+      "result": "核实 SBP 官网一手通函（入选）；DR Congo 登记启动事件 12-17、报道 12-21 16:39 EST，事件超窗弃；Nagarik App 与 Atli AI×Mad Monkey 均为既有规则/旅游 eSIM 渠道，弃；其余为北卡旧预告与银行营销页。1 条入选。",
+      "at": "2026-12-25T01:53:42+08:00"
+    }
+  ],
+  "queryTotal": 39,
+  "archiveReads": 3,
+  "originalWebFetch": 14,
+  "included": 6,
+  "verifiedButDropped": [
+    "Maroc Telecom 合并贝宁 SBIN（gnews 多条）：12-24 supplement 已投同线，跳过",
+    "WhatsApp 印度 SIM binding 测试（varindia 12-22 转载）：12-24 run-log 记原始事件 12-18，超窗",
+    "DR Congo 恢复国民身份证登记（biometricupdate 12-21 16:39 EST）：事件 12-16/17 超 72h 窗，且与 12-21 supplement 的 Margins PPP 同线",
+    "Trust Stamp×Seiko Solutions 日本生物认证协议扩展（idtechwire 12-23）：12-24 run-log 已记同线弃且无具名部署",
+    "NADRA 12-25 全面签发二维码身份证（多家 12-22~24）：12-23-identity-01 已发同线",
+    "哈萨克斯坦在线身份证换发试点延至 2027（biometricupdate 12-23 10:50 EST）：法规 12-15 生效，事件超窗，且 QazETA IIN 部分与 11-12 supplement 同线",
+    "Precise Biometrics FPC AllKey Ultra 升级（biometricupdate 12-23）：12-18 supplement 已投 PQC-ready 同线",
+    "Sharjah Islamic Bank×Mastercard 21 币种旅行预付卡（12-22 00:41 CST）：发布早于窗口起点约 1 小时，且 12-23 supplement 已投",
+    "卢森堡 Walletz 待立法（biometricupdate 12-23）：无签发凭证与生效日，弱候选弃",
+    "河南省社保卡制卡设备统一管理平台 97.5 万元竞争性磋商（12-24 18:49）：纯制卡管理软件，无载体或核验机制变化",
+    "Visa Tap to Phone 突破十亿笔交易（paymentsindustryintelligence 12-23）：累计服务量盘点，非形态变化",
+    "Atli AI×Mad Monkey 旅游 eSIM 商店（12-23）、povo Ocean eSIM（12-17）：旅游渠道与资费合作，范围门不过",
+    "北卡 NC Wallet mDL（2026-08 预告）、罗德岛 DMV 信用卡系统故障（12-23）：均非 72h 内凭证机制变化"
+  ],
+  "notes": "R0 gnews 1 次脚本抓取（items 13）＋电信清单 6 组；六轮 query 数 R1 7 / R2 5 / R3 6 / R4 2＋3 次归档直读 / R5 3 / R6 4，R4 query 低于下限 3，以 3 次归档直读替代并如实记账，未用近义 query 凑数；R3 起 basedOn 已逐轮写明；另做 5 条定向深挖与 14 次原文 WebFetch。每轮结束均有 date -Iseconds 实测，R0-telco 与 R1 同批发车、R5 与 R6 同批发车并共用实测点。matrix 计入 0 条（90 条中低置信 86、无日期 4），七区三行业全空；补位 6 条落 cis/identity 1、europe/identity 1、apac/identity 2、apac/banking 1、apac/telecom 1。mena、north-america、latam、africa 四区仍全空，banking 仅补 apac 一格、telecom 仅补 apac 一格。"
+}

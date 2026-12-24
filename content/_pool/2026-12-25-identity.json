@@ -1,0 +1,719 @@
+{
+  "date": "2026-12-25",
+  "industry": "identity",
+  "startedAt": "2026-12-25T03:11:00+08:00",
+  "drafts": [],
+  "rejected": [
+    {
+      "title": "US House bill seeks NIST standards for privacy-preserving age verification",
+      "url": "https://www.biometricupdate.com/202612/us-house-bill-seeks-nist-standards-for-privacy-preserving-age-verification",
+      "reason": "范围门与动作门：众议院法案要求 NIST 研究隐私保护年龄核验，标的为账号年龄核验与立法提案，非三类凭证且未成法。"
+    },
+    {
+      "title": "Idex Biometrics CFO steps down amid strategic transition",
+      "url": "https://www.biometricupdate.com/202612/idex-biometrics-cfo-steps-down-amid-strategic-transition",
+      "reason": "范围门与动作门：指纹卡厂商 CFO 离职属人事变动，且指纹卡业务未出现形态或机制变化。"
+    },
+    {
+      "title": "EVS targets account takeovers with new face matching solution",
+      "url": "https://www.biometricupdate.com/202612/evs-targets-account-takeovers-with-new-face-matching-solution",
+      "reason": "范围门：AssureFaceMatch 面向金融机构与博彩账户接管防护，以既往核验照片做账户登录比对，非护照、身份证或 mDL 的核验终端。"
+    },
+    {
+      "title": "US ambassador calls for EU to scrap biometric border system, touts Global Entry",
+      "url": "https://www.biometricupdate.com/202612/us-ambassador-calls-for-eu-to-scrap-biometric-border-system-touts-global-entry",
+      "reason": "范围门与动作门：美国大使呼吁欧盟废除生物识别边境系统的表态，属观点与政治表态，无凭证形态或机制变化。"
+    },
+    {
+      "title": "Ukraine tests satellite connectivity for digital identity documents in Diia",
+      "url": "https://www.biometricupdate.com/202612/ukraine-tests-satellite-connectivity-for-digital-identity-documents-in-diia",
+      "reason": "动作门：Kyivstar 联合 Starlink 测试 Diia 卫星接入只改变网络通道，卫星模式下 NFC 授权与 Diia.Signature 均不可用，凭证形态与核验机制未变。"
+    },
+    {
+      "title": "2026 in Review: SpaceX disrupts like no other",
+      "url": "https://www.fierce-network.com/wireless/2026-review-spacex-disrupts-no-other",
+      "reason": "范围门：运营商网络、室内 DAS 与年度回顾不涉及 SIM/eSIM 载体或鉴权机制。"
+    },
+    {
+      "title": "AT&T says 70% of its traffic now runs on ‘open-capable’ platforms",
+      "url": "https://www.fierce-network.com/wireless/att-says-70-its-traffic-now-runs-open-capable-platforms",
+      "reason": "范围门：运营商网络、室内 DAS 与年度回顾不涉及 SIM/eSIM 载体或鉴权机制。"
+    },
+    {
+      "title": "FBA changes name to Fiber Infrastructure Association in nod to changing times",
+      "url": "https://www.fierce-network.com/broadband/fba-changes-name-fiber-infrastructure-association-nod-changing-times",
+      "reason": "范围门：运营商网络、室内 DAS 与年度回顾不涉及 SIM/eSIM 载体或鉴权机制。"
+    },
+    {
+      "title": "Verizon wins deal to overhaul indoor DAS for Navy credit union",
+      "url": "https://www.fierce-network.com/wireless/verizon-wins-deal-overhaul-indoor-das-navy-credit-union",
+      "reason": "范围门：运营商网络、室内 DAS 与年度回顾不涉及 SIM/eSIM 载体或鉴权机制。"
+    },
+    {
+      "title": "121 Million Consumers Would Tell AI Shopping Agents to Switch Stores or Skip a Purchase Over BNPL",
+      "url": "https://www.pymnts.com/consumer-insights/2026/121-million-consumers-would-tell-ai-shopping-agents-to-switch-stores-or-skip-a-purchase-over-bnpl/",
+      "reason": "范围门：消费倾向、AI 购物代理与信贷话题不涉及三条凭证链路。"
+    },
+    {
+      "title": "Financially Comfortable Consumers Also Finance Everyday Expenses",
+      "url": "https://www.pymnts.com/consumer-finance/2026/financially-comfortable-consumers-also-finance-everyday-expenses/",
+      "reason": "范围门：消费倾向、AI 购物代理与信贷话题不涉及三条凭证链路。"
+    },
+    {
+      "title": "AI Gets Its First Big Holiday Test at the Returns Counter",
+      "url": "https://www.pymnts.com/news/retail/2026/ai-gets-its-first-big-holiday-test-at-the-returns-counter/",
+      "reason": "范围门：消费倾向、AI 购物代理与信贷话题不涉及三条凭证链路。"
+    },
+    {
+      "title": "Merchants Welcome AI Agents but Want Control Over the Customer Relationship",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/merchants-welcome-ai-agents-want-control-over-customer-relationship/",
+      "reason": "范围门：消费倾向、AI 购物代理与信贷话题不涉及三条凭证链路。"
+    },
+    {
+      "title": "3 Small Businesses Share What It Takes to Survive Their Busiest Season",
+      "url": "https://www.pymnts.com/smbs/2026/3-small-businesses-share-what-it-takes-to-survive-their-busiest-season/",
+      "reason": "范围门：消费倾向、AI 购物代理与信贷话题不涉及三条凭证链路。"
+    },
+    {
+      "title": "Flat Consumer Sentiment Masks Widening Divide Across Household Tiers",
+      "url": "https://www.pymnts.com/consumer-insights/2026/flat-consumer-sentiment-masks-widening-divide-across-household-tiers/",
+      "reason": "范围门：消费倾向、AI 购物代理与信贷话题不涉及三条凭证链路。"
+    },
+    {
+      "title": "Lenders Face Rising Originations With Strained Tech Budgets",
+      "url": "https://www.pymnts.com/loans/2026/lenders-face-rising-originations-with-strained-tech-budgets/",
+      "reason": "范围门：消费倾向、AI 购物代理与信贷话题不涉及三条凭证链路。"
+    },
+    {
+      "title": "FinTechs Became Banks in 2026. Now They Have to Profit From It.",
+      "url": "https://www.pymnts.com/news/banking/2026/fintechs-became-banks-in-2026-now-they-have-to-profit-from-it/",
+      "reason": "范围门：消费倾向、AI 购物代理与信贷话题不涉及三条凭证链路。"
+    },
+    {
+      "title": "Cheaper AI Agents Put Pressure on Premium Models to Prove Their Worth",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/cheaper-ai-agents-put-pressure-premium-models-prove-their-worth/",
+      "reason": "范围门：消费倾向、AI 购物代理与信贷话题不涉及三条凭证链路。"
+    },
+    {
+      "title": "Cloudflare Reports 73% of Connections Are Post-Quantum Encrypted",
+      "url": "https://www.pymnts.com/cybersecurity/2026/cloudflare-reports-73-percent-of-connections-are-post-quantum-encrypted/",
+      "reason": "范围门：消费倾向、AI 购物代理与信贷话题不涉及三条凭证链路。"
+    },
+    {
+      "title": "Eight key takeaways from the T&M market’s fourth quarter (Part 2)",
+      "url": "https://rcrwireless.com/20261224/test-and-measurement/tm-markets-fourth-quarter-part-2",
+      "reason": "范围门：测试测量市场季度综述不涉及凭证链路。"
+    },
+    {
+      "title": "Eight key takeaways from the T&M market’s fourth quarter (Part 1)",
+      "url": "https://rcrwireless.com/20261224/test-and-measurement/eight-key-trends-tm-market-q4-part-1",
+      "reason": "范围门：测试测量市场季度综述不涉及凭证链路。"
+    },
+    {
+      "title": "Flō Networks abandona la disputa por Axtel y deja el camino abierto a Tomás Milmo",
+      "url": "https://dplnews.com/flo-networks-abandona-la-disputa-por-axtel/",
+      "reason": "范围门：拉美电信监管、AI 立法与竞争纠纷不涉及凭证载体或核验机制。"
+    },
+    {
+      "title": "Hay más de 113 millones de líneas vinculadas en México: CRT",
+      "url": "https://dplnews.com/hay-113-millones-lineas-vinculadas-mexico-crt/",
+      "reason": "范围门：拉美电信监管、AI 立法与竞争纠纷不涉及凭证载体或核验机制。"
+    },
+    {
+      "title": "Perú | Claro promueve el uso de inteligencia artificial en los negocios de emprendedores",
+      "url": "https://dplnews.com/peru-claro-promueve-uso-inteligencia-artificial-negocios-emprendedores/",
+      "reason": "范围门：拉美电信监管、AI 立法与竞争纠纷不涉及凭证载体或核验机制。"
+    },
+    {
+      "title": "Manifiesto de París y tecnología",
+      "url": "https://dplnews.com/manifiesto-de-paris-y-tecnologia/",
+      "reason": "范围门：拉美电信监管、AI 立法与竞争纠纷不涉及凭证载体或核验机制。"
+    },
+    {
+      "title": "Vodafone ya tiene todos los permisos para dar cobertura móvil por satélite en España y competir con Starlink",
+      "url": "https://dplnews.com/vodafone-ya-tiene-todos-los-permisos-para-dar-cobertura-movil-por-satelite-en-espana-y-competir-con-starlink/",
+      "reason": "范围门：拉美电信监管、AI 立法与竞争纠纷不涉及凭证载体或核验机制。"
+    },
+    {
+      "title": "Argentina | Presentaron un proyecto de ley para prohibir por 10 años la importación de autos chinos",
+      "url": "https://dplnews.com/argentina-presentaron-un-proyecto-de-ley-para-prohibir-por-10-anos-la-importacion-de-autos-chinos/",
+      "reason": "范围门：拉美电信监管、AI 立法与竞争纠纷不涉及凭证载体或核验机制。"
+    },
+    {
+      "title": "Telefónica prepara una ofensiva judicial contra el regulador británico tras vetar la compra de Netomnia",
+      "url": "https://dplnews.com/telefonica-prepara-una-ofensiva-judicial-contra-el-regulador-britanico-tras-vetar-la-compra-de-netomnia/",
+      "reason": "范围门：拉美电信监管、AI 立法与竞争纠纷不涉及凭证载体或核验机制。"
+    },
+    {
+      "title": "ANPD prevê regulamentar IA generativa até 2028",
+      "url": "https://dplnews.com/anpd-preve-regulamentar-ia-generativa-2028/",
+      "reason": "范围门：拉美电信监管、AI 立法与竞争纠纷不涉及凭证载体或核验机制。"
+    },
+    {
+      "title": "ANPD prevé regular la IA Generativa en Brasil hasta 2028",
+      "url": "https://dplnews.com/anpd-preve-regular-ia-generativa-brasil-2028/",
+      "reason": "范围门：拉美电信监管、AI 立法与竞争纠纷不涉及凭证载体或核验机制。"
+    },
+    {
+      "title": "Washington considera suficientes las leyes vigentes para enfrentar los riesgos de la IA",
+      "url": "https://dplnews.com/washington-considera-suficientes-leyes-vigentes-ia/",
+      "reason": "范围门：拉美电信监管、AI 立法与竞争纠纷不涉及凭证载体或核验机制。"
+    },
+    {
+      "title": "Balance 2026: Millicom consolida su segunda posición en América Latina con 14 mercados y más de 66 millones de clientes",
+      "url": "https://www.telesemana.com/blog/2026/12/24/balance-2026-millicom-consolida-su-segunda-posicion-en-america-latina-con-14-mercados-y-mas-de-66-millones-de-clientes/",
+      "reason": "范围门：运营商基础设施、后量子咨询与云合作不涉及凭证链路。"
+    },
+    {
+      "title": "NTT ampliará su consultoría para migrar a criptografía poscuántica y ofrece transporte criptoágil",
+      "url": "https://www.telesemana.com/blog/2026/12/23/ntt-ampliara-su-consultoria-para-migrar-a-criptografia-poscuantica-y-ofrece-transporte-criptoagil/",
+      "reason": "范围门：运营商基础设施、后量子咨询与云合作不涉及凭证链路。"
+    },
+    {
+      "title": "Vodafone prueba en Atenas antenas pasivas que reconfiguran la cobertura 4G y 5G",
+      "url": "https://www.telesemana.com/blog/2026/12/23/vodafone-prueba-en-atenas-antenas-pasivas-que-reconfiguran-la-cobertura-4g-y-5g/",
+      "reason": "范围门：运营商基础设施、后量子咨询与云合作不涉及凭证链路。"
+    },
+    {
+      "title": "Ericsson firma acuerdos con hiperescaladores para ampliar su negocio de infraestructura de nube e IA",
+      "url": "https://www.telesemana.com/blog/2026/12/23/ericsson-firma-acuerdos-con-hiperescaladores-para-ampliar-su-negocio-de-infraestructura-de-nube-e-ia/",
+      "reason": "范围门：运营商基础设施、后量子咨询与云合作不涉及凭证链路。"
+    },
+    {
+      "title": "AT&T afirma que el 70 por ciento de su tráfico móvil ya circula por plataformas compatibles con Open RAN",
+      "url": "https://www.telesemana.com/blog/2026/12/23/att-afirma-que-el-70-por-ciento-de-su-trafico-movil-ya-circula-por-plataformas-compatibles-con-open-ran/",
+      "reason": "范围门：运营商基础设施、后量子咨询与云合作不涉及凭证链路。"
+    },
+    {
+      "title": "Tech CEO exits could wipe nearly $1tn off 10 giants",
+      "url": "https://www.itweb.co.za/article/tech-ceo-exits-could-wipe-nearly-1tn-off-10-giants/lwrKx73YpJVqmg1o",
+      "reason": "范围门：智能眼镜停售与稳定币、CEO 离职均不在三类凭证范围内。"
+    },
+    {
+      "title": "Meta ordered to halt smart glasses sales in Netherlands",
+      "url": "https://www.itweb.co.za/article/meta-ordered-to-halt-smart-glasses-sales-in-netherlands/GxwQDq1D8AOMlPVo",
+      "reason": "范围门：智能眼镜停售与稳定币、CEO 离职均不在三类凭证范围内。"
+    },
+    {
+      "title": "Africans turn to stablecoins to cut cross-border payment costs",
+      "url": "https://www.itweb.co.za/article/africans-turn-to-stablecoins-to-cut-cross-border-payment-costs/RgeVDvPR6o5MKJN3",
+      "reason": "范围门：智能眼镜停售与稳定币、CEO 离职均不在三类凭证范围内。"
+    },
+    {
+      "title": "Станции уже приехали, а правила - еще нет. Что тормозит запуск 5G в России",
+      "url": "https://www.comnews.ru/content/249098/2026-12-24/2026-w52/1007/stancii-uzhe-priekhali-pravila-esche-net-chto-tormozit-zapusk-5g-rossii",
+      "reason": "范围门：俄罗斯 5G、LLM 消费与反欺诈运营均不涉及凭证载体或签发核验机制。"
+    },
+    {
+      "title": "На Московский регион пришлось 77% потребления LLM в стране в 2026 г.",
+      "url": "https://www.comnews.ru/content/249094/2026-12-24/2026-w52/1008/moskovskiy-region-prishlos-77-potrebleniya-llm-strane-2026-g",
+      "reason": "范围门：俄罗斯 5G、LLM 消费与反欺诈运营均不涉及凭证载体或签发核验机制。"
+    },
+    {
+      "title": "Роверы \"Яндекса\" выполнили 2 млн заказов в 2026 г.",
+      "url": "https://www.comnews.ru/content/249093/2026-12-24/2026-w52/1008/rovery-yandeksa-vypolnili-2-mln-zakazov-2026-g",
+      "reason": "范围门：俄罗斯 5G、LLM 消费与反欺诈运营均不涉及凭证载体或签发核验机制。"
+    },
+    {
+      "title": "Антифрод без человека. Операторы передают роботам все больше обращений",
+      "url": "https://www.comnews.ru/content/249099/2026-12-24/2026-w52/1008/antifrod-bez-cheloveka-operatory-peredayut-robotam-vse-bolshe-obrascheniy",
+      "reason": "范围门：俄罗斯 5G、LLM 消费与反欺诈运营均不涉及凭证载体或签发核验机制。"
+    },
+    {
+      "title": "Вклад на вырост: как UserGate готовит кадры для ИБ-отрасли",
+      "url": "https://www.comnews.ru/content/249028/2026-12-24/2026-w52/1013/vklad-vyrost-kak-usergate-gotovit-kadry-dlya-ib-otrasli",
+      "reason": "范围门：俄罗斯 5G、LLM 消费与反欺诈运营均不涉及凭证载体或签发核验机制。"
+    },
+    {
+      "title": "Комментарии Банка России: Динамика международных резервов Российской Федерации",
+      "url": "https://www.cbr.ru/statistics/macro_itm/external_sector/ir/#a_165045page",
+      "reason": "范围门：俄罗斯央行报告、资产负债与监管决议均不涉及凭证载体或签发核验机制。"
+    },
+    {
+      "title": "Международные резервы Российской Федерации (еженедельные значения на конец отчетной даты)",
+      "url": "https://www.cbr.ru/hd_base/mrrf/mrrf_7d/",
+      "reason": "范围门：俄罗斯央行报告、资产负债与监管决议均不涉及凭证载体或签发核验机制。"
+    },
+    {
+      "title": "Система индикаторов региональной диагностики для целей денежно-кредитной политики",
+      "url": "https://www.cbr.ru/ec_research/analitics/#a_201083file",
+      "reason": "范围门：俄罗斯央行报告、资产负债与监管决议均不涉及凭证载体或签发核验机制。"
+    },
+    {
+      "title": "Погодные экстремумы и показатели фирм: сезонные эффекты на основе российских данных",
+      "url": "https://www.cbr.ru/ec_research/ser/#a_201067page",
+      "reason": "范围门：俄罗斯央行报告、资产负债与监管决议均不涉及凭证载体或签发核验机制。"
+    },
+    {
+      "title": "Решение Совета директоров Банка России об использовании сведений информационных сервисов в целях исполнения требований нормативных актов Банка России и нормативных правовых актов ФСФР России",
+      "url": "https://www.cbr.ru/rbr/dir_decisions/rsd_2026-12-18_34_5/",
+      "reason": "范围门：俄罗斯央行报告、资产负债与监管决议均不涉及凭证载体或签发核验机制。"
+    },
+    {
+      "title": "Решение Совета директоров Банка России об установлении режима специального транзитного счета депо владельца, а также отдельных требований к деятельности депозитариев в части открытия и ведения такого счета депо",
+      "url": "https://www.cbr.ru/rbr/dir_decisions/rsd_2026-12-18_34_4/",
+      "reason": "范围门：俄罗斯央行报告、资产负债与监管决议均不涉及凭证载体或签发核验机制。"
+    },
+    {
+      "title": "Решение Совета директоров Банка России о требованиях к раскрытию держателями реестра владельцев ценных бумаг информации",
+      "url": "https://www.cbr.ru/rbr/dir_decisions/rsd_2026-12-18_34_3/",
+      "reason": "范围门：俄罗斯央行报告、资产负债与监管决议均不涉及凭证载体或签发核验机制。"
+    },
+    {
+      "title": "Решение Совета директоров Банка России об установлении порядка и сроков осуществления принудительной конвертации депозитарных расписок в акции акционерных обществ со статусом международной компании",
+      "url": "https://www.cbr.ru/rbr/dir_decisions/rsd_2026-12-18_34_2/",
+      "reason": "范围门：俄罗斯央行报告、资产负债与监管决议均不涉及凭证载体或签发核验机制。"
+    },
+    {
+      "title": "Решение Совета директоров Банка России о требованиях к деятельности депозитариев в части учета прав на еврооблигации Банка развития Республики Беларусь и передачи выплат по ним",
+      "url": "https://www.cbr.ru/rbr/dir_decisions/rsd_2026-12-18_34_1/",
+      "reason": "范围门：俄罗斯央行报告、资产负债与监管决议均不涉及凭证载体或签发核验机制。"
+    },
+    {
+      "title": "Информация об обязательных нормативах (форма 0409135) по состоянию на 1 декабря 2026 г.",
+      "url": "https://www.cbr.ru/banking_sector/otchetnost-kreditnykh-organizaciy/",
+      "reason": "范围门：俄罗斯央行报告、资产负债与监管决议均不涉及凭证载体或签发核验机制。"
+    },
+    {
+      "title": "О развитии банковского сектора Российской Федерации в ноябре 2026 года",
+      "url": "https://www.cbr.ru/analytics/bank_sector/develop/#a_48876",
+      "reason": "范围门：俄罗斯央行报告、资产负债与监管决议均不涉及凭证载体或签发核验机制。"
+    },
+    {
+      "title": "ОСАГО: ключевые факты",
+      "url": "https://www.cbr.ru/statistics/insurance/#a_136273page",
+      "reason": "范围门：俄罗斯央行报告、资产负债与监管决议均不涉及凭证载体或签发核验机制。"
+    },
+    {
+      "title": "Перечень микрофинансовых организаций предпринимательского финансирования",
+      "url": "https://www.cbr.ru/registries/microfinance/#a_148281",
+      "reason": "范围门：俄罗斯央行报告、资产负债与监管决议均不涉及凭证载体或签发核验机制。"
+    },
+    {
+      "title": "«Вестник Банка России» № 46 (2635) от 24 декабря 2026 года",
+      "url": "https://www.cbr.ru/Queries/XsltBlock/File/131643/-1/2635",
+      "reason": "范围门：俄罗斯央行报告、资产负债与监管决议均不涉及凭证载体或签发核验机制。"
+    },
+    {
+      "title": "Bridging UAE’s AI skills gap for agentic enterprises in 2027",
+      "url": "https://www.tahawultech.com/home-slide/bridging-uaes-ai-skills-gap-for-agentic-enterprises-in-2027/",
+      "reason": "范围门与动作门：中东 AI 技能、数据中心与渠道合作不涉及凭证载体，且 Mira 相关表述为专家观点。"
+    },
+    {
+      "title": "Inspira Enterprise advances AI-powered cybersecurity and governance",
+      "url": "https://www.tahawultech.com/enterprise/inspira-enterprise-advances-ai-powered-cybersecurity-and-governance/",
+      "reason": "范围门与动作门：中东 AI 技能、数据中心与渠道合作不涉及凭证载体，且 Mira 相关表述为专家观点。"
+    },
+    {
+      "title": "Submer, Mindware ink partnership to bring AI, HPC data centre infrastructure to channel partners in MEA",
+      "url": "https://www.tahawultech.com/region/uae/submer-mindware-ink-partnership-to-bring-ai-hpc-data-centre-infrastructure-to-channel-partners-in-mea/",
+      "reason": "范围门与动作门：中东 AI 技能、数据中心与渠道合作不涉及凭证载体，且 Mira 相关表述为专家观点。"
+    },
+    {
+      "title": "Redington announces new alliance with DevRev to bring AI powered by OpenAI models to the Middle East and Africa",
+      "url": "https://www.tahawultech.com/channel/redington-announces-new-alliance-with-devrev-to-bring-ai-powered-by-openai-models-to-the-middle-east-and-africa/",
+      "reason": "范围门与动作门：中东 AI 技能、数据中心与渠道合作不涉及凭证载体，且 Mira 相关表述为专家观点。"
+    },
+    {
+      "title": "Commvault strengthens enterprise recovery against evolving AI threats",
+      "url": "https://www.tahawultech.com/home-slide/commvault-strengthens-enterprise-recovery-against-evolving-ai-threats/",
+      "reason": "范围门与动作门：中东 AI 技能、数据中心与渠道合作不涉及凭证载体，且 Mira 相关表述为专家观点。"
+    },
+    {
+      "title": "Securing agentic enterprises through proactive cyber defence",
+      "url": "https://www.tahawultech.com/home-slide/securing-agentic-enterprises-through-proactive-cyber-defence/",
+      "reason": "范围门与动作门：中东 AI 技能、数据中心与渠道合作不涉及凭证载体，且 Mira 相关表述为专家观点。"
+    },
+    {
+      "title": "MBRIF marks decade of innovation and entrepreneurial impact",
+      "url": "https://www.tahawultech.com/home-slide/mbrif-marks-decade-of-innovation-and-entrepreneurial-impact/",
+      "reason": "范围门与动作门：中东 AI 技能、数据中心与渠道合作不涉及凭证载体，且 Mira 相关表述为专家观点。"
+    },
+    {
+      "title": "Mira will redefine quarter-century of digital govt services in UAE, say Emirati AI experts",
+      "url": "https://www.tahawultech.com/news/mira-will-redefine-quarter-century-of-digital-govt-services-in-uae-say-emirati-ai-experts/",
+      "reason": "范围门与动作门：中东 AI 技能、数据中心与渠道合作不涉及凭证载体，且 Mira 相关表述为专家观点。"
+    },
+    {
+      "title": "etisalat UAE, Cisco sign agreement to advance IoT capabilities, accelerating enterprise digital transformation",
+      "url": "https://www.tahawultech.com/region/uae/etisalat-uae-cisco-sign-agreement-to-advance-iot-capabilities-accelerating-enterprise-digital-transformation/",
+      "reason": "范围门与动作门：中东 AI 技能、数据中心与渠道合作不涉及凭证载体，且 Mira 相关表述为专家观点。"
+    },
+    {
+      "title": "ASBIS accelerates AI infrastructure growth across MENA with VAST Data",
+      "url": "https://www.tahawultech.com/news/asbis-accelerates-ai-infrastructure-growth-across-mena-with-vast-data/",
+      "reason": "范围门与动作门：中东 AI 技能、数据中心与渠道合作不涉及凭证载体，且 Mira 相关表述为专家观点。"
+    },
+    {
+      "title": "Drinkit blends digital innovation with local culture to redefine coffee retail",
+      "url": "https://www.tahawultech.com/interviews/drinkit-blends-digital-innovation-with-local-culture-to-redefine-coffee-retail/",
+      "reason": "范围门与动作门：中东 AI 技能、数据中心与渠道合作不涉及凭证载体，且 Mira 相关表述为专家观点。"
+    },
+    {
+      "title": "Before your AI agent deals with a partner’s agent, agree on what counts as a yes",
+      "url": "https://www.tahawultech.com/insight/opinion/before-your-ai-agent-deals-with-a-partners-agent-agree-on-what-counts-as-a-yes/",
+      "reason": "范围门与动作门：中东 AI 技能、数据中心与渠道合作不涉及凭证载体，且 Mira 相关表述为专家观点。"
+    },
+    {
+      "title": "Adu-Boahene and wife granted GH¢28.4m bail in GWCL contract case",
+      "url": "https://www.ghanabusinessnews.com/2026/12/24/adu-boahene-and-wife-granted-gh%c2%a228-4m-bail-in-gwcl-contract-case/",
+      "reason": "范围门：加纳保释案、大学课程与外交评论均不涉及凭证链路。"
+    },
+    {
+      "title": "The ILGS accountability crisis",
+      "url": "https://www.ghanabusinessnews.com/2026/12/24/the-ilgs-accountability-crisis/",
+      "reason": "范围门：加纳保释案、大学课程与外交评论均不涉及凭证链路。"
+    },
+    {
+      "title": "UESD to introduce five new postgraduate programmes in 2027",
+      "url": "https://www.ghanabusinessnews.com/2026/12/24/uesd-to-introduce-five-new-postgraduate-programmes-in-2027/",
+      "reason": "范围门：加纳保释案、大学课程与外交评论均不涉及凭证链路。"
+    },
+    {
+      "title": "Court grants accused GH¢15m bail in alleged GWCL contract fraud case",
+      "url": "https://www.ghanabusinessnews.com/2026/12/24/court-grants-accused-gh%c2%a215m-bail-in-alleged-gwcl-contract-fraud-case/",
+      "reason": "范围门：加纳保释案、大学课程与外交评论均不涉及凭证链路。"
+    },
+    {
+      "title": "German Foreign Minister doubts holiday truce will lead to Russia-Ukraine peace talks",
+      "url": "https://www.ghanabusinessnews.com/2026/12/24/german-foreign-minister-doubts-holiday-truce-will-lead-to-russia-ukraine-peace-talks/",
+      "reason": "范围门：加纳保释案、大学课程与外交评论均不涉及凭证链路。"
+    },
+    {
+      "title": "Choosing the Right Monitor for Work and Home",
+      "url": "https://techmoran.com/2026/12/23/choosing-the-right-monitor-for-work-and-home/",
+      "reason": "范围门：显示器选购指南不涉及凭证链路。"
+    },
+    {
+      "title": "South Korea’s Information Security Industry Revenue Exceeds KRW 20 Trillion",
+      "url": "https://www.telecomreviewasia.com/news/industry-news/31086-south-koreas-information-security-industry-revenue-exceeds-krw-20-trillion/",
+      "reason": "范围门：光纤骨干、频谱、融资与数字包容评论不涉及凭证载体或核验机制。"
+    },
+    {
+      "title": "Samsung, Intel Bring AI Features to Commercial Networks",
+      "url": "https://www.telecomreviewasia.com/news/network-news/31083-samsung-intel-bring-ai-features-to-commercial-networks/",
+      "reason": "范围门：光纤骨干、频谱、融资与数字包容评论不涉及凭证载体或核验机制。"
+    },
+    {
+      "title": "What 241,000 km of Fiber Reveals About Africa’s Backbone",
+      "url": "https://www.telecomreviewasia.com/news/featured-articles/31075-what-241000-km-of-fiber-reveals-about-africas-backbone/",
+      "reason": "范围门：光纤骨干、频谱、融资与数字包容评论不涉及凭证载体或核验机制。"
+    },
+    {
+      "title": "Digital Inclusion as a Business Imperative: Connecting the Next Billion Users Profitably",
+      "url": "https://www.telecomreviewafrica.com/articles/features/29649-digital-inclusion-as-a-business-imperative-connecting-the-next-billion-users-profitably/",
+      "reason": "范围门：光纤骨干、频谱、融资与数字包容评论不涉及凭证载体或核验机制。"
+    },
+    {
+      "title": "Think, Believe, Connect: Building an Africa Where “Geography No Longer Determines Connectivity”",
+      "url": "https://www.telecomreviewafrica.com/articles/exclusive-interviews/29628-think-believe-connect-building-an-africa-where-geography-no-longer-determines-connectivity/",
+      "reason": "范围门：光纤骨干、频谱、融资与数字包容评论不涉及凭证载体或核验机制。"
+    },
+    {
+      "title": "What 241,000 km of Fiber Reveals About Africa’s Backbone",
+      "url": "https://www.telecomreviewafrica.com/articles/reports-and-coverage/29642-what-241000-km-of-fiber-reveals-about-africas-backbone/",
+      "reason": "范围门：光纤骨干、频谱、融资与数字包容评论不涉及凭证载体或核验机制。"
+    },
+    {
+      "title": "Telecom Infrastructure Financing: New Models for a Capital-Intensive Industry",
+      "url": "https://www.telecomreviewafrica.com/articles/features/29639-telecom-infrastructure-financing-new-models-for-a-capital-intensive-industry/",
+      "reason": "范围门：光纤骨干、频谱、融资与数字包容评论不涉及凭证载体或核验机制。"
+    },
+    {
+      "title": "Connecting for a Better Future: Vodacom and Ayman Essam’s Vision for Africa",
+      "url": "https://www.telecomreviewafrica.com/articles/exclusive-interviews/29634-connecting-for-a-better-future-vodacom-and-ayman-essams-vision-for-africa/",
+      "reason": "范围门：光纤骨干、频谱、融资与数字包容评论不涉及凭证载体或核验机制。"
+    },
+    {
+      "title": "TEDMOB CEO Mario Hachem on Making Digital Banking Secure, Seamless, and Scalable",
+      "url": "https://www.telecomreviewafrica.com/articles/exclusive-interviews/29630-tedmob-ceo-mario-hachem-on-making-digital-banking-secure-seamless-and-scalable/",
+      "reason": "范围门：光纤骨干、频谱、融资与数字包容评论不涉及凭证载体或核验机制。"
+    },
+    {
+      "title": "NCC Clears Spectrum Moves to Ease Pressure on Nigeria’s Mobile Networks",
+      "url": "https://www.telecomreviewafrica.com/articles/general-news/29624-ncc-clears-spectrum-moves-to-ease-pressure-on-nigerias-mobile-networks/",
+      "reason": "范围门：光纤骨干、频谱、融资与数字包容评论不涉及凭证载体或核验机制。"
+    },
+    {
+      "title": "EBRD Secures EUR 50 Million to Advance Digital Growth in Senegal and Kenya",
+      "url": "https://www.telecomreviewafrica.com/articles/reports-and-coverage/29620-ebrd-secures-eur-50-million-to-advance-digital-growth-in-senegal-and-kenya/",
+      "reason": "范围门：光纤骨干、频谱、融资与数字包容评论不涉及凭证载体或核验机制。"
+    },
+    {
+      "title": "亚美尼亚推进 ICAO PKD 接入以支撑生物护照跨国验真",
+      "url": "https://www.biometricupdate.com/202612/armenia-advances-icao-pkd-integration-for-biometric-passport-authentication",
+      "reason": "动作门：补位 gateNote 自述可能被终审刷；亚美尼亚议会批准加入 ICAO PKD 属既有生物护照系统的公钥目录交接，无版本号、发证方或认证等级发布，且未给批准日与目录激活日。"
+    },
+    {
+      "title": "德国数字身份钱包 d-you 获 BSI 有条件放行，仅达「实质性」保证等级",
+      "url": "https://www.biometricupdate.com/202612/germanys-digital-id-wallet-gets-conditional-clearance-but-falls-short-of-eus-high-assurance-level",
+      "reason": "duplicate-of-2026-11-21-identity-02：德国 d-you 钱包 1 月 2 日上线与 BSI 有条件放行属同一条钱包推进线，且 gateNote 自述可能被终审刷。"
+    },
+    {
+      "title": "巴基斯坦央行要求特定用途支付卡上线与续发前须获事前书面批准",
+      "url": "https://www.sbp.org.pk/circulars/pspod-circular-letter-no-02-of-2026",
+      "reason": "行业归属：巴基斯坦央行特定用途支付卡审批通函属发卡准入，归 banking，本行业不收。"
+    },
+    {
+      "title": "中国移动关闭物联卡实名认证入口，华为随行 WiFi 5 eSIM 未实名卡无法激活",
+      "url": "https://www.163.com/dy/article/LESC0QE60511CPVM.html",
+      "reason": "行业归属：中国移动物联卡实名认证入口关闭归 telecom，SIM 卡订单与实名渠道均不属本行业。"
+    },
+    {
+      "title": "马尔代夫总统批准自愿数字身份法，十二个月后生效并设数字钱包审批",
+      "url": "https://idtechwire.com/maldives-president-ratifies-voluntary-digital-identity-law/",
+      "reason": "动作门：补位 gateNote 自述无九类动作；总统批准自愿数字身份法须宪报公布后 12 个月生效，无已签发凭证、承建方或钱包产品。"
+    },
+    {
+      "title": "Treasury Commits $14.5 Million to ID.me in New Identity Services Order",
+      "url": "https://idtechwire.com/treasury-commits-14-5-million-to-id-me-in-new-identity-services-order/",
+      "reason": "范围门：美国财政部 1449 万美元 ID.me 订单是 TreasuryDirect 账户登录与身份核验服务，未说明证件载体或生物识别机制，且 2026-10-31-identity-02 已写过 ID.me 登录安排。"
+    },
+    {
+      "title": "IDEX Biometrics CEO to Take Over as Interim CFO in January",
+      "url": "https://idtechwire.com/idex-biometrics-ceo-to-take-over-as-interim-cfo-in-january/",
+      "reason": "范围门与动作门：指纹卡厂商高管兼任属人事变动，无凭证形态或机制变化。"
+    },
+    {
+      "title": "Malaysia Sets January 1 Start for Age Checks on Four Social Platforms",
+      "url": "https://idtechwire.com/malaysia-sets-january-1-start-for-age-checks-on-four-social-platforms/",
+      "reason": "范围门：社媒账号年龄核验标的是账号而非护照、身份证或 mDL。"
+    },
+    {
+      "title": "Japanese Construction Sites Can Pair Workers With Wristbands by Face and QR Code",
+      "url": "https://idtechwire.com/japanese-construction-sites-can-pair-workers-with-wristbands-by-face-and-qr-code/",
+      "reason": "范围门：工地工人腕带与门禁人脸绑定属劳保与工地管理，非三类公民凭证。"
+    },
+    {
+      "title": "Texas to Use Facial Biometrics for Virtual Driver’s License Renewals",
+      "url": "https://idtechwire.com/texas-to-use-facial-biometrics-for-virtual-drivers-license-renewals/",
+      "reason": "duplicate-of-2026-12-24-identity-01：得州 DPS 1 月 10 日启用 TexasDLDirect 人脸远程换发驾照已在昨日发布。"
+    },
+    {
+      "title": "FTC Sues Roblox and Its CEO Over Parental Consent and Child Safety",
+      "url": "https://idtechwire.com/ftc-sues-roblox-and-its-ceo-over-parental-consent-and-child-safety/",
+      "reason": "范围门：游戏平台家长同意与未成年人保护属账号治理，非三类凭证。"
+    },
+    {
+      "title": "Argentina Requires Facial Recognition During Online Betting Sessions",
+      "url": "https://idtechwire.com/argentina-requires-facial-recognition-during-online-betting-sessions/",
+      "reason": "范围门：在线博彩会话人脸识别针对博彩账号而非三类凭证。"
+    },
+    {
+      "title": "UK Police Seek Video Search Tools to Track People Across Cameras",
+      "url": "https://idtechwire.com/uk-police-seek-video-search-tools-to-track-people-across-cameras/",
+      "reason": "范围门：警方视频检索与追踪属执法监控，非证件签发或核验。"
+    },
+    {
+      "title": "Masarat Expands Palm Payments Through Three Libyan Banks",
+      "url": "https://idtechwire.com/masarat-expands-palm-payments-through-three-libyan-banks/",
+      "reason": "范围门：掌纹支付属支付受理与生物支付，非三类凭证载体或核验终端。"
+    },
+    {
+      "title": "World Chess Launches Digital ID for Tournament Check-In",
+      "url": "https://idtechwire.com/world-chess-launches-digital-id-for-tournament-check-in/",
+      "reason": "范围门：赛事组织方签发的棋手二维码通行证非护照、身份证或 mDL。"
+    },
+    {
+      "title": "JACCS Confirms ID Images Among 32,622 Records Exposed in Breach",
+      "url": "https://idtechwire.com/jaccs-confirms-id-images-among-32622-records-exposed-in-breach/",
+      "reason": "范围门：证件影像数据泄露事件按 AGENTS.md 不收。"
+    },
+    {
+      "title": "Japan Suspends Online Passport Applications After Unauthorized Access",
+      "url": "https://idtechwire.com/japan-suspends-online-passport-applications-after-unauthorized-access/",
+      "reason": "范围门：在线护照申请暂停属安全事件与受理渠道启停，非九类动作。"
+    },
+    {
+      "title": "CBP Seeks Cameras That Can Photograph Passengers in Three Rows at Land Exits",
+      "url": "https://idtechwire.com/cbp-seeks-cameras-that-can-photograph-passengers-in-three-rows-at-land-exits/",
+      "reason": "动作门：CBP 仅征集摄像机能力意见（RFI），无授标、型号或采购数量。"
+    },
+    {
+      "title": "Germany Clears Rules for Biometric Searches by Foreign Intelligence Service",
+      "url": "https://idtechwire.com/germany-clears-rules-for-biometric-searches-by-foreign-intelligence-service/",
+      "reason": "范围门：对外情报机构公开生物特征检索规则属执法与情报，非三类凭证。"
+    },
+    {
+      "title": "UK Regulator Investigates B&M, Takes No Further Action Against Facewatch",
+      "url": "https://idtechwire.com/uk-regulator-investigates-bm-takes-no-further-action-against-facewatch/",
+      "reason": "范围门：零售门店人脸监控监管属执法与隐私，非证件核验。"
+    },
+    {
+      "title": "India’s Digi Yatra Tops 125 Million Passenger Journeys in 2026",
+      "url": "https://idtechwire.com/indias-digi-yatra-tops-125-million-passenger-journeys-in-2026/",
+      "reason": "动作门：1.25 亿次旅程序列是累计服务量盘点，不构成载体或核验机制变化。"
+    },
+    {
+      "title": "Brazil Reports Over 2 Million Downloads of Children’s Digital ID Cards",
+      "url": "https://idtechwire.com/brazil-reports-over-2-million-downloads-of-childrens-digital-id-cards/",
+      "reason": "动作门：200 万份儿童数字身份证下载为累计安装量盘点，非形态变更。"
+    },
+    {
+      "title": "JMLSG Proposes Guidance for UK Banks Using Certified Digital ID",
+      "url": "https://idtechwire.com/jmlsg-proposes-guidance-for-uk-banks-using-certified-digital-id/",
+      "reason": "范围门与动作门：英国银行公会拟议指引属账户开户合规建议，未发布且无凭证形态变化。"
+    },
+    {
+      "title": "Acheter-Louer.fr Takes 10 Percent Stake in Digital Wallet Developer Talao",
+      "url": "https://idtechwire.com/acheter-louer-fr-takes-10-percent-stake-in-digital-wallet-developer-talao/",
+      "reason": "范围门与动作门：10% 少数股权不改变控股权，且 Talao 为 Web3 钱包非三类公民凭证。"
+    },
+    {
+      "title": "Kuwait’s Central Bank Begins Testing National eKYC Platform",
+      "url": "https://idtechwire.com/kuwaits-central-bank-begins-testing-national-ekyc-platform/",
+      "reason": "范围门：央行国家 eKYC 平台测试属银行开户核验，非护照、身份证或 mDL 链路。"
+    },
+    {
+      "title": "NRW.BANK Extends Bid Deadline for 28,000 Customer Identity Checks",
+      "url": "https://idtechwire.com/nrw-bank-extends-bid-deadline-for-28000-customer-identity-checks/",
+      "reason": "范围门：德国州银行客户身份核验招标属银行 KYC，非三类凭证。"
+    },
+    {
+      "title": "Airia Adds Identity Checks for AI Agents Making Tool Calls",
+      "url": "https://idtechwire.com/airia-adds-identity-checks-for-ai-agents-making-tool-calls/",
+      "reason": "范围门：AI 智能体授权核验非自然人凭证载体。"
+    },
+    {
+      "title": "Home Office Seeks Supplier Input on £134M Immigration Biometrics Contract",
+      "url": "https://idtechwire.com/home-office-seeks-supplier-input-on-134m-immigration-biometrics-contract/",
+      "reason": "动作门：英国内政部 1.34 亿英镑仅为供应商市场接洽（RFI），非授标。"
+    },
+    {
+      "title": "Luxembourg’s EUDI Wallet awaits legislative approval as EU deadline looms",
+      "url": "https://www.biometricupdate.com/202612/luxembourgs-eudi-wallet-awaits-legislative-approval-as-eu-deadline-looms",
+      "reason": "动作门：卢森堡 EUDI 钱包等待立法批准，无已签发凭证、版本号或承建方。"
+    },
+    {
+      "title": "Cambodia studies Indonesia’s integrated biometric border surveillance system",
+      "url": "https://www.biometricupdate.com/202612/cambodia-studies-indonesias-integrated-biometric-border-surveillance-system",
+      "reason": "范围门与动作门：柬埔寨代表团考察印尼边境监控属执法调研，无采购或部署。"
+    },
+    {
+      "title": "Kazakhstan expands biometric digital ID services for citizens and foreign nationals",
+      "url": "https://www.biometricupdate.com/202612/kazakhstan-expands-biometric-digital-id-services-for-citizens-and-foreign-nationals",
+      "reason": "duplicate-of-2026-12-12-identity-02：外国人 IIN 经 QazETA 在线申请已在 12-12 发布；本国身份证在线补领试点延期令 12-15 生效且超 72 小时窗口。"
+    },
+    {
+      "title": "Zimbabwe eyes 2027 digital ID rollout as it builds sovereign digital infrastructure",
+      "url": "https://www.biometricupdate.com/202612/zimbabwe-eyes-2027-digital-id-rollout-as-it-builds-sovereign-digital-infrastructure",
+      "reason": "动作门：津巴布韦 2027 年数字身份证为规划表态，无承接方、金额或具体产品。"
+    },
+    {
+      "title": "Hong Kong, China Expands Identity Card and Passport Self-Service Kiosks From December 24",
+      "url": "https://thetribune.asia/hong-kong-identity-card-passport-self-service-kiosks-december-24-2026",
+      "reason": "动作门：中国香港入境处扩展自助服务站申请年龄与领取范围，只改受理资格，无终端形态、采购或规范变化。"
+    },
+    {
+      "title": "入境处扩自助申请及领取服务范围",
+      "url": "https://www.news.gov.hk/eng/index.html?tblci=GiAnoooMbh8ibp3KByuqQx6rB1ARq5MjujfDBnu5DiBNbyCN1Vco-pmUi7mgyoQkMO-ISg",
+      "reason": "动作门：中国香港入境处扩展自助服务站申请年龄与领取范围，只改受理资格，无终端形态、采购或规范变化。"
+    },
+    {
+      "title": "国家税务总局2026年税务网络可信身份体系升级完善及运行维护项目(第1包升级完善及运维服务)中标结果公告",
+      "url": "https://www.ccgp.gov.cn/cggg/zygg/zbgg/202612/t20261223_27932894.htm",
+      "reason": "范围门：1645.8 万元标的为税务实名办税登录认证与运维，属账户核验而非三类凭证载体或受理终端。"
+    },
+    {
+      "title": "中华人民共和国云南出入境边防检查总站服务器(询价)采购项目成交公告",
+      "url": "https://www.ccgp.gov.cn/cggg/zygg/cjgg/202612/t20261224_27936185.htm",
+      "reason": "范围门：12.948 万元采购浪潮 CS5280H GPU 服务器，属通用算力设备，非证件核验终端。"
+    },
+    {
+      "title": "中华人民共和国美兰出入境边防检查站夜餐配送服务项目成交公告",
+      "url": "https://www.ccgp.gov.cn/cggg/zygg/cjgg/202612/t20261224_27942674.htm",
+      "reason": "范围门：夜餐配送属后勤服务，不涉及凭证链路。"
+    },
+    {
+      "title": "中华人民共和国肇庆出入境边防检查站2027年度购买警务辅助服务项目成交公告",
+      "url": "https://www.ccgp.gov.cn/cggg/zygg/zbgg/202612/t20261224_27941866.htm",
+      "reason": "范围门：警务辅助服务属人力外包，不涉及凭证载体或核验终端。"
+    },
+    {
+      "title": "中华人民共和国硕龙出入境边防检查站2027年社会化保障服务项目(重)成交公告",
+      "url": "https://www.ccgp.gov.cn/cggg/zygg/cjgg/202612/t20261224_27939445.htm",
+      "reason": "范围门：物业与餐饮服务属后勤保障，不涉及凭证链路。"
+    },
+    {
+      "title": "中华人民共和国内蒙古出入境边防检查总站被装采购项目(二次)成交公告",
+      "url": "https://www.ccgp.gov.cn/cggg/zygg/cjgg/202612/t20261224_27937747.htm",
+      "reason": "范围门：保暖秋衣与护膝属警用被装，非凭证载体或核验设备。"
+    },
+    {
+      "title": "中华人民共和国伊尔克什坦出入境边防检查站2027年物业服务采购项目中标结果公告",
+      "url": "https://www.ccgp.gov.cn/cggg/zygg/zbgg/202612/t20261224_27939476.htm",
+      "reason": "范围门：餐饮保洁与安保属物业服务，不涉及凭证链路。"
+    },
+    {
+      "title": "中华人民共和国南京出入境边防检查站2027年度农副食品采购配送服务采购项目中标公告",
+      "url": "https://www.ccgp.gov.cn/cggg/zygg/zbgg/202612/t20261224_27941396.htm",
+      "reason": "范围门：副食品配送属后勤服务，不涉及凭证链路。"
+    },
+    {
+      "title": "乌鲁木齐海关2026年伊尔克什坦通道式集装箱车辆检查系统采购项目(重新招标)中标公告",
+      "url": "https://www.ccgp.gov.cn/cggg/zygg/zbgg/202612/t20261224_27938204.htm",
+      "reason": "范围门：1040 万元采购集装箱车辆检查系统，标的是货物查验而非人员证件核验。"
+    },
+    {
+      "title": "浙江省公安厅居民身份证制作中心2027年制证专用设备维保成交结果公告",
+      "url": "https://www.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261219_27914050.htm",
+      "reason": "时效门与动作门：12-19 公告已超 72 小时窗口，且标的为既有制证设备维保，无形态或机制变化。"
+    },
+    {
+      "title": "浙江省政府采购中心关于浙江省公安厅居民身份证制作中心2027年身份证膜打印机维保项目中标(成交)结果公告",
+      "url": "https://www.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261222_27924730.htm",
+      "reason": "动作门：105 万元为身份证膜打印机维保服务，不含新设备或载体、工艺变化，且 12-23 池已按同因处理。"
+    },
+    {
+      "title": "湖南省公安厅本级电子护照一体机耗材及维保服务项目中标(成交)公告",
+      "url": "https://www.ccgp.gov.cn/cggg/dfgg/cjgg/202612/t20261216_27891626.htm",
+      "reason": "时效门与动作门：12-16 公告超窗，且标的为墨盒耗材与设备维修。"
+    },
+    {
+      "title": "桐梓县公安局身份证自助取证机采购 中标(成交)结果公告",
+      "url": "http://ztb.guizhou.gov.cn/api/upload/preview/af702f5e-ccf0-41df-b301-e83d8a524be8",
+      "reason": "时效门：同项目竞争性谈判公告发布于 2026-07-15、7 月 20 日开标，事件远超 72 小时窗口。"
+    },
+    {
+      "title": "日喀则市公安局桑珠孜分局户籍窗口智能一体机采集终端采购项目招标公告",
+      "url": "http://gaj.rikaze.gov.cn/info-public-article.thtml?cid=735116",
+      "reason": "时效门与动作门：12-02 发布招标公告且 12-24 仅开标，无中标方、承接方与金额。"
+    },
+    {
+      "title": "刷脸入场、无需排队、自助取件 江汉路上无人警局 24小时不“打烊”",
+      "url": "http://www.hbcaw.gov.cn/zfwh/28145.jhtml",
+      "reason": "时效门与动作门：武汉江汉路警务站 AI 自助服务区自 2026 年初已投用，12-24 报道属运行体验稿，无新采购或形态变化。"
+    },
+    {
+      "title": "国家移民管理局关于实施支持高标准建设海南自由贸易港6项政策措施的公告",
+      "url": "https://www.nia.gov.cn/n741440/n741542/c1832135/content.html",
+      "reason": "时效门与动作门：12-17 公告已超 72 小时窗口，且免签扩国与快捷通道属通关便利政策，无载体或核验机制变化。"
+    },
+    {
+      "title": "JKIA e-Gates: What Kenyans must do before using the new passport gates",
+      "url": "https://peopledaily.digital/news/jkia-e-gates-what-kenyans-must-do-before-using-the-new-passport-gates",
+      "reason": "duplicate-of-2026-12-17-identity-01：肯尼亚 JKIA 生物识别电子闸机已在 12-17 发布，本篇为换源补充登记流程。"
+    },
+    {
+      "title": "ADJUSTMENT OF THE PROCUREMENT TIMELINE FOR THE PHILIPPINE DIGITAL NATIONAL IDENTITY PROJECT",
+      "url": "https://philsys.gov.ph/?p=11717",
+      "reason": "duplicate-of-2026-12-05-identity-05：菲律宾 PDNI 第 4 号投标延期公告与 12-05 已发延期稿为同一节点。"
+    },
+    {
+      "title": "ECOWAS biometric card moves toward mutual border acceptance by December",
+      "url": "https://streamlinefeed.co.ke/news/ecowas-biometric-card-moves-toward-mutual-border-acceptance-by-december",
+      "reason": "duplicate-of-2026-11-13-identity-06：西共体 ENBIC 七国部署与互认属已发布事件，且源文引 9 月报道超窗。"
+    },
+    {
+      "title": "Procuraduría alerta por nuevo contrato de pasaportes y su alto costo",
+      "url": "https://elolfato.com/nacion/procuraduria-alerta-por-nuevo-contrato-de-pasaportes-y-su-alto-costo",
+      "reason": "时效门：哥伦比亚护照合同 1 月 29 日公开于 SECOP，本次为检察院监督表态，事件超窗且非新授标。"
+    }
+  ],
+  "stats": {
+    "candidates": 147,
+    "written": 5,
+    "skippedByDedup": 6
+  },
+  "finishedAt": "2026-12-24T20:18:08.386Z"
+}

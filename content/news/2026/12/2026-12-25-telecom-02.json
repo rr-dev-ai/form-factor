@@ -1,0 +1,105 @@
+{
+  "id": "2026-12-25-telecom-02",
+  "slug": "tune-talk-number-verification-api-open-gateway",
+  "industry": "telecom",
+  "region": "apac",
+  "regions": [],
+  "tags": [
+    "verification",
+    "fraud"
+  ],
+  "status": "published",
+  "publishedAt": "2026-12-25T04:18:12+08:00",
+  "ingestedAt": "2026-12-25T02:50:11+08:00",
+  "originalLang": "en",
+  "sources": [
+    {
+      "name": "Malaysian Wireless",
+      "url": "https://www.malaysianwireless.com/2026/12/tune-talk-launches-number-verification-api-without-sms-otp",
+      "lang": "en",
+      "publishedAt": "2026-12-22T12:00:00+08:00"
+    },
+    {
+      "name": "SoyaCincau",
+      "url": "https://soyacincau.com/2026/12/22/tune-talk-silent-mobile-number-verification-without-sms-otp",
+      "lang": "en",
+      "publishedAt": "2026-12-22T12:00:00+08:00"
+    },
+    {
+      "name": "Tune Talk",
+      "url": "https://www.tunetalk.com/developer-docs/",
+      "lang": "en",
+      "publishedAt": "2026-12-22T12:00:00+08:00"
+    }
+  ],
+  "title": {
+    "zh": "Tune Talk 商用号码核验 API，用 SIM 令牌替代短信验证码",
+    "en": "Tune Talk opens GSMA-certified number verification API in Malaysia",
+    "es": "Tune Talk lanza en Malasia su API de verificación con certificación GSMA"
+  },
+  "summary": {
+    "zh": "马来西亚 Tune Talk 12 月 22 日将 Number Verification API 投入商用：接口按 GSMA Open Gateway 与 CAMARA 标准完成 v2.1.0 及 ICM r3.3 验证，支持移动数据连接与 SIM 的 TS.43 令牌两种核验路径，供银行与电子钱包免输短信验证码核验号码；首批接入客户与资费未公布。",
+    "en": "Tune Talk in Malaysia opened its Number Verification API for commercial use on 22 December. The interface was validated against GSMA Open Gateway and CAMARA standards at v2.1.0 and ICM r3.3, and supports both a mobile-data flow and a SIM-based TS.43 operator-token flow for banks and e-wallets that want to verify numbers without SMS one-time passwords. Launch customers and pricing were not disclosed.",
+    "es": "Tune Talk en Malasia abrió el 22 de diciembre su API de verificación de número a uso comercial. La interfaz fue validada frente a los estándares GSMA Open Gateway y CAMARA en v2.1.0 e ICM r3.3, y admite un flujo por datos móviles y otro basado en SIM con token TS.43 para bancos y monederos que quieran verificar números sin SMS OTP. No se revelaron clientes iniciales ni tarifas."
+  },
+  "body": [
+    {
+      "kind": "h",
+      "text": {
+        "zh": "认证结果与商用范围",
+        "en": "Certification and commercial scope",
+        "es": "Certificación y alcance comercial"
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "Tune Talk 于 2026 年 12 月 22 日在马来西亚面向企业与开发者开放 Number Verification API 商用接入。该接口依据 GSMA Open Gateway 与 CAMARA 标准完成 Number Verification API v2.1.0 及 Security and Interoperability Profile r3.3 的独立验证，通过 Nokia Network as Code 平台交付，Tune Talk 同时以网络 API 供应伙伴身份加入 Bridge Alliance API Exchange。",
+        "en": "Tune Talk made its Number Verification API commercially available to businesses and app developers in Malaysia on 22 December 2026. The interface passed independent validation against GSMA Open Gateway and CAMARA standards for Number Verification API v2.1.0 and Security and Interoperability Profile r3.3. It is delivered through Nokia's Network as Code platform, and Tune Talk also joined Bridge Alliance API Exchange as a network API supply partner.",
+        "es": "Tune Talk abrió el 22 de diciembre de 2026 el acceso comercial a su API de verificación de número para empresas y desarrolladores en Malasia. La interfaz superó la validación independiente de GSMA Open Gateway y CAMARA para Number Verification API v2.1.0 y Security and Interoperability Profile r3.3. Se entrega mediante la plataforma Network as Code de Nokia y Tune Talk se incorporó además como proveedor de API de red a Bridge Alliance API Exchange."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "Tune Talk 尚未公布首批接入的银行、电子钱包或其他应用名单，也未披露企业资费。Tune Talk 开发者文档把号码核验分为网络路径与 SIM 路径两类，两类路径均需用户在设备系统弹窗中确认授权。",
+        "en": "Tune Talk has not named the first banks, e-wallets or consumer apps to integrate the API, and has not published enterprise pricing. Its developer documentation separates the verification into a network-based flow and a SIM-based flow, both requiring user consent through a device-level prompt.",
+        "es": "Tune Talk no ha nombrado aún a los primeros bancos, monederos ni aplicaciones que integrarán la API, y tampoco publicó tarifas empresariales. Su documentación de desarrollador distingue un flujo basado en red y otro basado en SIM, ambos con consentimiento del usuario mediante un aviso del sistema."
+      }
+    },
+    {
+      "kind": "h",
+      "text": {
+        "zh": "两种核验路径与终端条件",
+        "en": "Two verification flows and device requirements",
+        "es": "Dos flujos de verificación y requisitos de terminal"
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "网络路径要求设备保持有效移动数据连接，由移动网络直接确认应用提交的号码与设备关联号码是否一致。SIM 路径使用 GSMA TS.43 运营商令牌，设备可在 Wi-Fi 等非蜂窝连接下完成核验，但需要兼容 Android 终端、更新后的 Google Play 服务以及 Android Credential Manager 的系统授权界面。",
+        "en": "The network-based flow requires an active mobile data connection and lets the mobile network confirm whether the number submitted by an app matches the number associated with the device. The SIM-based flow uses a GSMA TS.43 operator token and works over Wi-Fi or other non-cellular connections, provided the device runs a compatible Android version with up-to-date Google Play Services and the Android Credential Manager consent dialog.",
+        "es": "El flujo basado en red exige una conexión móvil de datos activa y permite que la red confirme si el número enviado por la aplicación coincide con el asociado al dispositivo. El flujo basado en SIM utiliza un token de operador GSMA TS.43 y funciona por Wi-Fi u otras conexiones no celulares, siempre que el terminal Android sea compatible, tenga Google Play Services actualizado y el diálogo de consentimiento de Android Credential Manager."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "Tune Talk 的商用开放延续了马来西亚运营商在号码核验上的既有推进：Google 于 2026 年 9 月 28 日将 Tune Talk 与 U Mobile 纳入 Firebase Phone Number Verification 支持网络，U Mobile 于 10 月推出与 Telenor Linx 合作的 SIM 号码核验服务；CelcomDigi、Maxis、U Mobile、Telekom Malaysia 与 YTL Communications 则在 2025 年 9 月宣布按 GSMA Open Gateway 共建共享号码核验能力。",
+        "en": "The commercial launch builds on earlier number-verification work in Malaysia. Google added Tune Talk and U Mobile to its Firebase Phone Number Verification supported networks on 28 September 2026, and U Mobile launched a SIM-based verification service with Telenor Linx in October. CelcomDigi, Maxis, U Mobile, Telekom Malaysia and YTL Communications had announced a shared GSMA Open Gateway number verification capability in September 2025.",
+        "es": "El lanzamiento comercial continúa los trabajos previos de verificación de número en Malasia. Google incorporó a Tune Talk y U Mobile a su lista de redes compatibles con Firebase Phone Number Verification el 28 de septiembre de 2026, y U Mobile lanzó en octubre un servicio de verificación basado en SIM con Telenor Linx. CelcomDigi, Maxis, U Mobile, Telekom Malaysia y YTL Communications habían anunciado en septiembre de 2025 una capacidad compartida de verificación bajo GSMA Open Gateway."
+      }
+    }
+  ],
+  "whyItMatters": {
+    "zh": "对马来西亚银行、电子钱包与金融科技公司，SIM 令牌路径让号码核验不再依赖短信通道，降低验证码被拦截或社工骗取的风险，把开户、登录与交易确认改到后台完成；未接入的应用仍沿用短信 OTP，切换节奏由应用侧逐个决定。对 Tune Talk 与 Nokia，按 GSMA Open Gateway 与 CAMARA 完成版本验证并接入区域 API 交换平台，意味着网络能力可以按统一接口卖给跨平台企业客户，不必为每家银行单独对接。对 SIM 与安全芯片供应链，TS.43 运营商令牌把核验进一步绑定到 SIM 侧，终端与操作系统的兼容范围会直接影响企业采用速度。",
+    "en": "For Malaysian banks, e-wallets and fintechs, the SIM-token flow removes the SMS channel from number verification, cutting exposure to code interception and phishing while moving account sign-up, login and transaction approval to a background check. Apps that do not integrate it keep using SMS OTPs, so migration remains app by app. For Tune Talk and Nokia, validating specific versions under GSMA Open Gateway and CAMARA and joining a regional API exchange turns network capabilities into a standardized product for cross-platform enterprise buyers instead of bespoke bank integrations. For the SIM and secure-chip supply chain, TS.43 operator tokens tie verification more closely to the SIM, making handset and OS compatibility a practical constraint on adoption.",
+    "es": "Para bancos, monederos y fintechs de Malasia, el flujo con token SIM retira el canal SMS de la verificación de número, reduce la exposición a la interceptación y el phishing de códigos y traslada el registro, inicio de sesión y aprobación de transacciones a una comprobación en segundo plano. Las aplicaciones que no lo integren seguirán usando SMS OTP, de modo que la migración será app por app. Para Tune Talk y Nokia, validar versiones concretas ante GSMA Open Gateway y CAMARA y sumarse a un intercambio regional de API convierte las capacidades de red en un producto estandarizado frente a integraciones a medida por banco. Para la cadena de suministro de SIM y chips seguros, los tokens TS.43 vinculan más estrechamente la verificación a la SIM y hacen de la compatibilidad de terminales y sistemas operativos una restricción práctica para su adopción."
+  },
+  "confidence": 0.68,
+  "ai": {
+    "model": "hunyuan-hy",
+    "promptVersion": "editor-telecom-2026-12-25"
+  }
+}

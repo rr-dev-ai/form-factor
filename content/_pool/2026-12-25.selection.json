@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-24T20:15:44.629Z",
+  "selected": [
+    {
+      "industry": "identity",
+      "slug": "national-immigration-administration-haixin-liveness-software-award",
+      "score": 0.68,
+      "reason": "region-floor",
+      "region": "apac",
+      "sourceDate": "2026-12-25"
+    },
+    {
+      "industry": "identity",
+      "slug": "wuzhou-entry-exit-self-service-photo-and-issuance-kiosks",
+      "score": 0.64,
+      "reason": "industry-floor",
+      "region": "apac",
+      "sourceDate": "2026-12-25"
+    },
+    {
+      "industry": "identity",
+      "slug": "bazhong-enyang-entry-exit-endorsement-equipment-award",
+      "score": 0.6,
+      "reason": "industry-floor",
+      "region": "apac",
+      "sourceDate": "2026-12-25"
+    },
+    {
+      "industry": "identity",
+      "slug": "tongchuan-medical-insurance-face-payment-terminals-award",
+      "score": 0.48,
+      "reason": "fill",
+      "region": "apac",
+      "sourceDate": "2026-12-25"
+    },
+    {
+      "industry": "identity",
+      "slug": "abidjan-airport-biometric-visa-self-service-kiosks",
+      "score": 0.54,
+      "reason": "manual",
+      "region": "africa",
+      "sourceDate": "2026-12-23"
+    },
+    {
+      "industry": "telecom",
+      "slug": "zain-syria-mobile-license-mtn-subscribers",
+      "score": 0.72,
+      "reason": "manual",
+      "region": "mena",
+      "sourceDate": "2026-12-24"
+    },
+    {
+      "industry": "telecom",
+      "slug": "tune-talk-number-verification-api-open-gateway",
+      "score": 0.68,
+      "reason": "manual",
+      "region": "apac",
+      "sourceDate": "2026-12-22"
+    }
+  ],
+  "alternates": [],
+  "expired": [],
+  "gaps": [
+    {
+      "region": "cis",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "europe",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "north-america",
+      "note": "池内 0 条"
+    },
+    {
+      "region": "latam",
+      "note": "池内 0 条"
+    }
+  ],
+  "unaccounted": [],
+  "conflicts": [
+    {
+      "kind": "undated",
+      "detail": "telecom/zain-syria-mobile-license-mtn-subscribers 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "telecom/tune-talk-number-verification-api-open-gateway 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true
+    },
+    {
+      "kind": "undated",
+      "detail": "identity/abidjan-airport-biometric-visa-self-service-kiosks 的 sources 缺 publishedAt，无法判定时效",
+      "resolved": true
+    }
+  ]
+}
