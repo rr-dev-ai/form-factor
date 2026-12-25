@@ -1,0 +1,42 @@
+{
+  "fetchedAt": "2026-12-26T01:54:46+08:00",
+  "fetchedFor": "2026-12-26",
+  "gap": ["apac", "cis", "mena", "europe", "north-america", "latam", "africa"],
+  "cellGap": [],
+  "industryGap": ["banking", "telecom", "identity"],
+  "items": [
+    {
+      "title": "广州市 2026 年度社会保障卡制作发行项目结果公告：东信和平、德生科技中标，制卡单价 24.94 元",
+      "url": "https://www.ccgp.gov.cn/cggg/dfgg/zbgg/202612/t20261225_27949383.htm",
+      "publishedAt": "2026-12-25T17:26:00+08:00",
+      "industry": "banking",
+      "region": "apac",
+      "actionType": "授标",
+      "gateNote": "采购方、标的、承接方、单价四项可核，属授标硬命中。但 12-04 supplement 已报同一项目编号 CZ2026-1812 的招标公告，本次是结果公告，按同一采购项目不同节点可各收一条；终审须与前一节点区分，结果公告未公布卡量与合同总额，只有单价与 12 个月服务期。",
+      "discoveredBy": "R2: \"2026年12月25日\" OR \"2026年12月24日\" 社保卡 OR 身份证 OR 制卡 OR 个人化 中标 OR 成交 公告",
+      "note": "落在支付链路的卡片签发与个性化环节。广州市人社数据服务中心公布 CZ2026-1812 结果，东信和平与广东德生各中一个制卡包、单价均为 24.94 元，德生另以 1.32 元中标发行服务包，服务期 12 个月；标的为第三代社保卡含全国交通一卡通与优抚功能，双界面芯片为华大 CIU9872B_11（224K）与复旦 FM1280（160K）。原文未披露各包卡量、合同总额，也未说明卡体材料或芯片规格相对上一代的变化。"
+    },
+    {
+      "title": "邮储银行重庆分行 2027—2028 年移动展业 SIM 卡采购（二次）招标公告，730 张、68.34 万元",
+      "url": "https://www.ggzy.gov.cn/information/deal/html/a/0067/0101/20261223/0067af5a1bc1c1f94c59bc618ec2beaf4d11.html",
+      "publishedAt": "2026-12-23T10:20:00+08:00",
+      "industry": "telecom",
+      "region": "apac",
+      "actionType": "授标",
+      "gateNote": "属招标公告节点，采购方、标的类型与规模、时间节点三项可核，按采购与订单口径可收。但仍是二次招标、尚无中标方与卡商，也未写明卡型与供应商，离完整授标差承接方一项；前次招标 12-21 因有效投标人不足 3 家流标，二者为同一项目不同节点。",
+      "discoveredBy": "telco-watchlist: \"SIM card\" tender OR \"purchase order\" OR \"supply agreement\" operator December 2026",
+      "note": "落在电信链路实体 SIM 卡的分发环节。邮储银行重庆分行重启 2026-CG-093 项目招标，为移动展业 PAD 采购约 730 张普通手机 SIM 卡，估算 68.34 万元/2 年，合同期 2 年，招标文件发售 12-23 至 12-29，投标截止 2027-01-14；前次招标 12-21 流标。原文未给卡体规格、卡商名称或运营商来源，也未说明是否涉及 eSIM 或 RSP 机制。"
+    },
+    {
+      "title": "乌克兰 Kyivstar 将 Diia 数字身份接入 Starlink Direct to Cell 卫星直连，受限模式可看证件但禁签名",
+      "url": "https://www.biometricupdate.com/202612/ukraine-tests-satellite-connectivity-for-digital-identity-documents-in-diia",
+      "publishedAt": "2026-12-23T14:45:00-05:00",
+      "industry": "telecom",
+      "region": "europe",
+      "actionType": "联合部署",
+      "gateNote": "运营方 Kyivstar、落地市场乌克兰、卫星技术 Starlink Direct to Cell 与乌数字转型部 Diia 均具名，但属 Light Data 测试模式，未给商用时间、覆盖规模或签约金额，且 NFC 授权与 Diia.Signature 在卫星下不可用，终审可能按试点表态收紧。",
+      "discoveredBy": "R4 归档页直读 biometricupdate.com/202612（基于 R3 采购词轮顺带撞政府一手稿的观察）",
+      "note": "落在电信链路的网络鉴权与身份凭证受理交叉环节。Kyivstar 在乌克兰把 Diia 数字证件接入 Starlink Direct to Cell 的 Light Data 模式，使无地面网络或停电时可通过卫星查看数字证件与接收文本通知；手机切入受限模式，NFC 授权与 Diia.Signature 不可用。乌数字转型部称 Direct to Cell 自 2025-11 试点以来逾 850 万用户、1700 万条短信。原文未给 Diia 卫星模式的启用时间表、可用用户规模与资费，也未解释签名受限的技术原因。"
+    }
+  ]
+}
