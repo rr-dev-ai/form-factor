@@ -1,0 +1,64 @@
+{
+  "fetchedAt": "2026-12-27T01:53:41+08:00",
+  "fetchedFor": "2026-12-27",
+  "gap": ["apac", "cis", "mena", "europe", "north-america", "latam", "africa"],
+  "cellGap": [],
+  "industryGap": ["banking", "telecom", "identity"],
+  "items": [
+    {
+      "title": "乌兹别克斯坦央行第 3294-5 号决议：12 月 25 日起向退休人员发卡须做人脸核验",
+      "url": "https://shaxsiyadvokat.uz/en/news/pensionerga-bank-kartasi-yuz-orqali-tekshiruv",
+      "publishedAt": "2026-12-26T00:00:00+05:00",
+      "industry": "banking",
+      "region": "cis",
+      "actionType": "无",
+      "gateNote": "属央行监管决定新增发卡核验要求，九类动作均不贴；无设备型号、供应商、发卡量或金额，终审可能按「纯合规流程、无具体物」收紧剔除。原文页只给 26.12.2026 日期，publishedAt 以当地零点占位。",
+      "discoveredBy": "\"25 декабря 2026\" OR \"26 декабря 2026\" \"банк\" \"карта\" OR \"эмиссия\" OR \"биометрия\" OR \"паспорт\"",
+      "note": "落在支付链路的签发与受理核验环节：银行向退休人员交付银行卡时，须用手机或银行摄像头做 Face ID 人脸比对，确认领卡人本人，替代单纯证件核对。乌兹别克斯坦央行 12 月 24 日第 3294-5 号决议设定，12 月 25 日生效，不适用其他客群与存量卡。原文未说明采用哪套活体算法、设备商、适用银行名单；人脸无法通过的替代核验方式也只写「银行须另法确认」而未列明。"
+    },
+    {
+      "title": "伊朗与俄罗斯完成 Mir–Shetab 支付系统对接第三阶段，伊朗卡可在俄商户 NFC 支付",
+      "url": "https://en.rian.ru/20261226/iran-russia-complete-final-stage-of-integrating-payment-systems---central-bank-official-1125306862.html",
+      "publishedAt": "2026-12-26T00:00:00+03:00",
+      "industry": "banking",
+      "region": "cis",
+      "actionType": "联合部署",
+      "gateNote": "有具名监管机构与落地市场，且为已完成并上线的第三阶段，但缺正式协议签署日、商户/终端数量与卡量；若终审认定只是两国卡组织清算互联而非载体或受理终端形态变化，可能按范围门或「联合部署缺受理方具名」收紧。原文无精确时分，以当地零点占位。",
+      "discoveredBy": "\"25 декабря 2026\" OR \"26 декабря 2026\" \"банк\" \"карта\" OR \"эмиссия\" OR \"биометрия\" OR \"паспорт\"",
+      "note": "落在支付链路的受理与转接清算环节：伊朗央行副行长帕什姆奇 12 月 26 日称，Mir 与 Shetab 并网第三阶段已完成并上线，伊朗持卡人把 Shetab 卡绑进支持 NFC 的银行 App，即可在俄罗斯商户刷卡消费；此前一周伊朗央行行长称该阶段还将支持在俄 ATM 取现。原文未给出已接入商户数、终端数、交易规模、正式生效日，也未说明汇率结算何时全部切换完成。"
+    },
+    {
+      "title": "攀枝花市邮政分公司 9.7325 万元直接采购 5 台社保便携发卡终端，拟由德生科技独家供货",
+      "url": "https://www.chinapost.com.cn:10443/cn/report/2612/7248-1.html",
+      "publishedAt": "2026-12-24T09:00:00+08:00",
+      "industry": "banking",
+      "region": "apac",
+      "actionType": "授标",
+      "gateNote": "属直接采购采前公示而非最终中标结果，采购方、标的、数量、预算、拟定供应商五项可核，但公示期尚未结束、无卡量与单价；终审可能按「采前公示非授标」收紧。公告落款 12 月 23 日（略早于 72h 窗），公示期 12 月 24 日 9 时起落在窗内，publishedAt 取公示起点。",
+      "discoveredBy": "\"2026年12月26日\" OR \"2026年12月25日\" 中标 OR 成交 社保卡 OR 身份证 OR 制卡 OR 个人化",
+      "note": "落在支付与社保卡链路的签发/个性化设备环节：中国邮政攀枝花市分公司拟直接采购社保便携式发卡终端（协助注销）5 台及色带 10 个，预算 9.7325 万元，唯一拟定供应商广东德生科技，理由是其为当地社保平台唯一可对接的设备商。原文未公布终端型号、制卡速度、服务卡量、公示后是否另有竞争者提出异议。"
+    },
+    {
+      "title": "欧盟 EUDI 钱包 12 月 24 日法定截止日无一款通过认证，四国候选钱包全部为零认证",
+      "url": "https://biometrictoday.com/news/eudi-wallet-deadline-no-certified-wallets",
+      "publishedAt": "2026-12-25T00:00:00+00:00",
+      "industry": "identity",
+      "region": "europe",
+      "actionType": "无",
+      "gateNote": "这是法定认证期限落空，非规范版本发布或认证体系落地，九类动作均不贴；且是「没有发生」的节点，终审很可能按「无新增具体物 / 综述」剔除。因涉及 EUDI 凭证签发与认证机制且四项候选钱包数据可核，补位阶段保留判断余地。原文无精确时分，以 UTC 零点占位。",
+      "discoveredBy": "biometricupdate OR idtechwire \"December 25, 2026\" OR \"December 26, 2026\" passport OR \"identity card\" OR mDL OR EUDI",
+      "note": "落在身份链路的凭证签发与认证环节：依 eIDAS 修订条例 (EU) 2024/1183 第 5a 条，各成员国须在 2026-12-24 前提供至少一款 EUDI 钱包，当日欧委会认证清单仍为空；12 月 24 日更新的候选名单列西班牙、卢森堡、芬兰、克罗地亚四款，分别申报 23/16/2/2 项功能但均无任何一项获认证。原文未说明欧委会是否启动违规程序或首批认证时间表。"
+    },
+    {
+      "title": "银联国际与京东深化海外合作，Joybuy 欧洲六国站点全面开通银联卡线上受理",
+      "url": "https://cn.unionpay.com/upowhtml/cn/templates/newInfo-nosub/7885004da382485e8bde5a0ba000fdd3/20261225162447.html",
+      "publishedAt": "2026-12-25T16:24:47+08:00",
+      "industry": "banking",
+      "region": "europe",
+      "actionType": "跨国落地",
+      "gateNote": "有明确首发市场名单（英德法荷比卢六国）与具名主体，但只是既有银联卡在电商站点新增线上受理入口，未见卡片或受理终端形态变化，也未点名收单机构；若终审按「渠道合作 / 线上商户铺开」判定，可能按动作门或范围门收紧。",
+      "discoveredBy": "\"24 December 2026\" OR \"25 December 2026\" \"card\" \"awarded\" OR \"contract\" OR \"launched\" issuer OR processor OR SIM",
+      "note": "落在支付链路的受理环节：银联国际 12 月 25 日宣布，京东旗下 Joybuy 在英国、德国、法国、荷兰、比利时、卢森堡六国站点全面开通银联卡线上支付，单标银联卡可直接结账。原文同时给出欧洲受理网络已覆盖 40 余个国家和地区、商户受理覆盖率近 80%。原文未披露收单处理方、接入技术改造细节、交易量或新增发卡量。"
+    }
+  ]
+}
