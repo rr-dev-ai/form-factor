@@ -1,0 +1,53 @@
+{
+  "fetchedAt": "2026-12-28T01:54:00+08:00",
+  "fetchedFor": "2026-12-28",
+  "gap": ["apac", "cis", "mena", "europe", "north-america", "latam", "africa"],
+  "cellGap": [],
+  "industryGap": ["banking", "telecom", "identity"],
+  "items": [
+    {
+      "title": "沙特 stc 与 Beyon 签署购股协议，5.75 亿美元收购约旦运营商 Umniah 96% 股权",
+      "url": "https://beyon.com/2026/12/27/beyon-and-stc-group-announce-agreement-for-the-sale-of-umniah",
+      "publishedAt": "2026-12-27T12:00:00+03:00",
+      "industry": "telecom",
+      "region": "mena",
+      "actionType": "收购与并购",
+      "gateNote": "金额、96% 控股权与约旦电信/央行/竞争监管批准待批三项均可核，按并购类属硬命中；原文未给交割时间表与 UWallet 单独估值，若终审认定仅为运营商股权易手、未改变凭证载体或鉴权机制，需按并购条款单独裁定。",
+      "discoveredBy": "telco-watchlist:telco acquisition regulatory approval \"December 26, 2026\" OR \"December 27, 2026\"",
+      "note": "落在电信链路的分发与签发环节：Umniah 是约旦移动运营商，控制权由巴林 Beyon 转至沙特 stc，随附 UWallet 66.67% 与 FiberTech 49% 权益。改变的是网络与钱包业务的控股结构，签约 12-26、披露 12-27，交易额 5.75 亿美元、Umniah 2025 年逾 200 万移动用户；交割须过约旦电信监管、央行及竞争审批。原文未说明交割时点、是否调整 eSIM/RSP 平台与 UWallet 发卡路线，也未给 UWallet 单独作价。"
+    },
+    {
+      "title": "河南三门峡烟草 260 张物联网卡流量服务结果公告，联通三门峡以 11.64 万元成交",
+      "url": "https://cgjy.tobacco.com.cn/seviceResult/108392.jhtml",
+      "publishedAt": "2026-12-25T18:04:01+08:00",
+      "industry": "telecom",
+      "region": "apac",
+      "actionType": "授标",
+      "gateNote": "采购方、承接方、数量规格（260 张，10GB/月 219 张、30GB/月 41 张）、金额与服务期四项可核，按采购与订单属硬命中；但标的是物联网卡流量服务续采，未涉及卡体材料或 RSP 机制变化，终审可能按“外包流量服务”而非 SIM 卡采购收紧。",
+      "discoveredBy": "telco-watchlist:\"SIM card\" procurement OR \"card personalization\" award \"December 25, 2026\" OR \"December 26, 2026\"",
+      "note": "落在电信链路的分发环节：河南省烟草公司三门峡市公司把烟田监控、物流车辆、扫码终端与执法工具箱的上网流量卡统一升级为物联网卡，由中国联通三门峡分公司成交。成交金额 116412 元、260 张卡（219 张 10GB/月与 41 张 30GB/月）加 2 条 50M VPN 专线，服务期 12 个月，公告 12-25 18:04。原文未给卡体封装形式、是否 eSIM 或可换 profile，也未说明后续是否扩展至其他地市。"
+    },
+    {
+      "title": "中国人民银行公布〔2026〕第34号公告，重构多用途预付卡发行与受理规则",
+      "url": "https://www.pbc.gov.cn/tiaofasi/144941/3581332/2026122515150399328/index.html",
+      "publishedAt": "2026-12-25T17:00:00+08:00",
+      "industry": "banking",
+      "region": "apac",
+      "actionType": "无",
+      "gateNote": "属监管规则重构，九类动作均不贴；改动落在预付卡发行与受理机制（自建受理网络、共用终端须独立应用与受理网络隔离、自营平台线上发卡开闸），但无具名机构落地与产品型号，终审可能按“合规细则非形态变化”剔除。",
+      "discoveredBy": "R4:fintechnews OR \"payments cards and mobile\" OR thepaypers \"25 December 2026\" OR \"26 December 2026\" card issuing OR tokenisation",
+      "note": "落在支付链路的发卡与受理环节：央行 12-25 17:00 公布《储值账户运营Ⅱ类（预付卡发行与受理）业务管理办法》，2027-06-01 施行并废止 2012 年第 12 号公告。新规要求机构自建受理网络、不得外包核心技术服务，与其他支付业务共用终端须用独立应用和受理网络并安全隔离；允许公交等场景在自营平台线上发卡，单张限额 200 元。原文未给具体受理终端型号、存量机构改造时间表与过渡名单。"
+    },
+    {
+      "title": "科威特 PACI 第4/2026号决定：特定身份更正者首次免费获发带芯片智能 Civil ID",
+      "url": "https://www.arabtimesonline.com/news/kuwait-to-issue-free-civil-ids-for-article-8-citizenship-withdrawal-cases",
+      "publishedAt": "2026-12-27T00:00:00+03:00",
+      "industry": "identity",
+      "region": "mena",
+      "actionType": "无",
+      "gateNote": "核心是费用豁免与适用人群扩充，未改卡体材料、芯片规格或核验机制，九类动作均不贴；仅因明确芯片智能身份证的卡面字段与芯片存储范围而暂留，终审大概率按“非形态或机制变化”收紧剔除。",
+      "discoveredBy": "R1:\"December 26, 2026\" OR \"December 27, 2026\" card issuing OR acquiring OR passport OR biometric",
+      "note": "落在身份链路的签发环节：科威特民事信息总局（PACI）第4/2026号决定 12-27 刊于官方公报，对依第8条撤销国籍后法律身份获更正者首次免费签发带电子芯片的智能 Civil ID，并明确卡面正反面字段与芯片存储内容。原文未说明芯片型号、卡体材料、签发数量或办理网点，也未提是否涉及受理终端或核验方式更新；文章仅标日期无时刻，以当地零点占位。"
+    }
+  ]
+}

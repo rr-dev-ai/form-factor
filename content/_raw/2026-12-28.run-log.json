@@ -1,0 +1,173 @@
+{
+  "fetchedFor": "2026-12-28",
+  "startedAt": "2026-12-28T01:50:21+08:00",
+  "finishedAt": "2026-12-28T01:53:47+08:00",
+  "gate": {
+    "index": "content/_raw/2026-12-28.index.json",
+    "fetchedFor": "2026-12-28",
+    "itemCount": 22,
+    "passed": true,
+    "checkedAt": "2026-12-28T01:50:30+08:00"
+  },
+  "matrix": {
+    "counted": 0,
+    "dropped": {
+      "published": 0,
+      "outOfWindow": 0,
+      "noDate": 7,
+      "lowConfidence": 15
+    },
+    "gap": ["apac", "cis", "mena", "europe", "north-america", "latam", "africa"],
+    "cellGap": [],
+    "industryGap": ["banking", "telecom", "identity"],
+    "note": "matrix.json 未落盘，三层缺口以 build-matrix.mjs stdout 为准"
+  },
+  "phases": [
+    {
+      "phase": "R0-gnews",
+      "queryCount": 1,
+      "queries": ["node scripts/fetch-gnews.mjs 2026-12-28"],
+      "basedOn": "R0 固定轮，不看缺口",
+      "result": "6 组 RSS 全部 curl (35) schannel TLS 握手失败，parsed 0、kept 0，已写空 items 并跳过，不阻断后续链路。0 条线索。",
+      "at": "2026-12-28T01:50:37+08:00"
+    },
+    {
+      "phase": "R0-telco-watchlist",
+      "queryCount": 5,
+      "queries": [
+        "\"SIM card\" tender OR award OR \"supply agreement\" operator December 2026",
+        "eSIM RSP commercial launch OR SGP.32 operator \"December 2026\"",
+        "\"paper-based SIM\" OR \"recycled SIM\" OR \"eco SIM\" operator replacement 2026",
+        "telco acquisition regulatory approval \"December 26, 2026\" OR \"December 27, 2026\"",
+        "\"SIM card\" procurement OR \"card personalization\" award \"December 25, 2026\" OR \"December 26, 2026\""
+      ],
+      "basedOn": "R0 固定轮电信主题清单（运营商并购与监管批准、实体 SIM 采购/供货/招标预告、eSIM/RSP 商用、替代材料 SIM 规模替换）",
+      "result": "6 组线索中 2 条入选：stc×Beyon/Umniah 96% 5.75 亿美元（12-27，mena/telecom 并购）、三门峡烟草 260 张物联网卡结果公告（12-25 18:04，apac/telecom 授标）。其余 IESCO M2M SIM 评标（12-08）、江苏启东农商行手机卡（12-23）、中国铁塔鄂州（12-16）、聊城水务（12-14）、ECB×Vodafone（12-01）、POND IoT SGP.32（12-16 已投）、G+D MFF4（12-07）、Soracom SGP.32（12-18 已弃）、IDEMIA APOCa（12-01 超窗）、Batelco Eco-SIM（无日期）均超窗或已处理。",
+      "at": "2026-12-28T01:50:37+08:00"
+    },
+    {
+      "phase": "R1",
+      "queryCount": 6,
+      "queries": [
+        "\"26 December 2026\" OR \"27 December 2026\" SIM card OR eSIM OR \"national ID\" OR \"payment card\" launch",
+        "\"December 26, 2026\" OR \"December 27, 2026\" card issuing OR acquiring OR passport OR biometric",
+        "社保卡 制卡 OR 身份证 制证 中标 结果公告 2026年12月26日 OR 2026年12月27日",
+        "\"26 de diciembre de 2026\" OR \"27 de diciembre de 2026\" tarjeta OR cédula OR eSIM OR pasaporte",
+        "\"26 décembre 2026\" OR \"27 décembre 2026\" carte bancaire OR eSIM OR carte d'identité",
+        "\"27 de dezembro de 2026\" OR \"26 de dezembro de 2026\" cartão OR eSIM OR documento de identidade"
+      ],
+      "basedOn": "gaps 七区全列、cellGaps 空，按区域+链路产品词与 26/27 日日期锚定发问",
+      "result": "2 条入选：科威特 PACI 第4/2026号决定（12-27，mena/identity 弱候选）；其余为中国经济网 eSIM 试验一周年评述、宣城/天津/西藏节假日办证与系统维护公告、科特迪瓦与哥伦比亚护照排期、旅游 eSIM 与银行圣诞营业促销，全部不收。",
+      "at": "2026-12-28T01:51:35+08:00"
+    },
+    {
+      "phase": "R2",
+      "queryCount": 5,
+      "archiveReads": 3,
+      "queries": [
+        "\"stc\" \"Umniah\" \"575 million\" Beyon December 2026",
+        "CorServ OR Velera OR Marqeta OR Fiserv OR Enfuce \"credit card\" OR \"debit card\" \"December 25, 2026\" OR \"December 26, 2026\"",
+        "\"PRNewswire\" OR \"BusinessWire\" \"card issuing\" OR \"eSIM\" OR \"national ID\" \"December 24, 2026\" OR \"December 25, 2026\"",
+        "\" passport \" OR \"identity card\" issuance chip \"December 26, 2026\" OR \"December 27, 2026\" government",
+        "\"2026年12月25日\" OR \"2026年12月26日\" OR \"2026年12月27日\" 制卡 OR 发卡 OR 身份证 OR SIM卡 中标"
+      ],
+      "basedOn": "R1 通用日期锚定多落节假日公告，改走具体主体（stc/Beyon、发卡处理商、通稿发布页）与三站归档直读",
+      "result": "stc/Umniah 经 beyon.com、umniah.com 一手公告核实入选。归档直读：idtechwire 最新 12-24（Treasury×ID.me 已在 12-26 弃用）、biometricupdate /202612 最新 12-24 11:08 EST（换算北京时间 12-25 00:08，早于 72h 窗起点约 1.7 小时，全部出窗）、paymentsindustryintelligence 最新 12-23。0 条新增入选。",
+      "at": "2026-12-28T01:51:58+08:00"
+    },
+    {
+      "phase": "R3",
+      "queryCount": 6,
+      "queries": [
+        "\"licitación\" OR \"adjudicación\" tarjetas OR \"cédula de identidad\" OR SIM \"26 de diciembre de 2026\"",
+        "\"edital\" OR \"licitação\" cartão OR \"identidade\" OR eSIM \"26 de dezembro de 2026\" OR \"27 de dezembro de 2026\"",
+        "مناقصة OR ترسية بطاقة OR شريحة OR هوية \"27 ديسمبر 2026\" OR \"26 ديسمبر 2026\"",
+        "site:ccgp.gov.cn 制卡 OR 身份证 OR 社保卡 2026年12月26日 OR 2026年12月27日",
+        "\"appel d'offres\" OR \"Ausschreibung\" OR \"тендер\" carte OR SIM OR passeport \"26 décembre 2026\" OR \"27 décembre 2026\"",
+        "Etimad OR Compranet OR PhilGEPS \"December 26, 2026\" OR \"December 27, 2026\" card OR SIM OR passport"
+      ],
+      "basedOn": "R2 归档页无窗内新增，按当地语言采购术语查官方一手公告；中文采购词沿用 11-24 起连续高产入口",
+      "result": "中文仅重复 12-25 17:26 广州社保卡结果（12-26-banking-01 已发）与三门峡已入选条目；西/葡/阿/法/德英采购术语全回招标聚合站、办证指南与旅游页；PhilGEPS 12-26 金属探测门与燃油卡非三条链路。0 条新增入选。",
+      "at": "2026-12-28T01:52:11+08:00"
+    },
+    {
+      "phase": "R4",
+      "queryCount": 3,
+      "queries": [
+        "biometricupdate OR idtechwire \"Dec 25, 2026\" OR \"Dec 26, 2026\" OR \"Dec 27, 2026\" identity OR passport OR card",
+        "mobileworldlive OR telecomreview OR dplnews OR mobiletime \"25 December 2026\" OR \"26 December 2026\" eSIM OR SIM",
+        "fintechnews OR \"payments cards and mobile\" OR thepaypers \"25 December 2026\" OR \"26 December 2026\" card issuing OR tokenisation"
+      ],
+      "basedOn": "R3 多语采购术语零产出，转查垂媒独家与深度报道，优先日期锚定 25–27 日",
+      "result": "NADRA 12-25 二维码身份证扩类已在 12-23-identity-01 发过，按去重剔除；biometrictoday EUDI 12-25 截止综述与 12-27 已投同线；The Paypers 12-24 起放假至 2027-01-07；中国 eSIM 一周年与支付隔离卡评述不收。0 条新增入选。",
+      "at": "2026-12-28T01:52:25+08:00"
+    },
+    {
+      "phase": "R5",
+      "queryCount": 3,
+      "queries": [
+        "\"SGP.32\" OR \"eIM\" OR \"iSIM\" OR \"eSIM orchestration\" \"December 25, 2026\" OR \"December 26, 2026\" OR \"December 27, 2026\"",
+        "\"mDL issuance\" OR \"verifiable credential\" OR \"age assurance\" OR \"quantum-safe card\" OR \"softPOS\" \"December 26, 2026\" OR \"December 27, 2026\"",
+        "\"eco-SIM\" OR \"paper-based SIM\" OR \"recycled plastic SIM\" OR \"card body\" launch \"December 2026\""
+      ],
+      "basedOn": "R1–R3 传统区域关键词受旅游 eSIM 污染，改用新兴术语切入；eco-SIM 项承接 R0-telco-watchlist 替代材料 SIM 线索",
+      "result": "SGP.32 全为 sgp32.co.uk 说明页与 POND IoT/Soracom 旧稿；mDL/VC 全为 NIST 旧文档与商店应用；eco-SIM 为 IDEMIA APOCa（12-01 超窗）与 Thales EcoSIM（12-01~11 超窗）。0 条入选。",
+      "at": "2026-12-28T01:52:25+08:00"
+    },
+    {
+      "phase": "R6",
+      "queryCount": 3,
+      "queries": [
+        "\"26 декабря 2026\" OR \"27 декабря 2026\" карта OR SIM OR eSIM OR паспорт",
+        "\"26 décembre 2026\" OR \"27 décembre 2026\" bancaire OR \"carte\" OR \"eSIM\" transaction OR déploiement",
+        "\"25 de diciembre de 2026\" OR \"26 de diciembre de 2026\" OR \"27 de diciembre de 2026\" \"tarjeta\" banco OR \"cédula\" OR \"SIM\""
+      ],
+      "basedOn": "前五轮未覆盖 cis/europe/latam 的窗内母语媒体，改用俄语/法语/西语本地日期与业务词重试，不重复 R1 英文 query",
+      "result": "俄语与葡语结果全被旅游 eSIM 站（tea.green、esimsos、triposim、esimstar、esimkart）占满；法语为圣诞跨行转账暂停公告；西语为银行借记卡限额与圣诞折扣。0 条入选。",
+      "at": "2026-12-28T01:52:25+08:00"
+    },
+    {
+      "phase": "deep-dive",
+      "queryCount": 18,
+      "queries": [
+        "中国人民银行 公告 2026 第34号 储值账户运营Ⅱ类 预付卡发行与受理 管理办法 12月25日",
+        "\"December 25, 2026\" OR \"December 26, 2026\" OR \"December 27, 2026\" \"debit card\" OR \"credit card\" issuing bank launch",
+        "\"December 26, 2026\" OR \"December 27, 2026\" \"national ID\" OR \"passport\" OR \"e-gate\" OR \"biometric\" rollout",
+        "\"25 dicembre 2026\" OR \"26 dicembre 2026\" OR \"27 dicembre 2026\" carta OR tessera OR eSIM",
+        "\"25.12.2026\" OR \"26.12.2026\" OR \"27.12.2026\" Ausweis OR eSIM OR Karte OR SIM-Karte",
+        "\"2026年12月25日\" OR \"2026年12月26日\" OR \"2026年12月27日\" 制卡 OR 发卡 OR 身份证 OR SIM卡 中标",
+        "\"金华银行\" \"金融IC卡\" \"个人化服务\" 中标候选人公示 2026-12-25",
+        "\"湖北省数智人社\" \"社会保障卡一卡通系统\" 中标公示 2026-12-25",
+        "\"December 26, 2026\" OR \"December 27, 2026\" Visa OR Mastercard OR \"card issuing\" OR \"contactless\" Africa OR Latin America OR Europe",
+        "site:jhccb.com.cn/art/2026/12/25 \"金融IC卡\" OR \"个人化服务\"",
+        "\"December 25, 2026\" OR \"December 26, 2026\" OR \"December 27, 2026\" \"SIM\" OR \"eSIM\" OR \"eUICC\" contract OR launch OR certified",
+        "\"26/12/2026\" OR \"27/12/2026\" \"carte\" OR \"CNI\" OR \"passeport\" OR \"SIM\" déploiement OR livraison",
+        "汇顶科技 eSIM GSMA eSA SOGIS CC EAL5+ 认证 2026年12月",
+        "\"December 26, 2026\" OR \"December 27, 2026\" \"payment card\" OR \"driver's license\" OR \"mobile ID\" OR \"eSIM\" announcement",
+        "\"25 de diciembre de 2026\" OR \"26 de diciembre de 2026\" OR \"27 de diciembre de 2026\" \"tarjeta\" emisión OR \"cédula\" OR \"DNI\"",
+        "\"25 Aralık 2026\" OR \"26 Aralık 2026\" OR \"27 Aralık 2026\" kart OR kimlik OR eSIM",
+        "\"银联\" \"京东\" Joybuy 欧洲六国 2026年12月25日",
+        "\"NADRA\" \"25 December 2026\" QR identity card"
+      ],
+      "basedOn": "R3 中文条目指向央行新规与金华银行/湖北人社标；R4 支付垂媒指向 12-25 发卡规则；R5/R6 后按 25–27 日具体主体与官方一手反查",
+      "result": "1 条新增入选：人民银行公告〔2026〕第34号（12-25 17:00，apac/banking）。弃用：汇顶 eSA+EAL5+ 双认证官网原发 12-17 超窗（ic-caigou 12-25/28 为代理商转载）；金华银行 IC 卡与个人化公示官网公告栏无对应原文（aiqicha 仅聚合日期 12-25），按打不开原文弃；湖北数智人社中标为社保业务系统软件、非卡体；银联×京东 Joybuy 12-27 supplement 已投；NADRA 12-23-identity-01 已发；Massachusetts 驾照 12-05 已发；NC Wallet 推迟至 2027 春 12-23 已弃；阿尔及利亚提限额、Ledger 发卡行迁移（稳定币卡）与圣诞营业公告均范围门不过。",
+      "at": "2026-12-28T01:53:17+08:00"
+    }
+  ],
+  "queryTotal": 50,
+  "archiveReads": 3,
+  "originalWebFetch": 6,
+  "included": 4,
+  "verifiedButDropped": [
+    "汇顶科技 eSIM 方案获 GSMA eSA 与 COS SOGIS CC EAL5+ 双认证：官网 2026-12-17 发布超窗，ic-caigou 12-25/28 为代理商转载，按事件日弃",
+    "NADRA 12-25 二维码身份证扩类至除 POC 外全部类别：12-23-identity-01 已发同事件线",
+    "广州市 2026 年度社保卡制作发行结果公告（ccgp 12-25 17:26）：12-26-banking-01 已发",
+    "银联×京东 Joybuy 欧洲六国开通银联卡受理（12-25）：12-27 supplement 已投",
+    "金华银行金融IC卡（含金华市社会保障卡）卡片采购及个人化服务项目中标候选人公示：仅 aiqicha 聚合标 12-25，官网公告栏无对应原文，按打不开原文弃",
+    "湖北省数智人社一卡通一体化平台中标：标的为社保业务系统软件与硬件，非卡体或受理终端形态",
+    "BiometricUpdate /202612 最新 12-24 11:08 EST（12-25 00:08 北京时间）：早于 72h 窗起点约 1.7 小时，Treasury×ID.me、EVS AssureFaceMatch 等全出窗",
+    "IDEMIA APOCa 45 吨减塑（12-01）、Thales EcoSIM（12-01~11）、POND IoT SGP.32（12-16 已投）、Soracom SGP.32（12-18 已弃）、G+D MFF4（12-07）：超窗或已处理",
+    "马萨诸塞聚碳酸酯驾照（12-05 已发）、北卡 NC Wallet 推迟至 2027 春（12-23 已弃）、Ledger CL Card 美国发卡行迁至 Connect Financial（稳定币卡范围门不过）、阿尔及利亚银行卡支付限额上调（仅限额调整且无窗内具体发布日）"
+  ],
+  "notes": "圣诞周五至周日 12-25~27 源侧真空，三大归档页（idtechwire/biometricupdate/paymentsindustryintelligence）最新条目均停在 12-24 或 12-23，全部落在 72h 窗起点（12-25 01:50）之前；R0 gnews 因本机 7897 代理 TLS 握手失败返回 0 条。4 条入选全为原文核验，其中 2 条为硬命中（stc/Umniah 并购、三门峡物联网卡授标），2 条（央行 34 号公告、科威特 PACI）动作门不贴但范围门成立，已在 gateNote 写明终审收紧时的出局理由。未补上 cis/europe/north-america/latam/africa 五区及 telecom 以外两行业的多数格子；telecom 只在 mena、apac 各落 1 条。R0 与六轮 query 下限均达标，R3 起 basedOn 已写，各轮结束均有 date -Iseconds 实测（R5/R6 同批共用 01:52:25）。未做任何 git 操作。"
+}
