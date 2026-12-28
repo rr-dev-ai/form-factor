@@ -1,5 +1,1557 @@
 [
   {
+    "date": "2026-12-29",
+    "startedAt": "2026-12-29T02:30:49+08:00",
+    "durationMs": 319337,
+    "fetched": 75,
+    "afterDedup": 297,
+    "passed": 1,
+    "published": 1,
+    "industries": {
+      "banking": {
+        "fetched": 43,
+        "afterDedup": 77,
+        "passed": 0,
+        "published": 0
+      },
+      "telecom": {
+        "fetched": 43,
+        "afterDedup": 93,
+        "passed": 0,
+        "published": 0
+      },
+      "identity": {
+        "fetched": 17,
+        "afterDedup": 127,
+        "passed": 1,
+        "published": 1
+      }
+    },
+    "regions": [
+      "apac"
+    ],
+    "missing": [
+      "cis",
+      "mena",
+      "europe",
+      "north-america",
+      "latam",
+      "africa"
+    ],
+    "candidates": 1,
+    "pooled": 0,
+    "fallback": false,
+    "conflicts": [
+      {
+        "kind": "undated",
+        "detail": "banking/panzhihua-post-portable-social-security-card-issuance-terminals 的 sources 缺 publishedAt，无法判定时效（12-27 池残留；沿用 12-27/12-28 终审判据：中国邮政原文 12-23 发布、公示 12-24 起，现已逾 72h 窗，不调入）",
+        "resolved": true
+      }
+    ],
+    "supplement": {
+      "triggered": true,
+      "items": 1,
+      "sources": [
+        "cis",
+        "mena",
+        "europe",
+        "north-america",
+        "latam",
+        "africa"
+      ]
+    },
+    "rejected": [
+      {
+        "title": "FIDO2 adoption starts with an authentication strategy, not a security key",
+        "reason": "归 identity 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "Suprema brings iBeta Level 2-compliant face biometrics to new access control devices",
+        "reason": "归 identity 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "Malaysia links foreign travelers’ biometrics to unique immigration IDs",
+        "reason": "归 identity 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "Taoglas transforms AI antenna recommendation engine into conversational AI chatbot",
+        "reason": "归 telecom 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "Opinion: 'No signal'? No problem! Satellite phones are killing a favorite suspense movie gimmick",
+        "reason": "归 telecom 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "2026 in Review: SpaceX disrupts like no other",
+        "reason": "归 telecom 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "AT&T says 70% of its traffic now runs on ‘open-capable’ platforms",
+        "reason": "归 telecom 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "FBA changes name to Fiber Infrastructure Association in nod to changing times",
+        "reason": "归 telecom 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "Verizon wins deal to overhaul indoor DAS for Navy credit union",
+        "reason": "归 telecom 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "Standard Chartered Suffers Digital Banking Outage in Asia",
+        "reason": "范围门：数字银行服务中断，未涉及卡体、发卡系统或受理终端形态",
+        "industry": "banking"
+      },
+      {
+        "title": "Wall Street’s $940 Billion AI Question Is One CFOs Should Be Asking, Too",
+        "reason": "范围门：AI 资本开支观点，标的不在凭证链路",
+        "industry": "banking"
+      },
+      {
+        "title": "IKEA Targets Suburbs With as Many as 300 Smaller Stores",
+        "reason": "范围门：零售门店扩张，与凭证载体无关",
+        "industry": "banking"
+      },
+      {
+        "title": "Google Debuts Cryptographic Protections for Gemini AI",
+        "reason": "归 identity 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "OpenAI Focuses on Revenue After Missing Internal Targets",
+        "reason": "范围门：企业营收经营稿，非发卡或收单机制",
+        "industry": "banking"
+      },
+      {
+        "title": "Branch Makes AI Everyone’s Job and One Executive’s Responsibility",
+        "reason": "范围门：人事与 AI 管理，不在范围内",
+        "industry": "banking"
+      },
+      {
+        "title": "Fast Payouts Only Matter If Consumers Can Spend the Money",
+        "reason": "范围门：即时支付到账评论，属 A2A 轨道而非卡组织与清算规则",
+        "industry": "banking"
+      },
+      {
+        "title": "Banks See an Opening as SMBs Outgrow Their Finance Departments",
+        "reason": "范围门：中小企业财务管理观点，无卡栈具体物",
+        "industry": "banking"
+      },
+      {
+        "title": "What a Toaster, a Pink Skirt and a Latte Tell Us About the Future of Commerce",
+        "reason": "范围门：商业趋势评论，无九类动作可核",
+        "industry": "banking"
+      },
+      {
+        "title": "Some of AI’s Newest Jobs Involve America’s Oldest Treasures",
+        "reason": "归 identity 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "AI Agents and Non-Human Identities: How to Regulate Their Autonomy and Cybersecurity",
+        "reason": "归 identity 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "Singapur presenta cargos contra Megaspeed por contrabando de chips Nvidia",
+        "reason": "归 telecom 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "GTD mantendrá inversiones por 100 mdd y prepara más Centros de Datos",
+        "reason": "归 telecom 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "Gobiernos digitales | Hidalgo digitaliza el corazón de sus finanzas públicas: así cambia su Hacienda",
+        "reason": "范围门：州政府财政数字化，非凭证链路",
+        "industry": "banking"
+      },
+      {
+        "title": "Perú | Más de 510 000 líneas móviles cambiaron de operador en noviembre",
+        "reason": "归 telecom 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "Vodafone sufre un ciberataque que compromete los datos de cerca de 25.000 clientes en Reino Unido",
+        "reason": "归 telecom 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "Las ‘telecos’ se convierten en bazares de dispositivos para buscar ingresos extra",
+        "reason": "归 telecom 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "Vodafone prueba antenas que pueden remodelar la cobertura móvil de forma autónoma e instantánea",
+        "reason": "归 telecom 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "Antel Uruguay prepara nuevos planes para acceder al fútbol uruguayo por streaming",
+        "reason": "归 telecom 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "Argentina | Clima de Negocios: el mercado de fusiones y ventas de empresas tuvo un año récord con cifras que no se veían desde 2010",
+        "reason": "范围门：并购市场年度统计，无凭证链标的与可核交易",
+        "industry": "banking"
+      },
+      {
+        "title": "Santiago y WOM firman convenio que incluye internet gratis para mipymes de la comuna y wifi para casetas de seguridad",
+        "reason": "归 telecom 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "Colombia abre a consulta las alternativas para habilitar la conectividad directa entre satélites y celulares",
+        "reason": "归 telecom 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "Counterpoint prevé que Samsung lidere los ingresos por DRAM en 2026",
+        "reason": "归 telecom 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "Osiptel convoca a consulta pública sobre el apagado o la modernización de las redes 2G y 3G en Perú",
+        "reason": "归 telecom 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "La CRT invita a efectuar observaciones sobre una licitación de 483 bloques de espectro en México",
+        "reason": "归 telecom 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "¿Estamos ante el umbral de una nueva revolución tecnológica y productiva?",
+        "reason": "归 telecom 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "Balance 2026: ecosistemas digitales, soberanía y geopolítica en disputa y debate",
+        "reason": "归 telecom 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "SA among world's least prepared for AI apocalypse",
+        "reason": "归 telecom 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "MTN Nigeria secures $540m Mafab spectrum deal",
+        "reason": "归 telecom 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "Что год грядущий нам готовит",
+        "reason": "归 telecom 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "Решение Совета директоров Банка России об уровнях кредитных рейтингов, устанавливаемых в соответствии с Положением Банка России от 17 июня 2025 года № 858-П",
+        "reason": "范围门：俄央行信用评级等级与机构名单决定，不涉及卡体、令牌化或清算规则",
+        "industry": "banking"
+      },
+      {
+        "title": "Положение Банка России от 12.11.2026 № 901-П",
+        "reason": "超窗与范围门：俄央行 12-11 发布的非信贷机构操作可靠性要求及规则修订，早于窗口下界且不在卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "Указание Банка России от 12.11.2026 № 7515-У",
+        "reason": "超窗与范围门：俄央行 12-11 发布的非信贷机构操作可靠性要求及规则修订，早于窗口下界且不在卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "Решение Совета директоров Банка России об уровнях кредитных рейтингов, перечне кредитных рейтинговых агентств и особенностях применения кредитных рейтингов, устанавливаемых в соответствии с Указанием Банка России от 5 декабря 2019 года № 5343-У",
+        "reason": "范围门：俄央行信用评级等级与机构名单决定，不涉及卡体、令牌化或清算规则",
+        "industry": "banking"
+      },
+      {
+        "title": "Решение Совета директоров Банка России о требованиях к открытию банковских счетов доверительного управления типа «С» и счетов депо доверительного управляющего типа «С»",
+        "reason": "范围门：俄央行信托账户、基金资产或保险机构监管决定，不在卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "Решение Совета директоров Банка России о требованиях к деятельности управляющих компаний ЗПИФ-А в части неприменения отдельных ограничений к составу и структуре активов таких фондов",
+        "reason": "范围门：俄央行信托账户、基金资产或保险机构监管决定，不在卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "Решение Совета директоров Банка России об определении перечня информации, которую некредитные финансовые организации вправе не раскрывать, и перечня информации, не подлежащей раскрытию на сайте Банка России",
+        "reason": "范围门：俄央行信托账户、基金资产或保险机构监管决定，不在卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "Указание Банка России от 28.12.2026 № 7536-У",
+        "reason": "范围门：俄央行再贷款利率规定（7536-У），与凭证载体及受理机制无关",
+        "industry": "banking"
+      },
+      {
+        "title": "Решение Совета директоров Банка России об оценке кредитного риска и применении надбавок в рамках финансирования проектов по защите объектов критической инфраструктуры от угроз воздушного нападения",
+        "reason": "范围门：俄央行信贷风险与准备金评估决定，不涉及凭证载体或受理形态",
+        "industry": "banking"
+      },
+      {
+        "title": "Решение Совета директоров Банка России о подходах к учету кредитными организациями поручительств и независимых гарантий региональных гарантийных организаций при формировании резервов на возможные потери",
+        "reason": "范围门：俄央行信贷风险与准备金评估决定，不涉及凭证载体或受理形态",
+        "industry": "banking"
+      },
+      {
+        "title": "Решение Совета директоров Банка России о формировании резервов по отдельным ссудам, предоставленным субъектам малого и среднего предпринимательства",
+        "reason": "范围门：俄央行信贷风险与准备金评估决定，不涉及凭证载体或受理形态",
+        "industry": "banking"
+      },
+      {
+        "title": "Решение Совета директоров Банка России об оценке кредитного риска по кредитам в рамках проектов технологического суверенитета и проектов структурной адаптации экономики Российской Федерации, реализуемых в рамках концессионных соглашений",
+        "reason": "范围门：俄央行信贷风险与准备金评估决定，不涉及凭证载体或受理形态",
+        "industry": "banking"
+      },
+      {
+        "title": "Обзоры событий в сфере противодействия отмыванию доходов, полученных преступным путём, и финансированию терроризма за периоды с 1 по 31 октября и с 1 по 30 ноября 2026 года",
+        "reason": "范围门：反洗钱综述，无卡体或受理机制变化",
+        "industry": "banking"
+      },
+      {
+        "title": "Параметры аукционов РЕПО в рублях",
+        "reason": "范围门：俄央行回购、外汇掉期、存款与国民账户统计，与凭证链路无关",
+        "industry": "banking"
+      },
+      {
+        "title": "Проекты нормативных документов Банка России для публичного обсуждения",
+        "reason": "范围门：俄央行公开征求意见清单，未落到卡栈具体规范",
+        "industry": "banking"
+      },
+      {
+        "title": "Решение Совета директоров Банка России о требованиях к деятельности страховых организаций и обществ взаимного страхования",
+        "reason": "范围门：俄央行信托账户、基金资产或保险机构监管决定，不在卡栈",
+        "industry": "banking"
+      },
+      {
+        "title": "Информационно-статистический сборник «Финансовые счета системы национальных счетов Российской Федерации» № 7 • 2015 – 2025",
+        "reason": "范围门：俄央行回购、外汇掉期、存款与国民账户统计，与凭证链路无关",
+        "industry": "banking"
+      },
+      {
+        "title": "Условия заключения сделок «валютный своп» по продаже иностранной валюты за рубли",
+        "reason": "范围门：俄央行回购、外汇掉期、存款与国民账户统计，与凭证链路无关",
+        "industry": "banking"
+      },
+      {
+        "title": "Депозиты банков в Банке России",
+        "reason": "范围门：俄央行回购、外汇掉期、存款与国民账户统计，与凭证链路无关",
+        "industry": "banking"
+      },
+      {
+        "title": "Oman’s e-invoicing transition demands early action to control compliance costs",
+        "reason": "范围门：阿曼电子发票合规，不涉及卡体或收单终端",
+        "industry": "banking"
+      },
+      {
+        "title": "Amiviz teams up with Supermicro to power AI infrastructure build-outs across the region",
+        "reason": "归 telecom 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "Medical emergencies account for 80% of cases at GAR Hospital",
+        "reason": "归 identity 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "ILGS construction saga: Millions paid, projects stalled, and procurement questions",
+        "reason": "归 identity 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "Treasury Bill interest rates range between 4.83% and 9.98%",
+        "reason": "范围门：国库券利率，与凭证载体无关",
+        "industry": "banking"
+      },
+      {
+        "title": "Sixteen FX brokers cleared to support Ghana’s interbank forex in 2027",
+        "reason": "范围门：外汇做市商准入，非支付卡链路",
+        "industry": "banking"
+      },
+      {
+        "title": "Humserve Africa calls for continental action against drug crisis",
+        "reason": "归 identity 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "24-Hour Economy agreements building $5b catalytic projects for businesses",
+        "reason": "范围门：经济项目表态，无卡栈具体物",
+        "industry": "banking"
+      },
+      {
+        "title": "What the November cyber attacks mean for Ghana’s fintech ecosystem",
+        "reason": "范围门：网络攻击影响评论，不涉及卡体或受理机制",
+        "industry": "banking"
+      },
+      {
+        "title": "SRI technology: A promising solution to climate-resilient rice production in Ghana",
+        "reason": "归 identity 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "Protected on paper, threatened in practice: The plight of environmental journalists in northern Ghana",
+        "reason": "归 identity 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "FDA destroys 300 tonnes of substandard products in Central Region",
+        "reason": "归 identity 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "The Expanding Global Commercial Value of Upper 6 GHz",
+        "reason": "归 telecom 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "India Telecom Revenue to Grow 7.3% Annually Through 2030",
+        "reason": "归 telecom 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "Vietnam Closes 2026 with Advances in Domestic 5G and Global Exports",
+        "reason": "归 telecom 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "Cloud and AI Drive Indonesia’s Enterprise ICT Market Growth",
+        "reason": "归 telecom 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "NCT Offshore Orders Two New Cable-Laying Vessels from VARD",
+        "reason": "归 telecom 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "Sri Lanka eyes Q1 digital ID launch with Infosys ahead of full SLUDI rollout",
+        "reason": "归 identity 行业，本行业不收",
+        "industry": "banking"
+      },
+      {
+        "title": "攀枝花邮政采购 5 台社保便携发卡终端，德生科技拟定供货",
+        "reason": "超窗与跨天过期：事件日 2026-12-23，早于窗口下界 2026-12-26 02:30，12-27 终审亦已判定约 100 小时超窗，不复用",
+        "industry": "banking"
+      },
+      {
+        "title": "FIDO2 adoption starts with an authentication strategy, not a security key",
+        "reason": "范围门：标的属身份链路（生物识别/证件/核验），非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Suprema brings iBeta Level 2-compliant face biometrics to new access control devices",
+        "reason": "范围门：标的属身份链路（生物识别/证件/核验），非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Malaysia links foreign travelers’ biometrics to unique immigration IDs",
+        "reason": "范围门：标的属身份链路（生物识别/证件/核验），非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Taoglas transforms AI antenna recommendation engine into conversational AI chatbot",
+        "reason": "范围门：天线选型对话机器人，与凭证载体无关",
+        "industry": "telecom"
+      },
+      {
+        "title": "Opinion: 'No signal'? No problem! Satellite phones are killing a favorite suspense movie gimmick",
+        "reason": "动作门：卫星电话影评观点稿，无可核具体物",
+        "industry": "telecom"
+      },
+      {
+        "title": "2026 in Review: SpaceX disrupts like no other",
+        "reason": "动作门：年度复盘评论，无新增事件与具体物",
+        "industry": "telecom"
+      },
+      {
+        "title": "AT&T says 70% of its traffic now runs on ‘open-capable’ platforms",
+        "reason": "范围门：开放无线接入网流量占比表态，不涉及 SIM 或 profile 机制",
+        "industry": "telecom"
+      },
+      {
+        "title": "FBA changes name to Fiber Infrastructure Association in nod to changing times",
+        "reason": "范围门：宽带行业协会更名，与凭证链路无关",
+        "industry": "telecom"
+      },
+      {
+        "title": "Verizon wins deal to overhaul indoor DAS for Navy credit union",
+        "reason": "范围门：室内分布系统改造合同，标的非 SIM 载体",
+        "industry": "telecom"
+      },
+      {
+        "title": "Standard Chartered Suffers Digital Banking Outage in Asia",
+        "reason": "范围门：标的属支付或金融链路，非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Wall Street’s $940 Billion AI Question Is One CFOs Should Be Asking, Too",
+        "reason": "范围门：标的属支付或金融链路，非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "IKEA Targets Suburbs With as Many as 300 Smaller Stores",
+        "reason": "范围门：标的属支付或金融链路，非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Google Debuts Cryptographic Protections for Gemini AI",
+        "reason": "范围门：标的属身份链路（生物识别/证件/核验），非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "OpenAI Focuses on Revenue After Missing Internal Targets",
+        "reason": "范围门：标的属支付或金融链路，非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Branch Makes AI Everyone’s Job and One Executive’s Responsibility",
+        "reason": "范围门：标的属支付或金融链路，非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Fast Payouts Only Matter If Consumers Can Spend the Money",
+        "reason": "范围门：标的属支付或金融链路，非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Banks See an Opening as SMBs Outgrow Their Finance Departments",
+        "reason": "范围门：标的属支付或金融链路，非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "What a Toaster, a Pink Skirt and a Latte Tell Us About the Future of Commerce",
+        "reason": "范围门：标的属支付或金融链路，非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Some of AI’s Newest Jobs Involve America’s Oldest Treasures",
+        "reason": "范围门：标的属身份链路（生物识别/证件/核验），非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "AI Agents and Non-Human Identities: How to Regulate Their Autonomy and Cybersecurity",
+        "reason": "范围门：标的属身份链路（生物识别/证件/核验），非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Singapur presenta cargos contra Megaspeed por contrabando de chips Nvidia",
+        "reason": "范围门：英伟达芯片走私刑事指控，非智能卡芯片或凭证载体",
+        "industry": "telecom"
+      },
+      {
+        "title": "GTD mantendrá inversiones por 100 mdd y prepara más Centros de Datos",
+        "reason": "范围门：数据中心投资计划，不落载体/签发/分发/受理",
+        "industry": "telecom"
+      },
+      {
+        "title": "Gobiernos digitales | Hidalgo digitaliza el corazón de sus finanzas públicas: así cambia su Hacienda",
+        "reason": "范围门：标的属支付或金融链路，非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Perú | Más de 510 000 líneas móviles cambiaron de operador en noviembre",
+        "reason": "动作门：月度携号转网统计，无形态或机制变化",
+        "industry": "telecom"
+      },
+      {
+        "title": "Vodafone sufre un ciberataque que compromete los datos de cerca de 25.000 clientes en Reino Unido",
+        "reason": "范围门：数据泄露安全事件，AGENTS 明列不收",
+        "industry": "telecom"
+      },
+      {
+        "title": "Las ‘telecos’ se convierten en bazares de dispositivos para buscar ingresos extra",
+        "reason": "动作门：终端经销商业模式评论，无具体物",
+        "industry": "telecom"
+      },
+      {
+        "title": "Vodafone prueba antenas que pueden remodelar la cobertura móvil de forma autónoma e instantánea",
+        "reason": "范围门：可重构天线覆盖试验，不落 SIM 载体或鉴权链",
+        "industry": "telecom"
+      },
+      {
+        "title": "Antel Uruguay prepara nuevos planes para acceder al fútbol uruguayo por streaming",
+        "reason": "范围门：体育内容流量套餐，属资费促销",
+        "industry": "telecom"
+      },
+      {
+        "title": "Argentina | Clima de Negocios: el mercado de fusiones y ventas de empresas tuvo un año récord con cifras que no se veían desde 2010",
+        "reason": "范围门：标的属支付或金融链路，非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Santiago y WOM firman convenio que incluye internet gratis para mipymes de la comuna y wifi para casetas de seguridad",
+        "reason": "范围门：市政免费上网与 WiFi 合作，非凭证链路",
+        "industry": "telecom"
+      },
+      {
+        "title": "Colombia abre a consulta las alternativas para habilitar la conectividad directa entre satélites y celulares",
+        "reason": "范围门：卫星直连手机的方案咨询，涉频谱与牌照，不落 SIM 载体/RSP/鉴权机制",
+        "industry": "telecom"
+      },
+      {
+        "title": "Counterpoint prevé que Samsung lidere los ingresos por DRAM en 2026",
+        "reason": "范围门：通用 DRAM 存储收入预测，非智能卡芯片与封装",
+        "industry": "telecom"
+      },
+      {
+        "title": "Osiptel convoca a consulta pública sobre el apagado o la modernización de las redes 2G y 3G en Perú",
+        "reason": "范围门：2G/3G 网络关停与现代化咨询，属网络基础设施事项",
+        "industry": "telecom"
+      },
+      {
+        "title": "La CRT invita a efectuar observaciones sobre una licitación de 483 bloques de espectro en México",
+        "reason": "范围门：频谱区块招标咨询，AGENTS 明列频谱拍卖不收",
+        "industry": "telecom"
+      },
+      {
+        "title": "¿Estamos ante el umbral de una nueva revolución tecnológica y productiva?",
+        "reason": "动作门：宏观技术评论，无具体物",
+        "industry": "telecom"
+      },
+      {
+        "title": "Balance 2026: ecosistemas digitales, soberanía y geopolítica en disputa y debate",
+        "reason": "动作门：年度盘点评论，无具体物",
+        "industry": "telecom"
+      },
+      {
+        "title": "SA among world's least prepared for AI apocalypse",
+        "reason": "范围门：AI 应急准备度排名，与凭证载体无关",
+        "industry": "telecom"
+      },
+      {
+        "title": "MTN Nigeria secures $540m Mafab spectrum deal",
+        "reason": "范围门：Mafab 频谱收购，标的物为频谱非 SIM 载体",
+        "industry": "telecom"
+      },
+      {
+        "title": "Что год грядущий нам готовит",
+        "reason": "动作门：俄语年度展望，无具体物",
+        "industry": "telecom"
+      },
+      {
+        "title": "Решение Совета директоров Банка России об уровнях кредитных рейтингов, устанавливаемых в соответствии с Положением Банка России от 17 июня 2025 года № 858-П",
+        "reason": "范围门：标的属支付或金融链路，非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Положение Банка России от 12.11.2026 № 901-П",
+        "reason": "范围门：标的属支付或金融链路，非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Указание Банка России от 12.11.2026 № 7515-У",
+        "reason": "范围门：标的属支付或金融链路，非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Решение Совета директоров Банка России об уровнях кредитных рейтингов, перечне кредитных рейтинговых агентств и особенностях применения кредитных рейтингов, устанавливаемых в соответствии с Указанием Банка России от 5 декабря 2019 года № 5343-У",
+        "reason": "范围门：标的属支付或金融链路，非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Решение Совета директоров Банка России о требованиях к открытию банковских счетов доверительного управления типа «С» и счетов депо доверительного управляющего типа «С»",
+        "reason": "范围门：标的属支付或金融链路，非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Решение Совета директоров Банка России о требованиях к деятельности управляющих компаний ЗПИФ-А в части неприменения отдельных ограничений к составу и структуре активов таких фондов",
+        "reason": "范围门：标的属支付或金融链路，非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Решение Совета директоров Банка России об определении перечня информации, которую некредитные финансовые организации вправе не раскрывать, и перечня информации, не подлежащей раскрытию на сайте Банка России",
+        "reason": "范围门：标的属支付或金融链路，非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Указание Банка России от 28.12.2026 № 7536-У",
+        "reason": "范围门：标的属支付或金融链路，非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Решение Совета директоров Банка России об оценке кредитного риска и применении надбавок в рамках финансирования проектов по защите объектов критической инфраструктуры от угроз воздушного нападения",
+        "reason": "范围门：标的属支付或金融链路，非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Решение Совета директоров Банка России о подходах к учету кредитными организациями поручительств и независимых гарантий региональных гарантийных организаций при формировании резервов на возможные потери",
+        "reason": "范围门：标的属支付或金融链路，非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Решение Совета директоров Банка России о формировании резервов по отдельным ссудам, предоставленным субъектам малого и среднего предпринимательства",
+        "reason": "范围门：标的属支付或金融链路，非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Решение Совета директоров Банка России об оценке кредитного риска по кредитам в рамках проектов технологического суверенитета и проектов структурной адаптации экономики Российской Федерации, реализуемых в рамках концессионных соглашений",
+        "reason": "范围门：标的属支付或金融链路，非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Обзоры событий в сфере противодействия отмыванию доходов, полученных преступным путём, и финансированию терроризма за периоды с 1 по 31 октября и с 1 по 30 ноября 2026 года",
+        "reason": "范围门：标的属支付或金融链路，非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Параметры аукционов РЕПО в рублях",
+        "reason": "范围门：标的属支付或金融链路，非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Проекты нормативных документов Банка России для публичного обсуждения",
+        "reason": "范围门：标的属支付或金融链路，非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Решение Совета директоров Банка России о требованиях к деятельности страховых организаций и обществ взаимного страхования",
+        "reason": "范围门：标的属支付或金融链路，非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Информационно-статистический сборник «Финансовые счета системы национальных счетов Российской Федерации» № 7 • 2015 – 2025",
+        "reason": "范围门：标的属支付或金融链路，非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Условия заключения сделок «валютный своп» по продаже иностранной валюты за рубли",
+        "reason": "范围门：标的属支付或金融链路，非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Депозиты банков в Банке России",
+        "reason": "范围门：标的属支付或金融链路，非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Oman’s e-invoicing transition demands early action to control compliance costs",
+        "reason": "范围门：标的属支付或金融链路，非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Amiviz teams up with Supermicro to power AI infrastructure build-outs across the region",
+        "reason": "范围门：AI 服务器基础设施分销，非凭证链路",
+        "industry": "telecom"
+      },
+      {
+        "title": "Medical emergencies account for 80% of cases at GAR Hospital",
+        "reason": "范围门：标的属身份链路（生物识别/证件/核验），非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "ILGS construction saga: Millions paid, projects stalled, and procurement questions",
+        "reason": "范围门：标的属身份链路（生物识别/证件/核验），非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Treasury Bill interest rates range between 4.83% and 9.98%",
+        "reason": "范围门：标的属支付或金融链路，非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Sixteen FX brokers cleared to support Ghana’s interbank forex in 2027",
+        "reason": "范围门：标的属支付或金融链路，非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Humserve Africa calls for continental action against drug crisis",
+        "reason": "范围门：标的属身份链路（生物识别/证件/核验），非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "24-Hour Economy agreements building $5b catalytic projects for businesses",
+        "reason": "范围门：标的属支付或金融链路，非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "What the November cyber attacks mean for Ghana’s fintech ecosystem",
+        "reason": "范围门：标的属支付或金融链路，非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "SRI technology: A promising solution to climate-resilient rice production in Ghana",
+        "reason": "范围门：标的属身份链路（生物识别/证件/核验），非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Protected on paper, threatened in practice: The plight of environmental journalists in northern Ghana",
+        "reason": "范围门：标的属身份链路（生物识别/证件/核验），非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "FDA destroys 300 tonnes of substandard products in Central Region",
+        "reason": "范围门：标的属身份链路（生物识别/证件/核验），非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "The Expanding Global Commercial Value of Upper 6 GHz",
+        "reason": "范围门：6 GHz 频段商业价值评论",
+        "industry": "telecom"
+      },
+      {
+        "title": "India Telecom Revenue to Grow 7.3% Annually Through 2030",
+        "reason": "动作门：行业营收预测，非形态或机制变化",
+        "industry": "telecom"
+      },
+      {
+        "title": "Vietnam Closes 2026 with Advances in Domestic 5G and Global Exports",
+        "reason": "动作门：年度 5G 成果盘点，无具体事件",
+        "industry": "telecom"
+      },
+      {
+        "title": "Cloud and AI Drive Indonesia’s Enterprise ICT Market Growth",
+        "reason": "范围门：企业云与 AI 市场增长预测",
+        "industry": "telecom"
+      },
+      {
+        "title": "NCT Offshore Orders Two New Cable-Laying Vessels from VARD",
+        "reason": "范围门：海缆敷设船订单，与凭证载体无关",
+        "industry": "telecom"
+      },
+      {
+        "title": "Sri Lanka eyes Q1 digital ID launch with Infosys ahead of full SLUDI rollout",
+        "reason": "范围门：标的属身份链路（斯里兰卡 SLUDI 数字 ID），非 telecom",
+        "industry": "telecom"
+      },
+      {
+        "title": "Zet-Mobile launches eSIM Travel service",
+        "reason": "范围门：运营商 App 内旅行 eSIM 流量套餐，属渠道与资费促销",
+        "industry": "telecom"
+      },
+      {
+        "title": "Vodafone Germany simplifies eSIM transfer between iOS and Android smartphones",
+        "reason": "duplicate-of-2026-12-24-telecom-01：同一免二维码 iPhone↔安卓 eSIM 转移事件的换源稿",
+        "industry": "telecom"
+      },
+      {
+        "title": "Maroc Telecom agrees merger to create Benin’s largest telecoms operator",
+        "reason": "并购门三项仅规模（逾 1100 万订阅、61% 股权）可核，金额未披露、监管未批、无交割日；且 12-22 签约早于 72h 截止点",
+        "industry": "telecom"
+      },
+      {
+        "title": "Canada Cellphone Fee Ban Takes Effect: Mandatory $40 Setup And SIM Charges Eliminated",
+        "reason": "旧规则合规截止日陷阱：CRTC 2026-307 禁收开户与 SIM 开通费属资费与消费者保护，不落载体或鉴权机制",
+        "industry": "telecom"
+      },
+      {
+        "title": "拉脱维亚预付卡实名延期",
+        "reason": "时效门：页面 12-21 发布，修法 10-29 通过、11-18 生效，均早于 72h 截止点，且为执行时间表解读",
+        "industry": "telecom"
+      },
+      {
+        "title": "Neaion Ring — Press",
+        "reason": "动作门：在研概念戒指，仅开发板原型，无量产、上市日与运营商 profile 参数，产品化节点不成立",
+        "industry": "telecom"
+      },
+      {
+        "title": "Purchasing a 4G SIM card — VNPT-VINAPHONE",
+        "reason": "时效门：标的确为 4G SIM 卡，但招标公告 12-10 发布，远早于 72h 截止点（12-29 仅为截标日）",
+        "industry": "telecom"
+      },
+      {
+        "title": "Punjab Health Systems Corporation SIM Card Services Provision",
+        "reason": "范围门与动作门：主标的为 SIM 卡通信服务，无卡型、卡量与金额，招标 12-12 发布超窗",
+        "industry": "telecom"
+      },
+      {
+        "title": "融水苗族自治县公安局移动警务通信服务项目中标公告",
+        "reason": "范围门：主标的为移动警务终端及专用流量服务，SIM 为服务配套交付，非实体 SIM 集采本体",
+        "industry": "telecom"
+      },
+      {
+        "title": "柳州市人民医院固定电话、移动电话及光纤通信服务项目单一来源采购公示",
+        "reason": "范围门：主标的为通信服务续约，18 张流量卡为配套交付，非实体 SIM 集采本体",
+        "industry": "telecom"
+      },
+      {
+        "title": "苏州市吴越智博大数据科技有限公司智能卡数字运营(2026-2027)服务项目成交公告",
+        "reason": "范围门：标的为智能卡数字运营服务，非 SIM 载体采购或 RSP 机制",
+        "industry": "telecom"
+      },
+      {
+        "title": "What Is an IoT eSIM and When Does It Pay Off?",
+        "reason": "动作门：SGP.32 架构科普与厂商盘点，无新版本发布、客户或订单",
+        "industry": "telecom"
+      },
+      {
+        "title": "VNPT launches dayup digital mobile brand in Vietnam with KDDI",
+        "reason": "范围门：App 管理的数字移动品牌与资费服务，未改变 SIM 载体或 RSP 机制",
+        "industry": "telecom"
+      },
+      {
+        "title": "Simpel founder launches new MVNO Makkelijk in Netherlands",
+        "reason": "范围门与时效门：MVNO 借 Firsty eSIM 平台开展渠道与资费业务，12-24 发布超窗",
+        "industry": "telecom"
+      },
+      {
+        "title": "M-payments app Nickel adds data roaming eSim offer with Gigs",
+        "reason": "范围门与时效门：支付 App 内嵌旅行 eSIM 属渠道合作与资费促销，12-22 发布超窗",
+        "industry": "telecom"
+      },
+      {
+        "title": "Kuwaiti regulator caps SIM cards at 10 for citizens, 3 for expats and 2 for visitors",
+        "reason": "时效门：CITRA 框架 12-17 签署、12-20 公布，早于 72h 截止点",
+        "industry": "telecom"
+      },
+      {
+        "title": "Radovanović Stojanović & Partners advised on the sale of Next Fiber to Telekom Srbija",
+        "reason": "范围门与时效门：标的为光纤宽带与固网运营商且 9-01 已交割，不落凭证链路且超窗",
+        "industry": "telecom"
+      },
+      {
+        "title": "Sri Lanka eyes Q1 digital ID launch with Infosys ahead of full SLUDI rollout",
+        "reason": "duplicate-of-2026-12-10-identity-01：与 12-09 已发布的 Infosys SLUDI 主系统集成商合同属同一事件线，本次仅访谈披露 2027 年 Q1 最小可用版排期，无新授标或载体形态变化；gateNote 亦自述可能被终审刷掉",
+        "industry": "identity"
+      },
+      {
+        "title": "Malaysia links foreign travelers’ biometrics to unique immigration IDs",
+        "reason": "范围门+动作门：FDID 是 MyNIISe 移民应用登录识别码，公告明确不替代护照与签证，未改变证件载体、签发设备或核验终端形态，也不落九类动作",
+        "industry": "identity"
+      },
+      {
+        "title": "Suprema brings iBeta Level 2-compliant face biometrics to new access control devices",
+        "reason": "范围门+动作门：标的为物理门禁终端非护照/身份证/mDL；iBeta Level 2 认证已于 8 月取得，本次仅预告 2027 年 1 月三款门禁设备上市",
+        "industry": "identity"
+      },
+      {
+        "title": "US Treasury awards ID.me identity verification order worth up to $54.5M",
+        "reason": "范围门+时效门：标的为财政部账户身份核验与登录认证，非三类凭证的载体/签发/受理；订单 12-21 签署生效，事件超 72 小时",
+        "industry": "identity"
+      },
+      {
+        "title": "Treasury Commits $14.5 Million to ID.me in New Identity Services Order",
+        "reason": "范围门+时效门：与 12-21 生效的财政部 ID.me 账户核验订单为同一事件，且超 72 小时",
+        "industry": "identity"
+      },
+      {
+        "title": "$18.53B in identity deals: Who is buying, who is funding and why",
+        "reason": "动作门：2026 年前三季度并购与融资统计报告，无窗口内新交易或具体标的",
+        "industry": "identity"
+      },
+      {
+        "title": "Identity Capital Report 2026: Where the Identity Money Went",
+        "reason": "动作门：年度资金流向研究报告，非九类动作",
+        "industry": "identity"
+      },
+      {
+        "title": "Roblox’s $75M Texas settlement would mandate age checks for chat and adult content",
+        "reason": "范围门：社交平台聊天与成人内容年龄核验，标的是账号非护照/身份证/mDL",
+        "industry": "identity"
+      },
+      {
+        "title": "ICE permits facial recognition on children but authority to compel scans remains unclear",
+        "reason": "范围门：执法机构 facial recognition 使用权限，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Exposed dating site ID selfies highlight risks of retaining verification data",
+        "reason": "范围门：数据泄露事件，AGENTS.md 明确不收",
+        "industry": "identity"
+      },
+      {
+        "title": "FIDO2 adoption starts with an authentication strategy, not a security key",
+        "reason": "动作门：观点文章，无具体事件、产品版本或授标",
+        "industry": "identity"
+      },
+      {
+        "title": "出入境证件“全程网办”政策实施范围进一步扩大",
+        "reason": "动作门：12-28 公告仅扩大线上申办渠道与试点城市（50 增至 102 个）并增加过期重办与签注联办，未改变证件载体、签发设备或核验机制，属受理渠道变化",
+        "industry": "identity"
+      },
+      {
+        "title": "新增52个城市(地区) 我国公民出入境证件“全程网办”政策实施范围扩大",
+        "reason": "动作门：与 12-28 国家移民管理局全程网办扩围公告同一事件，仅扩大线上申办渠道与城市范围",
+        "industry": "identity"
+      },
+      {
+        "title": "国家移民管理局:扩大公民出入境证件“全程网办”政策实施范围",
+        "reason": "动作门：全程网办扩围公告换源转载，仅渠道与城市范围变化",
+        "industry": "identity"
+      },
+      {
+        "title": "Egypt drops paper passport card for Egyptians at 13 international airports",
+        "reason": "范围门+动作门：取消的是纸质出入境登记卡而非护照载体，未改变证件本身或核验终端形态；开罗机场 4 月已先行试点",
+        "industry": "identity"
+      },
+      {
+        "title": "Thailand Expands Automated Border Control Gates at Three Airports for 33 Countries",
+        "reason": "时效门+动作门：源文无发布日期，溯源为 TAT 12-21 旅行提示及移民局 8-24 第 196/2026 号令（9-18 起生效），事件超 72 小时且属既有自动通道资格扩围",
+        "industry": "identity"
+      },
+      {
+        "title": "Thailand’s Automated Border Control available at three international airports for eligible travellers from 33 countries and territories",
+        "reason": "时效门：TAT 12-21 旅行提示，且底层为 8-24 第 196/2026 号令、9-18 生效的既有事件，超 72 小时",
+        "industry": "identity"
+      },
+      {
+        "title": "BI continues to test e-gates in MCIA, CRK",
+        "reason": "时效门+动作门：测试事件锚点 12-24，超 72 小时；属既有 NAIA 78 台闸机项目在宿务与克拉克的运行测试阶段，无新授标",
+        "industry": "identity"
+      },
+      {
+        "title": "中华人民共和国贵港出入境边防检查站2027年社会化保障服务项目成交结果公告",
+        "reason": "范围门：59.19 万元成交标的为物业服务，不涉及证件载体、制发或核验设备",
+        "industry": "identity"
+      },
+      {
+        "title": "西盟县2026年边境地区转移支付资金大黑山通道通关服务能力提升项目成交公告",
+        "reason": "范围门：261.66 万元成交为新建办证室、营区门与栈道门等土建工程，非证件制发或核验设备",
+        "industry": "identity"
+      },
+      {
+        "title": "宜昌市公安局AI数智化反欺诈平台运维项目竞争性磋商成交结果公告",
+        "reason": "范围门：139.9956 万元成交为反欺诈平台运维服务，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "昭觉县公安局交通管理大队车管所设备采购(二次)中标(成交)结果公告",
+        "reason": "范围门：40.56 万元成交主要为驾驶人理论考试一体化考台与考试管理系统，其中 1 台身份证阅读器仅 1224 元属配套件，标的不在三类凭证载体/签发/核验终端",
+        "industry": "identity"
+      },
+      {
+        "title": "盛视科技:关于乌鲁木齐机场改扩建工程口岸配套设备设施项目中标候选人公示的提示性公告",
+        "reason": "时效门：公告日期 2024-11-12，远超 72 小时窗口",
+        "industry": "identity"
+      },
+      {
+        "title": "国家移民管理局2026年第10号公告与出入境管理局2026年第11号公告",
+        "reason": "动作门：第10号公告仅扩大全程网办线上申办渠道至 102 城市与过期重办、签注联办；第11号公告将往来港澳人才签注扩至全国，属受理资格与渠道政策变化，均未改变证件载体、签发设备或核验机制",
+        "industry": "identity"
+      },
+      {
+        "title": "中华人民共和国西藏出入境边防检查总站日喀则边境管理支队2026-2027年社会审计合作机构选取项目成交结果公告",
+        "reason": "范围门：成交标的为预算与结算审计服务，非证件载体、制发或核验设备",
+        "industry": "identity"
+      },
+      {
+        "title": "中华人民共和国天河出入境边防检查站2027年物业管理服务项目中标公告",
+        "reason": "范围门：166.5 万元中标标的为物业服务，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "泰安海关西业务技术综合楼安全及实验室改造项目(政府采购工程)中标结果公告",
+        "reason": "范围门：1320.77 万元为综合楼与实验室土建改造工程，非证件制发或核验设备",
+        "industry": "identity"
+      },
+      {
+        "title": "西安市公安局长安分局2026年第二批政法转移支付装备采购中标(成交)结果公告",
+        "reason": "范围门：11.279 万元采购为政法转移支付通用警用装备，公告未列证件制发或核验终端",
+        "industry": "identity"
+      },
+      {
+        "title": "石家庄市公安局2026年度智能前端采购项目公开招标中标公告",
+        "reason": "范围门：290.51 万元中标标的为海康威视 400 万全结构化网络摄像机，属通用视频监控，非证件核验终端",
+        "industry": "identity"
+      },
+      {
+        "title": "北京市公安局某单位业务技术装备购置项目(信息化办公设备)招标公告",
+        "reason": "范围门：353.39 万元招标标的为信息化办公设备，未涉及证件载体、签发或核验设备",
+        "industry": "identity"
+      },
+      {
+        "title": "柘城县公安局2026年度政法基础设施建设项目第一标段中标候选人更正公示",
+        "reason": "范围门：280.15 万元控制价为房建市政基础设施工程，且仅更正编辑错误，非证件链路",
+        "industry": "identity"
+      },
+      {
+        "title": "A fake betting app can put your German ID in a thief’s d-you wallet",
+        "reason": "范围门+动作门：12-27 CCC 会议上的中继攻击演示与漏洞讨论，未改变证件载体或签发/核验机制；涉及的 BSI 有条件放行已于 11-21-identity-02 发布（duplicate-of-2026-11-21-identity-02）",
+        "industry": "identity"
+      },
+      {
+        "title": "Ecuador Civil Registry halts ID and passport issuance after cyberattack",
+        "reason": "范围门：12-26 网络攻击导致签发暂停与证件有效期临时延长，属安全事件与行政应急措施，AGENTS.md 明确不收",
+        "industry": "identity"
+      },
+      {
+        "title": "FG Sets January 1 For Mandatory NIN Verification On Domestic Flights",
+        "reason": "duplicate-of-2026-11-17-identity-01：尼日利亚 vPASS 与 12-31 航空接入期限源自 11-16 部长指令，本篇为到期前提醒，无新授标或形态变化",
+        "industry": "identity"
+      },
+      {
+        "title": "Pensioners in Uzbekistan will be issued bank cards via Face ID",
+        "reason": "范围门：乌兹别克斯坦央行修订的是退休金银行卡发卡身份核验规则，属银行业发卡环节，非护照/身份证/mDL 三类凭证",
+        "industry": "identity"
+      },
+      {
+        "title": "Datasonic denies links to Bukit Jalil factory raided by authorities",
+        "reason": "动作门：12-28 公司澄清与 12-21 执法突袭无关，执法事件与声明本身均非九类动作，文中两份六年供货合同自 2026-06-01 起执行、非新授标",
+        "industry": "identity"
+      },
+      {
+        "title": "Datasonic denies Bukit Jalil factory raided on Dec 21 its own",
+        "reason": "动作门：同一澄清声明换源报道，执法突袭与公司否认均非九类动作",
+        "industry": "identity"
+      },
+      {
+        "title": "India Issues Nearly 2.4 Crore E-Passports: What NRIs Should Know About Renewal and the New Chip",
+        "reason": "动作门+时效门：12-24 参议院书面答复披露累计签发 2387 万本电子护照，属纯服务量盘点且超 72 小时",
+        "industry": "identity"
+      },
+      {
+        "title": "The EUDI Wallet in 27 EU countries",
+        "reason": "动作门：截至 12-28 的 27 国 EUDI 钱包状态索引页，为既有盘点更新，无新规范发布或认证落地",
+        "industry": "identity"
+      },
+      {
+        "title": "Forafric Global Completes Acquisition of AL NASR",
+        "reason": "范围门：12-28 交割的标的为摩洛哥国防工业平台，与护照/身份证/mDL 载体链路无关",
+        "industry": "identity"
+      },
+      {
+        "title": "Saudi Arabia launches new e-passport",
+        "reason": "时效门：页面无发布日期，内容为沙特既有电子护照换发稿，无法核定事件落在 72 小时窗口内",
+        "industry": "identity"
+      },
+      {
+        "title": "ISO/IEC DTR 27024",
+        "reason": "范围门：信息安全标准草案 FDIS 投票启动，非 ICAO Doc 9303 / CEN/TS 18099 一类凭证规范",
+        "industry": "identity"
+      },
+      {
+        "title": "Fully Homomorphic Encryption Gets Its First ISO/IEC International Standard",
+        "reason": "范围门：ISO/IEC 28033-4:2026 为全同态加密标准，与凭证载体、签发或核验无关",
+        "industry": "identity"
+      },
+      {
+        "title": "40C3: Unsichere eID-Wallets, Router-Bugs und DSGVO-Aushöhlung",
+        "reason": "动作门：12-28 会议综述，讨论尚无认证 EUDI 钱包与漏洞，无规范发布或新认证",
+        "industry": "identity"
+      },
+      {
+        "title": "MoIAT Introduces Mandatory Use Of UAE Pass To Streamline Services",
+        "reason": "动作门：依赖方登录接入与旧闻，无日期、无凭证载体或核验机制变化",
+        "industry": "identity"
+      },
+      {
+        "title": "EU Agrees on Digital Travel Rules for Schengen Borders",
+        "reason": "时效门：底层为 12-03 欧盟政治协议且数字旅行应用尚未上线，超 72 小时",
+        "industry": "identity"
+      },
+      {
+        "title": "Covestro presents new possibilities for passport booklets at TRUSTECH 2026",
+        "reason": "时效门+动作门：12-01 至 12-03 TRUSTECH 展会材料概念展示，超 72 小时且无具名签发机构商用落地",
+        "industry": "identity"
+      },
+      {
+        "title": "London’s main airport simplifies passport control: who will benefit?",
+        "reason": "duplicate-of-2026-12-07-identity-01：希思罗四航站楼非接触 eGate 与 12 座英国机场扩围的旧闻换源",
+        "industry": "identity"
+      },
+      {
+        "title": "Thailand Confirms Automated Immigration E-Gate Access at Three Major Airports",
+        "reason": "时效门+动作门：与同站另一篇同为 TAT 12-21 旅行提示的换源，底层为 8-24 第 196/2026 号令、9-18 生效的既有资格扩围",
+        "industry": "identity"
+      },
+      {
+        "title": "Malaysia's Immigration System Failure Disrupts Christmas Travel Across 114 Border Checkpoints",
+        "reason": "范围门+动作门：12-26 移民系统故障导致 114 个口岸回退人工查验，属系统宕机事故而非形态或机制变化",
+        "industry": "identity"
+      },
+      {
+        "title": "Kuwait to Issue Free Civil IDs for Article 8 Citizenship Withdrawal Cases",
+        "reason": "动作门：PACI 第 4/2026 号决定仅对特定身份群体免收首次芯片身份证换发费并调整卡面字段，非九类动作",
+        "industry": "identity"
+      },
+      {
+        "title": "Kuwait approves new civil ID for women affected by Article 8",
+        "reason": "动作门：与 PACI 第 4/2026 号决定同一事件，仅费用豁免与受理资格调整",
+        "industry": "identity"
+      },
+      {
+        "title": "Kuwait Waives First Civil ID Replacement Fee After Article 8 Citizenship Withdrawal",
+        "reason": "动作门：第 4/2026 号决定换源报道，仅免首次换发费与字段列示，无载体材料或签发设备变化",
+        "industry": "identity"
+      },
+      {
+        "title": "Children may be issued identity cards from birth, instruction enters into force on December 30",
+        "reason": "时效门+动作门：科索沃内政部第 18/2026 号行政指令 12-23 刊登公报已超 72 小时，且仅放宽申领年龄与加急流程，未改变证件载体或签发/核验机制",
+        "industry": "identity"
+      },
+      {
+        "title": "不动产统一平台建设试点工作窗口配套硬件采购项目二标包柜面服务终端中标成交公告",
+        "reason": "范围门：35 万元成交 28 台 MKIOS MK-5060D 柜面服务终端用于不动产登记窗口，非护照/身份证/mDL 核验终端",
+        "industry": "identity"
+      },
+      {
+        "title": "Taoglas transforms AI antenna recommendation engine into conversational AI chatbot",
+        "reason": "范围门+动作门：天线推荐聊天机器人，与三类凭证链路无关",
+        "industry": "identity"
+      },
+      {
+        "title": "Opinion: 'No signal'? No problem! Satellite phones are killing a favorite suspense movie gimmick",
+        "reason": "范围门：卫星电话观点、年度回顾、开放无线接入平台或室内 DAS 合同，不落三类凭证环节",
+        "industry": "identity"
+      },
+      {
+        "title": "2026 in Review: SpaceX disrupts like no other",
+        "reason": "范围门：卫星电话观点、年度回顾、开放无线接入平台或室内 DAS 合同，不落三类凭证环节",
+        "industry": "identity"
+      },
+      {
+        "title": "AT&T says 70% of its traffic now runs on ‘open-capable’ platforms",
+        "reason": "范围门：卫星电话观点、年度回顾、开放无线接入平台或室内 DAS 合同，不落三类凭证环节",
+        "industry": "identity"
+      },
+      {
+        "title": "FBA changes name to Fiber Infrastructure Association in nod to changing times",
+        "reason": "范围门：卫星电话观点、年度回顾、开放无线接入平台或室内 DAS 合同，不落三类凭证环节",
+        "industry": "identity"
+      },
+      {
+        "title": "Verizon wins deal to overhaul indoor DAS for Navy credit union",
+        "reason": "范围门：卫星电话观点、年度回顾、开放无线接入平台或室内 DAS 合同，不落三类凭证环节",
+        "industry": "identity"
+      },
+      {
+        "title": "Standard Chartered Suffers Digital Banking Outage in Asia",
+        "reason": "范围门：银行运维、AI 投资、零售与支付运营稿，非护照/身份证/mDL 载体、签发或核验",
+        "industry": "identity"
+      },
+      {
+        "title": "Wall Street’s $940 Billion AI Question Is One CFOs Should Be Asking, Too",
+        "reason": "范围门：银行运维、AI 投资、零售与支付运营稿，非护照/身份证/mDL 载体、签发或核验",
+        "industry": "identity"
+      },
+      {
+        "title": "IKEA Targets Suburbs With as Many as 300 Smaller Stores",
+        "reason": "范围门：银行运维、AI 投资、零售与支付运营稿，非护照/身份证/mDL 载体、签发或核验",
+        "industry": "identity"
+      },
+      {
+        "title": "Google Debuts Cryptographic Protections for Gemini AI",
+        "reason": "范围门：银行运维、AI 投资、零售与支付运营稿，非护照/身份证/mDL 载体、签发或核验",
+        "industry": "identity"
+      },
+      {
+        "title": "OpenAI Focuses on Revenue After Missing Internal Targets",
+        "reason": "范围门：银行运维、AI 投资、零售与支付运营稿，非护照/身份证/mDL 载体、签发或核验",
+        "industry": "identity"
+      },
+      {
+        "title": "Branch Makes AI Everyone’s Job and One Executive’s Responsibility",
+        "reason": "范围门：银行运维、AI 投资、零售与支付运营稿，非护照/身份证/mDL 载体、签发或核验",
+        "industry": "identity"
+      },
+      {
+        "title": "Fast Payouts Only Matter If Consumers Can Spend the Money",
+        "reason": "范围门：银行运维、AI 投资、零售与支付运营稿，非护照/身份证/mDL 载体、签发或核验",
+        "industry": "identity"
+      },
+      {
+        "title": "Banks See an Opening as SMBs Outgrow Their Finance Departments",
+        "reason": "范围门：银行运维、AI 投资、零售与支付运营稿，非护照/身份证/mDL 载体、签发或核验",
+        "industry": "identity"
+      },
+      {
+        "title": "What a Toaster, a Pink Skirt and a Latte Tell Us About the Future of Commerce",
+        "reason": "范围门：银行运维、AI 投资、零售与支付运营稿，非护照/身份证/mDL 载体、签发或核验",
+        "industry": "identity"
+      },
+      {
+        "title": "Some of AI’s Newest Jobs Involve America’s Oldest Treasures",
+        "reason": "范围门：银行运维、AI 投资、零售与支付运营稿，非护照/身份证/mDL 载体、签发或核验",
+        "industry": "identity"
+      },
+      {
+        "title": "AI Agents and Non-Human Identities: How to Regulate Their Autonomy and Cybersecurity",
+        "reason": "范围门：AI 智能体与非人类身份治理观点，非自然人三类凭证",
+        "industry": "identity"
+      },
+      {
+        "title": "Singapur presenta cargos contra Megaspeed por contrabando de chips Nvidia",
+        "reason": "范围门：网络攻击或芯片走私事件，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "GTD mantendrá inversiones por 100 mdd y prepara más Centros de Datos",
+        "reason": "范围门：电信监管、频谱、资费、数据中心或市政合作，非三类凭证载体、签发或核验",
+        "industry": "identity"
+      },
+      {
+        "title": "Gobiernos digitales | Hidalgo digitaliza el corazón de sus finanzas públicas: así cambia su Hacienda",
+        "reason": "范围门：电信监管、频谱、资费、数据中心或市政合作，非三类凭证载体、签发或核验",
+        "industry": "identity"
+      },
+      {
+        "title": "Perú | Más de 510 000 líneas móviles cambiaron de operador en noviembre",
+        "reason": "范围门：电信监管、频谱、资费、数据中心或市政合作，非三类凭证载体、签发或核验",
+        "industry": "identity"
+      },
+      {
+        "title": "Vodafone sufre un ciberataque que compromete los datos de cerca de 25.000 clientes en Reino Unido",
+        "reason": "范围门：网络攻击或芯片走私事件，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Las ‘telecos’ se convierten en bazares de dispositivos para buscar ingresos extra",
+        "reason": "范围门：电信监管、频谱、资费、数据中心或市政合作，非三类凭证载体、签发或核验",
+        "industry": "identity"
+      },
+      {
+        "title": "Vodafone prueba antenas que pueden remodelar la cobertura móvil de forma autónoma e instantánea",
+        "reason": "范围门：电信监管、频谱、资费、数据中心或市政合作，非三类凭证载体、签发或核验",
+        "industry": "identity"
+      },
+      {
+        "title": "Antel Uruguay prepara nuevos planes para acceder al fútbol uruguayo por streaming",
+        "reason": "范围门：电信监管、频谱、资费、数据中心或市政合作，非三类凭证载体、签发或核验",
+        "industry": "identity"
+      },
+      {
+        "title": "Argentina | Clima de Negocios: el mercado de fusiones y ventas de empresas tuvo un año récord con cifras que no se veían desde 2010",
+        "reason": "范围门+动作门：并购市场年度统计，无证件链路具体标的",
+        "industry": "identity"
+      },
+      {
+        "title": "Santiago y WOM firman convenio que incluye internet gratis para mipymes de la comuna y wifi para casetas de seguridad",
+        "reason": "范围门：电信监管、频谱、资费、数据中心或市政合作，非三类凭证载体、签发或核验",
+        "industry": "identity"
+      },
+      {
+        "title": "Colombia abre a consulta las alternativas para habilitar la conectividad directa entre satélites y celulares",
+        "reason": "范围门：频谱咨询、2G/3G 退网、DRAM 预测或行业综述，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Counterpoint prevé que Samsung lidere los ingresos por DRAM en 2026",
+        "reason": "范围门：频谱咨询、2G/3G 退网、DRAM 预测或行业综述，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Osiptel convoca a consulta pública sobre el apagado o la modernización de las redes 2G y 3G en Perú",
+        "reason": "范围门：频谱咨询、2G/3G 退网、DRAM 预测或行业综述，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "La CRT invita a efectuar observaciones sobre una licitación de 483 bloques de espectro en México",
+        "reason": "范围门：频谱咨询、2G/3G 退网、DRAM 预测或行业综述，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "¿Estamos ante el umbral de una nueva revolución tecnológica y productiva?",
+        "reason": "范围门：频谱咨询、2G/3G 退网、DRAM 预测或行业综述，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Balance 2026: ecosistemas digitales, soberanía y geopolítica en disputa y debate",
+        "reason": "范围门：频谱咨询、2G/3G 退网、DRAM 预测或行业综述，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "SA among world's least prepared for AI apocalypse",
+        "reason": "范围门：AI 准备度调查或频谱交易，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "MTN Nigeria secures $540m Mafab spectrum deal",
+        "reason": "范围门：AI 准备度调查或频谱交易，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Что год грядущий нам готовит",
+        "reason": "范围门：年度展望评论，非三类凭证具体事件",
+        "industry": "identity"
+      },
+      {
+        "title": "Решение Совета директоров Банка России об уровнях кредитных рейтингов, устанавливаемых в соответствии с Положением Банка России от 17 июня 2025 года № 858-П",
+        "reason": "范围门：俄罗斯央行信用评级、监管文件、回购与统计公报，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Положение Банка России от 12.11.2026 № 901-П",
+        "reason": "范围门：俄罗斯央行信用评级、监管文件、回购与统计公报，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Указание Банка России от 12.11.2026 № 7515-У",
+        "reason": "范围门：俄罗斯央行信用评级、监管文件、回购与统计公报，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Решение Совета директоров Банка России об уровнях кредитных рейтингов, перечне кредитных рейтинговых агентств и особенностях применения кредитных рейтингов, устанавливаемых в соответствии с Указанием Банка России от 5 декабря 2019 года № 5343-У",
+        "reason": "范围门：俄罗斯央行信用评级、监管文件、回购与统计公报，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Решение Совета директоров Банка России о требованиях к открытию банковских счетов доверительного управления типа «С» и счетов депо доверительного управляющего типа «С»",
+        "reason": "范围门：俄罗斯央行信用评级、监管文件、回购与统计公报，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Решение Совета директоров Банка России о требованиях к деятельности управляющих компаний ЗПИФ-А в части неприменения отдельных ограничений к составу и структуре активов таких фондов",
+        "reason": "范围门：俄罗斯央行信用评级、监管文件、回购与统计公报，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Решение Совета директоров Банка России об определении перечня информации, которую некредитные финансовые организации вправе не раскрывать, и перечня информации, не подлежащей раскрытию на сайте Банка России",
+        "reason": "范围门：俄罗斯央行信用评级、监管文件、回购与统计公报，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Указание Банка России от 28.12.2026 № 7536-У",
+        "reason": "范围门：俄罗斯央行信用评级、监管文件、回购与统计公报，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Решение Совета директоров Банка России об оценке кредитного риска и применении надбавок в рамках финансирования проектов по защите объектов критической инфраструктуры от угроз воздушного нападения",
+        "reason": "范围门：俄罗斯央行信用评级、监管文件、回购与统计公报，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Решение Совета директоров Банка России о подходах к учету кредитными организациями поручительств и независимых гарантий региональных гарантийных организаций при формировании резервов на возможные потери",
+        "reason": "范围门：俄罗斯央行信用评级、监管文件、回购与统计公报，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Решение Совета директоров Банка России о формировании резервов по отдельным ссудам, предоставленным субъектам малого и среднего предпринимательства",
+        "reason": "范围门：俄罗斯央行信用评级、监管文件、回购与统计公报，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Решение Совета директоров Банка России об оценке кредитного риска по кредитам в рамках проектов технологического суверенитета и проектов структурной адаптации экономики Российской Федерации, реализуемых в рамках концессионных соглашений",
+        "reason": "范围门：俄罗斯央行信用评级、监管文件、回购与统计公报，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Обзоры событий в сфере противодействия отмыванию доходов, полученных преступным путём, и финансированию терроризма за периоды с 1 по 31 октября и с 1 по 30 ноября 2026 года",
+        "reason": "范围门：俄罗斯央行信用评级、监管文件、回购与统计公报，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Параметры аукционов РЕПО в рублях",
+        "reason": "范围门：俄罗斯央行信用评级、监管文件、回购与统计公报，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Проекты нормативных документов Банка России для публичного обсуждения",
+        "reason": "范围门：俄罗斯央行信用评级、监管文件、回购与统计公报，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Решение Совета директоров Банка России о требованиях к деятельности страховых организаций и обществ взаимного страхования",
+        "reason": "范围门：俄罗斯央行信用评级、监管文件、回购与统计公报，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Информационно-статистический сборник «Финансовые счета системы национальных счетов Российской Федерации» № 7 • 2015 – 2025",
+        "reason": "范围门：俄罗斯央行信用评级、监管文件、回购与统计公报，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Условия заключения сделок «валютный своп» по продаже иностранной валюты за рубли",
+        "reason": "范围门：俄罗斯央行信用评级、监管文件、回购与统计公报，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Депозиты банков в Банке России",
+        "reason": "范围门：俄罗斯央行信用评级、监管文件、回购与统计公报，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Oman’s e-invoicing transition demands early action to control compliance costs",
+        "reason": "范围门：电子发票合规评论与 AI 基础设施渠道合作，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Amiviz teams up with Supermicro to power AI infrastructure build-outs across the region",
+        "reason": "范围门：电子发票合规评论与 AI 基础设施渠道合作，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Medical emergencies account for 80% of cases at GAR Hospital",
+        "reason": "范围门：医疗、基建、国债、外汇、禁毒与环境等稿，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "ILGS construction saga: Millions paid, projects stalled, and procurement questions",
+        "reason": "范围门：医疗、基建、国债、外汇、禁毒与环境等稿，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Treasury Bill interest rates range between 4.83% and 9.98%",
+        "reason": "范围门：医疗、基建、国债、外汇、禁毒与环境等稿，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Sixteen FX brokers cleared to support Ghana’s interbank forex in 2027",
+        "reason": "范围门：医疗、基建、国债、外汇、禁毒与环境等稿，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Humserve Africa calls for continental action against drug crisis",
+        "reason": "范围门：医疗、基建、国债、外汇、禁毒与环境等稿，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "24-Hour Economy agreements building $5b catalytic projects for businesses",
+        "reason": "范围门：医疗、基建、国债、外汇、禁毒与环境等稿，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "What the November cyber attacks mean for Ghana’s fintech ecosystem",
+        "reason": "范围门：医疗、基建、国债、外汇、禁毒与环境等稿，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "SRI technology: A promising solution to climate-resilient rice production in Ghana",
+        "reason": "范围门：医疗、基建、国债、外汇、禁毒与环境等稿，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Protected on paper, threatened in practice: The plight of environmental journalists in northern Ghana",
+        "reason": "范围门：医疗、基建、国债、外汇、禁毒与环境等稿，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "FDA destroys 300 tonnes of substandard products in Central Region",
+        "reason": "范围门：医疗、基建、国债、外汇、禁毒与环境等稿，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "The Expanding Global Commercial Value of Upper 6 GHz",
+        "reason": "范围门：6GHz 频谱、电信收入预测、5G 出口与海缆船订单，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "India Telecom Revenue to Grow 7.3% Annually Through 2030",
+        "reason": "范围门：6GHz 频谱、电信收入预测、5G 出口与海缆船订单，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Vietnam Closes 2026 with Advances in Domestic 5G and Global Exports",
+        "reason": "范围门：6GHz 频谱、电信收入预测、5G 出口与海缆船订单，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "Cloud and AI Drive Indonesia’s Enterprise ICT Market Growth",
+        "reason": "范围门：6GHz 频谱、电信收入预测、5G 出口与海缆船订单，非三类凭证链路",
+        "industry": "identity"
+      },
+      {
+        "title": "NCT Offshore Orders Two New Cable-Laying Vessels from VARD",
+        "reason": "范围门：6GHz 频谱、电信收入预测、5G 出口与海缆船订单，非三类凭证链路",
+        "industry": "identity"
+      }
+    ],
+    "failedSources": [],
+    "costUsd": 0,
+    "migrated": false
+  },
+  {
     "date": "2026-12-28",
     "startedAt": "2026-12-28T02:30:50+08:00",
     "durationMs": 103621,
