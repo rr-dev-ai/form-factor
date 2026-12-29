@@ -1,0 +1,165 @@
+{
+  "fetchedFor": "2026-12-30",
+  "startedAt": "2026-12-30T01:50:19+08:00",
+  "finishedAt": "2026-12-30T01:57:13+08:00",
+  "gate": {
+    "index": "content/_raw/2026-12-30.index.json",
+    "fetchedFor": "2026-12-30",
+    "itemCount": 71,
+    "passed": true,
+    "checkedAt": "2026-12-30T01:50:19+08:00"
+  },
+  "matrix": {
+    "counted": 0,
+    "dropped": {
+      "published": 0,
+      "outOfWindow": 0,
+      "noDate": 9,
+      "lowConfidence": 62
+    },
+    "gap": ["apac", "cis", "mena", "europe", "north-america", "latam", "africa"],
+    "cellGap": [],
+    "industryGap": ["banking", "telecom", "identity"],
+    "industryGapDetail": "banking 7/7、telecom 7/7、identity 7/7 区域为空",
+    "note": "matrix.json 未落盘，三层缺口以 build-matrix.mjs stdout 为准",
+    "at": "2026-12-30T01:50:29+08:00"
+  },
+  "dedup": {
+    "indexUrlsChecked": 71,
+    "recentPublishedHeadlines": [
+      "2026-12-26-banking-01 广州社保卡制卡发行定标，东信和平与德生中标",
+      "2026-12-26-identity-01 上海邮轮港启用 289 格出入境通行证自助取证设备",
+      "2026-12-26-telecom-01 邮储银行重庆分行重启730张移动展业SIM卡招标",
+      "2026-12-27-banking-01 Mir 与 Shetab 完成第三阶段对接，伊朗卡可在俄商户 NFC 支付",
+      "2026-12-28-banking-01 央行34号公告重构预付卡发行与受理规则",
+      "2026-12-28-telecom-01 stc 以 5.75 亿美元收购约旦运营商 Umniah 96% 股权",
+      "2026-12-29-identity-01 中国香港口岸开放「智通行」登记，车内人脸核验 1 月启用"
+    ],
+    "droppedAsDuplicate": [
+      "stc group expands regional operations through acquisition of Jordan's Umniah Telecommunications Company（已于 2026-12-28-telecom-01 发布）",
+      "Maroc Telecom / SBIN 西非并购（已于 2026-12-24 发布）",
+      "Sri Lanka / Infosys SLUDI（已于 2026-12-29.supplement.json 收录）",
+      "Hong Kong Opens Enrollment for In-Car Face Checks at Bridge Crossing（已于 2026-12-29-identity-01 发布，同事件线）",
+      "苏州吴越智能卡数字运营 328 万元（2026-12-29 已因无具体物弃用）",
+      "人民银行〔2026〕第34号预付卡公告、三门峡 260 张物联网卡、广州社保卡结果公告（近三天已发或已处理）"
+    ]
+  },
+  "phases": [
+    {
+      "phase": "R0-gnews",
+      "queryCount": 1,
+      "queries": ["node scripts/fetch-gnews.mjs 2026-12-30"],
+      "basedOn": "R0 固定轮，不看缺口",
+      "result": "6 组 RSS 全部成功，parsed 86、kept 15、pruned 15、deduped 0，写入 2026-12-30.gnews.json，得到 15 条线索。逐条按标题+源站域名反查：stc×Umniah 已于 12-28 发布；Maroc Telecom/SBIN 已于 12-24 发布；Zet-Mobile eSIM Travel 与 Mad Monkey Hostels 属旅游 eSIM 范围外；MTN Nigeria–Mafab ₦754bn 频谱、Telekom Srbija–Next Fiber 光纤、Ericsson CEO 呼吁、BT/TalkTalk 评论均不在凭证链路或超窗；Banque Misr 应用安全、Fake SIM Mumbai 无具体物与链路动作；Gachagua/Miru 选举技术合同进入深挖，核验后因属选举管理系统而非护照/身份证件链路剔除。gnewsLink 未写入任何候选 url。0 条入选。",
+      "at": "2026-12-30T01:50:33+08:00"
+    },
+    {
+      "phase": "R0-telco-watchlist",
+      "queryCount": 6,
+      "queries": [
+        "运营商并购与监管批准（2026-12-27 至 12-30）",
+        "实体 SIM 卡采购 / 供货订单 / 招标预告（含补货）",
+        "eSIM 与 RSP 平台商用、SGP.32 落地",
+        "运营商与卡商集采中标",
+        "卡商与运营方长期供货协议",
+        "替代材料 SIM（纸基 / 再生料）规模替换"
+      ],
+      "basedOn": "R0 固定轮电信主题清单，必执行项，不因缺口变化而跳过",
+      "result": "按六项主题定向检索并直读归档页（idtechwire.com、biometricupdate.com/202612、paymentsindustryintelligence.com、telecompaper.com、developingtelecoms.com、paymentscardsandmobile.com、mobileworldlive.com）。多数最新条目停在 12/22–12/24 或为旅游 eSIM、频谱、光纤、资费与渠道合作；中国经济网 12-26「手机无卡化通信渐行渐近」为分析稿且超窗；Zet-Mobile eSIM Travel（12-28）属旅游 eSIM 排除。0 条入选。",
+      "at": "2026-12-30T01:50:57+08:00"
+    },
+    {
+      "phase": "R1",
+      "queryCount": 6,
+      "queries": [
+        "按 gaps 七区 + 链路产品词的区域锚定检索（英文）",
+        "按 gaps 七区 + 链路产品词的区域锚定检索（中文）",
+        "按 gaps 七区 + 链路产品词的区域锚定检索（西班牙语）",
+        "按 gaps 七区 + 链路产品词的区域锚定检索（法语）",
+        "按 gaps 七区 + 链路产品词的区域锚定检索（葡萄牙语）",
+        "按 gaps 七区 + 链路产品词的区域锚定检索（俄语 / 阿拉伯语）"
+      ],
+      "basedOn": "build-matrix.mjs 输出 gaps 七区（apac/cis/mena/europe/north-america/latam/africa），按区域 + 链路环节产品词发问",
+      "result": "6 条 query。结果多为节假日办证安排、旅游 eSIM 促销、聚合招标页与 12/24 及更早旧稿，无 72 小时内且落在凭证链路的可用原文。0 条入选。",
+      "at": "2026-12-30T01:51:07+08:00"
+    },
+    {
+      "phase": "R2",
+      "queryCount": 5,
+      "queries": [
+        "CorServ / Velera / Marqeta / Fiserv / FIME / Enfuce 发卡处理商项目落地",
+        "PRNewswire / BusinessWire / GlobalFinTechSeries / Finopotamus 一手卡项目稿",
+        "国有运营商、本地收单与制卡厂、证件局、芯片厂主体定向检索",
+        "中文发卡与制卡主体定向检索（12-27 至 12-30）",
+        "监管机构与卡项目聚合站定向检索"
+      ],
+      "basedOn": "R1 通用区域 + 产品词未命中，改走名单内发卡处理商、通稿发布页与具体主体",
+      "result": "5 条 query。命中美国运通中国内地镜面设计百夫长白金卡（论坛转载通稿，12-24 发布、12-30 开放申请，卡面工艺无参数且源非一手）与中山农商行金融 IC 卡制卡服务入围公示（12-24，公示期 12-25 至 12-29，发布超窗），均不构成窗内可收条目；0 条入选。",
+      "at": "2026-12-30T01:51:18+08:00"
+    },
+    {
+      "phase": "R3",
+      "queryCount": 6,
+      "queries": [
+        "licitación / adjudicación 当地语言采购术语",
+        "licitação / edital 当地语言采购术语",
+        "مناقصة / ترسية 当地语言采购术语",
+        "appel d'offres / Ausschreibung / Tenders Electronic Daily 采购术语",
+        "тендер / Etimad 采购术语",
+        "中标公告 / 制卡 / 智能卡 / 卡个人化（中文）"
+      ],
+      "basedOn": "R2 未出可核一手项目，转向官方公告、招标、授标并使用当地语言采购术语",
+      "result": "6 条 query。命中多条中国采购公告（中山农商行 12-24、光大合肥 12-23、邮储重庆 730 张 SIM 12-23、珠海社保卡 11-30、广州社保卡 12-25 等），均在 72 小时窗外或近三天已处理；tenderimpulse、tenderwell、freetender、kazakhtenders 等聚合招标页按硬排除剔除。0 条入选，留下成都银行 12-29 开标、日喀则 12-29 成交进入深挖。",
+      "at": "2026-12-30T01:51:27+08:00"
+    },
+    {
+      "phase": "R4",
+      "queryCount": 3,
+      "archiveReads": 3,
+      "queries": [
+        "biometricupdate / paymentscardsandmobile / mobileworldlive 独家与深度",
+        "telecomreview* / fintechnews* / mobiletime / dplnews 独家与深度",
+        "证件签发与生物识别垂直媒体窗内报道"
+      ],
+      "basedOn": "R3 集中在政府采购公告，转行业垂直媒体找独家或深度报道，不重复前三轮聚合站事件",
+      "result": "3 条 query 加 3 次归档直读（paymentsindustryintelligence.com 正常，idtechwire.com 正常，mobileworldlive.com/latest-news/ 返回 404 不可用）。归档直读命中 ID TechWire 12-29 菲律宾 40 台电子闸机、Biometric Update 12-28 马来西亚 FDID、12-28 Suprema 门禁设备（非证件核验终端，弃），留下深挖核验。0 条在本阶段定稿。",
+      "at": "2026-12-30T01:51:38+08:00"
+    },
+    {
+      "phase": "R5",
+      "queryCount": 3,
+      "queries": [
+        "SGP.32 eIM / iSIM / eSIM orchestration 新兴术语",
+        "mDL issuance / verifiable credential pilot / age assurance",
+        "quantum-safe card / softPOS 认证 / eco-SIM / paper-based SIM carrier"
+      ],
+      "basedOn": "R4 命中数字 ID 与核验终端线索，用尚未成为通用词的表述覆盖新机制与新载体",
+      "result": "3 条 query。结果为科普页、厂商旧通稿、旅游 eSIM 与 12/24 前旧稿；无窗内可打开原文且含具体物的条目。0 条入选。",
+      "at": "2026-12-30T01:51:47+08:00"
+    },
+    {
+      "phase": "R6",
+      "queryCount": 4,
+      "queries": [
+        "前五轮未出结果的欧洲 / 独联体区本地语言与本地媒体重试",
+        "前五轮未出结果的拉美 / 中东非洲区本地语言与本地媒体重试",
+        "前五轮未出结果的北美区本地媒体重试",
+        "西语 / 法语 / 中文本地采购平台 12-28 至 12-30 成交与中标重试"
+      ],
+      "basedOn": "R1–R5 已覆盖通用词、机构、采购术语、垂直媒体与新兴术语，本轮换本地语言与本地媒体重试空区，不原样重发",
+      "result": "4 条 query。命中科索沃 MIA No.18/2026 儿童身份证指令（12-30 生效）、突尼斯 OACA GPS SIM 卡询价（聚合页 freetender.net，硬排除）、巴基斯坦 SEPCO 90900 张 M2M SIM（12-28 资格预审开启，转深挖）及多条 12-24 前旧公告。0 条在本阶段定稿。",
+      "at": "2026-12-30T01:51:59+08:00"
+    },
+    {
+      "phase": "deep-dive",
+      "queryCount": 11,
+      "basedOn": "R0–R6 留下的待核验原文与窗口内采购/公告定向补检",
+      "result": "逐条 WebFetch 核验并深挖补检：\n1) pa.epads.gov.pk SEPCO FFW11364（90,900 张 M2M SIM，12-28 14:00 截止/16:00 电子开启，36 个月框架，无预算）→ 收录，telecom/apac，gateNote 标明公告 12-07 发布、窗内为开启节点且未定标。\n2) pcms.bocd.com.cn 成都银行制卡及个人化外包（298 万元/年，3 年，12-29 10:00 开标，公告 12-08）→ 收录，banking/apac，gateNote 标明未定标。\n3) nia.gov.cn 国家移民管理局 2026 年第 10 号公告（12-28，2027-01-01 起 102 城全程网办）→ 收录，identity/apac，actionType「无」。\n4) gaj.rikaze.gov.cn 日喀则桑珠孜分局户籍窗口智能一体机采集终端成交（12-29，188000 元，西藏中博润诚）→ 收录，identity/apac。\n5) biometricupdate.com 马来西亚 FDID/MyNIISe（12-28 11:02 EST，2027-01-01 生效）→ 收录，identity/apac，gateNote 标明可选且无供应商与规模。\n6) gazetainfokus.com 科索沃 MIA No.18/2026（12-27 19:01 CET，12-30 生效）→ 收录，identity/europe。\n7) pna.gov.ph / GMA News 菲律宾移民局宿务与克拉克 40 台电子闸机（12-29 新闻稿，12-24 起测试，Q1 2027 全面投用）→ 收录，identity/apac，gateNote 标明事件起点早于 72 小时窗且无供应商。\n8) govinfo.gov TSA mDL 60-Day Notice（12-28，OMB 1652-0077 信息收集修订，13 responses/215 hours）→ 弃，属行政文书而非新机制。\n9) idtechwire.com 仁川机场 16 台人脸识别闸机 / Siseon AI 12.375 亿韩元合同 → 弃，合同签于 12-24 超 72 小时窗且用于引导通行而非证件核验。\n10) dawan.africa 与 info-kenya.com IEBC/Miru Systems Sh14.3bn IEMS（PPARB 12-29 裁定）→ 弃，标的为选举管理系统而非护照/身份证件链路。\n11) stock.stockstar.com 丽水莲都农商行社保卡制卡设备入围（楚天龙 36500 元）→ 弃，证券之星据天眼查二次整理且原始公告 12-27 未找到；cppsca.org.cn 山东港口威海物流园、ccgp.gov.cn 融水警务终端、ahtba.org.cn 光大合肥、chinapost.com.cn 邮储重庆等均超窗或不在范围门内；philgeps、tenderimpulse、freetender、kazakhtenders 等招标聚合页按硬排除剔除。\n12) cbr.ru/Crosscut/LawActs/File/12318（СТО БР НПС-4.8-2026，12-29 生效，ISO 20022 金融报文格式标准）经 PDF 提取核对为支付报文标准，不涉及卡片或终端形态，剔除。",
+      "at": "2026-12-30T01:57:13+08:00"
+    }
+  ],
+  "supplement": {
+    "file": "content/_raw/2026-12-30.supplement.json",
+    "itemCount": 7
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "fetchedAt": "2026-12-30T01:57:13+08:00",
+  "fetchedFor": "2026-12-30",
+  "gap": ["apac", "cis", "mena", "europe", "north-america", "latam", "africa"],
+  "cellGap": [],
+  "industryGap": ["banking", "telecom", "identity"],
+  "items": [
+    {
+      "title": "Procurement of Data M2M SIM for AMI Meters & APMS",
+      "url": "https://pa.epads.gov.pk/framework-agreement/goods/1997/framework-sbd",
+      "publishedAt": "2026-12-28T16:00:00+05:00",
+      "industry": "telecom",
+      "region": "apac",
+      "actionType": "授标",
+      "gateNote": "通知发布于 2026-12-07，窗内节点为 12-28 14:00 资格预审截止与 16:00 电子开启，尚未授标或签约（预计 12-31 发投标邀请、2027-01-29 签框架协议）；原文未披露预算、单价与中标运营商，90900 张为上限而非固定交付量，且无最低采购量保证。按「采购与订单」口径，采购方、标的类型与规模、时间节点三项可核，可贴「授标」；终审可能以公告发布超 72 小时窗、或仅资格预审未定标收紧。",
+      "discoveredBy": "R3-deep: \"2026年12月28日\" OR \"2026年12月29日\" \"SIM卡\" 采购 OR 中标 OR 签约 OR 供货",
+      "note": "落在电信链路实体 SIM 卡的分发环节。巴基斯坦苏库尔电力公司经 EPADS v2.0 就 AMI 电表与 APMS 的工业级 M2M 数据 SIM 开放框架协议资格预审，上限 90900 张，2FF/3FF/4FF、支持 OTA 配置，库存降至 500 张触发补货。改变的是大规模物联网 SIM 的统一单价与补货机制，非卡体材料或 RSP 规范。原文未给预算、单价、入围运营商及卡商或芯片供应商。"
+    },
+    {
+      "title": "成都银行2026年银行卡制作及卡片个人化处理外包年度供应商采购项目",
+      "url": "https://pcms.bocd.com.cn/cms/cmscaigougg/a1c40a0477ac43d3be44c7ee74283e3c.html",
+      "publishedAt": "2026-12-29T10:00:00+08:00",
+      "industry": "banking",
+      "region": "apac",
+      "actionType": "授标",
+      "gateNote": "招标公告发布于 2026-12-08，窗内节点为 12-29 10:00 开标，尚未定标、无中标供应商。按「采购与订单」口径，采购方、标的类型与规模、时间节点三项可核，可贴「授标」边缘；终审很可能以公告发布超 72 小时窗、或开标不等于授标结果收紧刷掉。",
+      "discoveredBy": "R3-deep: \"2026年12月28日\" OR \"2026年12月29日\" \"发卡\" OR \"制卡\" OR \"个人化\" 中标 OR 采购 OR 签约",
+      "note": "落在支付链路的卡片载体与个性化签发环节。成都银行拟选 1 家银行卡生产厂家外包借记卡与贷记卡的卡片制作及个人化处理，预算 298 万元/年（借记卡 274 万、贷记卡 24 万），合同期 3 年，不接受代理商，12-29 10:00 开标。改变的是制卡与个性化外包的供应商集中度和三年期锁价安排，不涉及卡基材料或芯片规格。原文未披露中标人、卡量、卡基材料、芯片型号与设备工艺参数。"
+    },
+    {
+      "title": "国家移民管理局关于扩大公民出入境证件全程网办政策实施范围的公告（2026年第10号）",
+      "url": "https://www.nia.gov.cn/n897453/c1833288/content.html",
+      "publishedAt": "2026-12-28T00:00:00+08:00",
+      "industry": "identity",
+      "region": "apac",
+      "actionType": "无",
+      "gateNote": "属受理渠道与业务范围扩大，九类动作均不贴合，标「无」。有公告编号、生效日、102 城名单与适用人群等具体物，但既非标准版本/认证，也不是授标或载体形态变更；终审可能按「服务渠道变化、无载体或设备机制变化」收紧刷掉。",
+      "discoveredBy": "R4-deep: 国家移民管理局 12月28日 102个城市 全程网办 普通护照 重新申办 2027年1月1日",
+      "note": "落在身份链路普通护照、往来港澳通行证与往来台湾通行证的受理环节。2027-01-01 起在原换发补发基础上新增过期失效后重新申办，申办港澳证可同时办团队或个人旅游签注；试点城市由 50 增至 102 个，16 周岁以上户籍居民经国家移民管理局 App、微信或支付宝小程序全程网办。改变的是受理入口与线上办证范围，不涉及证件载体、芯片或核验终端。原文未说明制发工艺、生物采集要求与后台核验改造。"
+    },
+    {
+      "title": "日喀则市公安局桑珠孜分局户籍窗口智能一体机采集终端采购项目成交公告",
+      "url": "http://gaj.rikaze.gov.cn/news-detail.thtml?cid=744300",
+      "publishedAt": "2026-12-29T00:00:00+08:00",
+      "industry": "identity",
+      "region": "apac",
+      "actionType": "授标",
+      "gateNote": "采购方、成交供应商、金额三项可核，符合「授标」基本口径；但为区县级小额单次采购，原文未给终端数量、型号、生物识别类型或技术参数，终审可能以「无具体物（数量/型号）」或规模过小收紧刷掉。",
+      "discoveredBy": "R3: 中文采购术语（中标公告 / 制卡 / 智能卡 / 卡个人化）",
+      "note": "落在身份链路户籍受理与身份信息采集终端环节。日喀则市公安局桑珠孜分局采购户籍窗口智能一体机采集终端，西藏中博润诚信息工程建设有限公司以 188000 元中选，评分 88.07，公告日期 2026-12-29。改变的是基层户籍窗口采集与受理终端的装备配置，不涉及身份证卡体材料、芯片或个性化制卡工艺。原文未列出终端台数、设备型号、厂商、指纹/人像采集模块规格与交付周期。"
+    },
+    {
+      "title": "Malaysia links foreign travelers’ biometrics to unique immigration IDs",
+      "url": "https://www.biometricupdate.com/202612/malaysia-links-foreign-travelers-biometrics-to-unique-immigration-ids",
+      "publishedAt": "2026-12-28T11:02:00-05:00",
+      "industry": "identity",
+      "region": "apac",
+      "actionType": "产品化节点",
+      "gateNote": "有产品名 FDID、生效日 2027-01-01、发证方（内政部）与生物特征绑定机制，可贴「产品化节点」边缘；但使用仍属可选且不替代护照/签证，原文无卡量、卡体、终端数量、算法或供应商，也无渗透率或替换比例，终审很可能以「无具体物 / 动作门不成立」收紧刷掉。",
+      "discoveredBy": "R4-archive: WebFetch https://www.biometricupdate.com/202612",
+      "note": "落在身份链路的外国人数字身份签发与核验环节。马来西亚内政部自 2027-01-01 起向使用 MyNIISe 的外国旅客发放基于生物特征的唯一外国数字身份 FDID，用于身份认证与登录；既有用户自动经邮件获得，新用户须注册生物信息。改变的是旅客身份号码与生物特征的绑定方式，非证件卡体或芯片。原文明确 FDID 使用可选、不替代护照与签证，未披露供应商、采集设备型号与覆盖人数。"
+    },
+    {
+      "title": "Children issued identity cards under birth-to-16 instruction entering force December 30",
+      "url": "https://gazetainfokus.com/en/2026/12/children-issued-identity-cards-birth-instruction-enters-force-december-30",
+      "publishedAt": "2026-12-27T19:01:00+01:00",
+      "industry": "identity",
+      "region": "europe",
+      "actionType": "无",
+      "gateNote": "属身份证签发与受理行政程序的规范变更，九类动作均不贴合，标「无」。有指令编号（MIA No.18/2026）、生效日与年龄/时限参数，但非技术标准或认证体系，无卡体材料、供应商与数量；终审可能以「政策程序调整而非形态或机制变化」收紧刷掉。",
+      "discoveredBy": "R6: 欧洲 / 独联体区本地语言与本地媒体重试",
+      "note": "落在身份链路身份证的签发与受理环节。科索沃内政部行政指令 MIA No.18/2026 于 2026-12-30 生效，允许出生至 16 岁自愿申领身份证、16 岁起强制，12 岁起采指纹，加急 72 小时出证，并允许在医院、居家或监所外受理，废止原 06/2023 指令。改变的是签发年龄门槛、指纹起始年龄与受理地点。原文未披露卡体材料、芯片规格、制卡设备供应商或发卡量。"
+    },
+    {
+      "title": "BI to roll out of 40 e-gates in Cebu, Clark airports by Q1 2027",
+      "url": "https://www.pna.gov.ph/article/bi-to-roll-out-of-40-e-gates-in-cebu-clark-airports-by-q1-2027",
+      "publishedAt": "2026-12-29T00:00:00+08:00",
+      "industry": "identity",
+      "region": "apac",
+      "actionType": "联合部署",
+      "gateNote": "有具名运营方（菲律宾移民局）、落地市场、40 台闸机与 Q1 2027 时间表，可贴「联合部署」；但 40 台闸机的实际运行测试始于 12-24，12-29 为新闻稿披露推广时间表，事件起点早于 72 小时窗，且原文未列闸机供应商、型号与生物识别模块，终审可能以「事件超窗 / 测试未商用 / 无供应商」收紧。",
+      "discoveredBy": "R4-archive: WebFetch https://www.idtechwire.com/",
+      "note": "落在身份链路护照核验终端与生物识别受理环节。菲律宾移民局在宿务麦克坦国际机场与克拉克国际机场各部署 20 台电子闸机，共 40 台，12-24 起运行测试，目标 2027 年 Q1 全面投用，后续拟扩展至达沃与邦劳。闸机用于自动比对电子护照与生物特征及 eTravel 行程记录，替代人工查验通道。原文未披露闸机与生物识别模块供应商、型号、单价，也未说明与马尼拉 Amadeus 系统是否同源。"
+    }
+  ]
+}
