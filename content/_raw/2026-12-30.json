@@ -1,0 +1,1184 @@
+{
+  "fetchedAt": "2026-12-29T17:01:12.440Z",
+  "fetchedFor": "2026-12-30",
+  "stats": {
+    "total": 35,
+    "ok": 32,
+    "failed": 3,
+    "fetched": 553,
+    "items": 71,
+    "pruned": 399,
+    "windowHours": 72,
+    "catchUp": false,
+    "prunedBySource": {
+      "idemia": 10,
+      "etsi": 15,
+      "gsma-newsroom": 10,
+      "iot-now": 19,
+      "keesing-platform": 10,
+      "nist": 40,
+      "payments-dive": 10,
+      "european-banking-authority": 10,
+      "european-commission-digital-strategy": 10,
+      "trusted-connectivity-alliance": 10,
+      "light-reading": 50,
+      "mobile-europe": 9,
+      "mobile-world-live": 30,
+      "payments-cards-mobile": 10,
+      "rcr-wireless-news": 9,
+      "telef-nica": 9,
+      "total-telecom": 10,
+      "mobiletime": 20,
+      "itweb": 27,
+      "cbr-news": 42,
+      "tahawultech": 11,
+      "techmoran": 15,
+      "telecom-review-asia": 3,
+      "telecom-review-africa": 10
+    },
+    "seen": 50,
+    "seenBySource": {
+      "biometric-update": 9,
+      "iot-now": 1,
+      "fierce-network": 17,
+      "telef-nica": 1,
+      "telesemana": 5,
+      "itweb": 2,
+      "cbr-news": 7,
+      "tahawultech": 2,
+      "ghanabusinessnews": 1,
+      "telecom-review-asia": 5
+    },
+    "seenDays": 3
+  },
+  "results": [
+    {
+      "id": "idemia",
+      "name": "IDEMIA",
+      "kind": "rss",
+      "industries": [
+        "identity",
+        "payments",
+        "telecom"
+      ],
+      "ok": true,
+      "ms": 3335,
+      "count": 0,
+      "items": []
+    },
+    {
+      "id": "biometric-update",
+      "name": "Biometric Update",
+      "kind": "rss",
+      "industries": [
+        "identity"
+      ],
+      "ok": true,
+      "ms": 9389,
+      "count": 1,
+      "items": [
+        {
+          "title": "Dutch court orders Meta to halt smart glasses sales over privacy violations",
+          "url": "https://www.biometricupdate.com/202612/dutch-court-orders-meta-to-halt-smart-glasses-sales-over-privacy-violations",
+          "publishedAt": "2026-12-28T18:34:03.000Z"
+        }
+      ],
+      "seenCount": 9,
+      "seen": [
+        {
+          "title": "$18.53B in identity deals: Who is buying, who is funding and why",
+          "url": "https://www.biometricupdate.com/202612/18-53b-in-identity-deals-who-is-buying-who-is-funding-and-why",
+          "publishedAt": "2026-12-28T18:35:43.000Z",
+          "seenBefore": "2026-12-29"
+        },
+        {
+          "title": "ICE permits facial recognition on children but authority to compel scans remains unclear",
+          "url": "https://www.biometricupdate.com/202612/ice-permits-facial-recognition-on-children-but-authority-to-compel-scans-remains-unclear",
+          "publishedAt": "2026-12-28T18:32:33.000Z",
+          "seenBefore": "2026-12-29"
+        },
+        {
+          "title": "Identity Capital Report 2026: Where the Identity Money Went",
+          "url": "https://www.biometricupdate.com/202612/identity-capital-report-2026",
+          "publishedAt": "2026-12-28T18:15:51.000Z",
+          "seenBefore": "2026-12-29"
+        },
+        {
+          "title": "Exposed dating site ID selfies highlight risks of retaining verification data",
+          "url": "https://www.biometricupdate.com/202612/exposed-dating-site-id-selfies-highlight-risks-of-retaining-verification-data",
+          "publishedAt": "2026-12-28T17:17:59.000Z",
+          "seenBefore": "2026-12-29"
+        },
+        {
+          "title": "FIDO2 adoption starts with an authentication strategy, not a security key",
+          "url": "https://www.biometricupdate.com/202612/fido2-adoption-starts-with-an-authentication-strategy-not-a-security-key",
+          "publishedAt": "2026-12-28T16:59:28.000Z",
+          "seenBefore": "2026-12-29"
+        },
+        {
+          "title": "Suprema brings iBeta Level 2-compliant face biometrics to new access control devices",
+          "url": "https://www.biometricupdate.com/202612/suprema-brings-ibeta-level-2-compliant-face-biometrics-to-new-access-control-devices",
+          "publishedAt": "2026-12-28T16:33:24.000Z",
+          "seenBefore": "2026-12-29"
+        },
+        {
+          "title": "Malaysia links foreign travelers’ biometrics to unique immigration IDs",
+          "url": "https://www.biometricupdate.com/202612/malaysia-links-foreign-travelers-biometrics-to-unique-immigration-ids",
+          "publishedAt": "2026-12-28T16:02:20.000Z",
+          "seenBefore": "2026-12-29"
+        },
+        {
+          "title": "Roblox’s $75M Texas settlement would mandate age checks for chat and adult content",
+          "url": "https://www.biometricupdate.com/202612/robloxs-75m-texas-settlement-would-mandate-age-checks-for-chat-and-adult-content",
+          "publishedAt": "2026-12-27T17:26:32.000Z",
+          "seenBefore": "2026-12-28"
+        },
+        {
+          "title": "Sri Lanka eyes Q1 digital ID launch with Infosys ahead of full SLUDI rollout",
+          "url": "https://www.biometricupdate.com/202612/sri-lanka-eyes-q1-digital-id-launch-with-infosys-ahead-of-full-sludi-rollout",
+          "publishedAt": "2026-12-27T17:04:29.000Z",
+          "seenBefore": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "etsi",
+      "name": "ETSI",
+      "kind": "rss",
+      "industries": [
+        "identity",
+        "telecom"
+      ],
+      "ok": true,
+      "ms": 7335,
+      "count": 0,
+      "items": []
+    },
+    {
+      "id": "gsma-newsroom",
+      "name": "GSMA Newsroom",
+      "kind": "rss",
+      "industries": [
+        "telecom"
+      ],
+      "ok": true,
+      "ms": 2295,
+      "count": 0,
+      "items": []
+    },
+    {
+      "id": "iot-now",
+      "name": "IoT Now",
+      "kind": "rss",
+      "industries": [
+        "telecom"
+      ],
+      "ok": true,
+      "ms": 1441,
+      "count": 0,
+      "items": [],
+      "seenCount": 1,
+      "seen": [
+        {
+          "title": "Taoglas transforms AI antenna recommendation engine into conversational AI chatbot",
+          "url": "https://iot-now.com/2026/12/28/159877-taoglas-ai-antenna-recommendation-engine-conversational-ai-chatbot/",
+          "publishedAt": "2026-12-28T07:59:19.000Z",
+          "seenBefore": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "keesing-platform",
+      "name": "Keesing Platform",
+      "kind": "rss",
+      "industries": [
+        "identity"
+      ],
+      "ok": true,
+      "ms": 2618,
+      "count": 0,
+      "items": []
+    },
+    {
+      "id": "nist",
+      "name": "NIST",
+      "kind": "rss",
+      "industries": [
+        "identity"
+      ],
+      "ok": true,
+      "ms": 1444,
+      "count": 0,
+      "items": []
+    },
+    {
+      "id": "payments-dive",
+      "name": "Payments Dive",
+      "kind": "rss",
+      "industries": [
+        "payments"
+      ],
+      "ok": true,
+      "ms": 5590,
+      "count": 0,
+      "items": []
+    },
+    {
+      "id": "reserve-bank-of-australia-payments",
+      "name": "Reserve Bank of Australia — Payments",
+      "kind": "rss",
+      "industries": [
+        "payments"
+      ],
+      "ok": true,
+      "ms": 399,
+      "count": 1,
+      "items": [
+        {
+          "title": "Appointments to the Payments System Board",
+          "url": "https://www.rba.gov.au/media-releases/2026/mr-26-35.html",
+          "publishedAt": null
+        }
+      ]
+    },
+    {
+      "id": "european-banking-authority",
+      "name": "European Banking Authority",
+      "kind": "rss",
+      "industries": [
+        "payments"
+      ],
+      "ok": true,
+      "ms": 1760,
+      "count": 0,
+      "items": []
+    },
+    {
+      "id": "european-commission-digital-strategy",
+      "name": "European Commission – Digital Strategy",
+      "kind": "rss",
+      "industries": [
+        "identity"
+      ],
+      "ok": true,
+      "ms": 4023,
+      "count": 0,
+      "items": []
+    },
+    {
+      "id": "trusted-connectivity-alliance",
+      "name": "Trusted Connectivity Alliance",
+      "kind": "rss",
+      "industries": [
+        "telecom"
+      ],
+      "ok": true,
+      "ms": 3485,
+      "count": 0,
+      "items": []
+    },
+    {
+      "id": "fierce-network",
+      "name": "Fierce Network",
+      "kind": "rss",
+      "industries": [
+        "telecom"
+      ],
+      "ok": true,
+      "ms": 1200,
+      "count": 8,
+      "items": [
+        {
+          "title": "Opinion: 2026 and the unholy union of code and state",
+          "url": "https://www.fierce-network.com/broadband/opinion-2026-and-unholy-union-code-and-state",
+          "publishedAt": null
+        },
+        {
+          "title": "Q-Day is coming — Telcos' 2027 purchases will decide who's ready",
+          "url": "https://www.fierce-network.com/broadband/q-day-coming-telcos-2027-purchases-will-decide-whos-ready",
+          "publishedAt": null
+        },
+        {
+          "title": "Private 5G in 2026: Nokia and Ericsson reshuffle the deck",
+          "url": "https://www.fierce-network.com/wireless/private-5g-2026-nokia-and-ericsson-reshuffle-deck",
+          "publishedAt": null
+        },
+        {
+          "title": "Cable operator Optimum files for Chapter 11 bankruptcy",
+          "url": "https://www.fierce-network.com/broadband/cable-operator-optimum-files-chapter-11-bankruptcy",
+          "publishedAt": null
+        },
+        {
+          "title": "Muscogee Nation turns broadband investment into workforce training opportunity",
+          "url": "https://www.fierce-network.com/broadband/idle-directional-drill-offers-new-workforce-opportunity-muscogee-nation",
+          "publishedAt": null
+        },
+        {
+          "title": "Telcos must race to patch networks as AI exposes flaws",
+          "url": "https://www.fierce-network.com/cloud/telcos-must-race-patch-networks-ai-exposes-flaws",
+          "publishedAt": null
+        },
+        {
+          "title": "The new optical tech poised to rule the data center: NPO, CPO explained",
+          "url": "https://www.fierce-network.com/cloud/new-optical-tech-poised-rule-data-center-npo-cpo-explained",
+          "publishedAt": null
+        },
+        {
+          "title": "F5 wants to be the control layer for the AI economy",
+          "url": "https://www.fierce-network.com/cloud/f5-wants-be-control-layer-ai-economy",
+          "publishedAt": null
+        }
+      ],
+      "seenCount": 17,
+      "seen": [
+        {
+          "title": "Opinion: 'No signal'? No problem! Satellite phones are killing a favorite suspense movie gimmick",
+          "url": "https://www.fierce-network.com/wireless/opinion-no-signal-no-problem-satellite-phones-are-killing-favorite-suspense-movie-gimmick",
+          "publishedAt": null,
+          "seenBefore": "2026-12-29"
+        },
+        {
+          "title": "2026 in Review: SpaceX disrupts like no other",
+          "url": "https://www.fierce-network.com/wireless/2026-review-spacex-disrupts-no-other",
+          "publishedAt": null,
+          "seenBefore": "2026-12-29"
+        },
+        {
+          "title": "BEAD, once so promising to close the digital divide, gets weird in 2026",
+          "url": "https://www.fierce-network.com/broadband/bead-once-so-promising-close-digital-divide-gets-weird-2026",
+          "publishedAt": null,
+          "seenBefore": "2026-12-28"
+        },
+        {
+          "title": "Opinion: Ring in the holidays with 6 (maybe 7) network milestones",
+          "url": "https://www.fierce-network.com/wireless/opinion-ring-holidays-6-maybe-7-network-milestones",
+          "publishedAt": null,
+          "seenBefore": "2026-12-28"
+        },
+        {
+          "title": "AST SpaceMobile wins first spot with Big 3 JV",
+          "url": "https://www.fierce-network.com/wireless/ast-spacemobile-wins-first-spot-big-3-jv",
+          "publishedAt": null,
+          "seenBefore": "2026-12-28"
+        },
+        {
+          "title": "Intel bets CPUs can carry AI-RAN while Nvidia pushes GPUs",
+          "url": "https://www.fierce-network.com/wireless/intel-bets-cpus-can-carry-ai-ran-while-nvidia-pushes-gpus",
+          "publishedAt": null,
+          "seenBefore": "2026-12-28"
+        },
+        {
+          "title": "Cable companies will be happy to put 2026 in the rear-view mirror",
+          "url": "https://www.fierce-network.com/broadband/cable-companies-will-be-happy-put-2026-rear-view-mirror",
+          "publishedAt": null,
+          "seenBefore": "2026-12-27"
+        },
+        {
+          "title": "Will the cloud become a dumb pipe for AI?",
+          "url": "https://www.fierce-network.com/cloud/will-cloud-become-dumb-pipe-ai",
+          "publishedAt": null,
+          "seenBefore": "2026-12-27"
+        },
+        {
+          "title": "SpaceX wants BEAD completely cancelled",
+          "url": "https://www.fierce-network.com/broadband/spacex-wants-bead-completely-cancelled",
+          "publishedAt": null,
+          "seenBefore": "2026-12-27"
+        },
+        {
+          "title": "Why network reliability depends on what happens between systems",
+          "url": "https://www.fierce-network.com/sponsored/why-network-reliability-depends-what-happens-between-systems",
+          "publishedAt": null,
+          "seenBefore": "2026-12-27"
+        },
+        {
+          "title": "Opinion: AI-RAN must prove itself in 2027",
+          "url": "https://www.fierce-network.com/wireless/opinion-ai-ran-must-prove-itself-2027",
+          "publishedAt": null,
+          "seenBefore": "2026-12-27"
+        },
+        {
+          "title": "BT's Bannon: AI could drive a revival of private networking",
+          "url": "https://www.fierce-network.com/broadband/bts-bannon-ai-could-drive-revival-private-networking",
+          "publishedAt": null,
+          "seenBefore": "2026-12-27"
+        },
+        {
+          "title": "Broadband’s next big challenge: Turning investment into execution",
+          "url": "https://www.fierce-network.com/broadband/broadbands-next-big-challenge-turning-investment-execution",
+          "publishedAt": null,
+          "seenBefore": "2026-12-27"
+        },
+        {
+          "title": "FCC advances 7 GHz auction for 5G and 6G",
+          "url": "https://www.fierce-network.com/wireless/fcc-advances-7-ghz-auction-5g-and-6g",
+          "publishedAt": null,
+          "seenBefore": "2026-12-27"
+        },
+        {
+          "title": "AT&T says 70% of its traffic now runs on ‘open-capable’ platforms",
+          "url": "https://www.fierce-network.com/wireless/att-says-70-its-traffic-now-runs-open-capable-platforms",
+          "publishedAt": null,
+          "seenBefore": "2026-12-29"
+        },
+        {
+          "title": "FBA changes name to Fiber Infrastructure Association in nod to changing times",
+          "url": "https://www.fierce-network.com/broadband/fba-changes-name-fiber-infrastructure-association-nod-changing-times",
+          "publishedAt": null,
+          "seenBefore": "2026-12-29"
+        },
+        {
+          "title": "Verizon wins deal to overhaul indoor DAS for Navy credit union",
+          "url": "https://www.fierce-network.com/wireless/verizon-wins-deal-overhaul-indoor-das-navy-credit-union",
+          "publishedAt": null,
+          "seenBefore": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "light-reading",
+      "name": "Light Reading",
+      "kind": "rss",
+      "industries": [
+        "telecom"
+      ],
+      "ok": true,
+      "ms": 3850,
+      "count": 0,
+      "items": []
+    },
+    {
+      "id": "mobile-europe",
+      "name": "Mobile Europe",
+      "kind": "rss",
+      "industries": [
+        "telecom"
+      ],
+      "ok": true,
+      "ms": 2882,
+      "count": 1,
+      "items": [
+        {
+          "title": "2026’s biggest AI stories: A year in review",
+          "url": "https://www.mobileeurope.co.uk/ai-2026-review/",
+          "publishedAt": "2026-12-29T09:41:09.000Z"
+        }
+      ]
+    },
+    {
+      "id": "mobile-world-live",
+      "name": "Mobile World Live",
+      "kind": "rss",
+      "industries": [
+        "telecom"
+      ],
+      "ok": true,
+      "ms": 1176,
+      "count": 0,
+      "items": []
+    },
+    {
+      "id": "payments-cards-mobile",
+      "name": "Payments Cards & Mobile",
+      "kind": "rss",
+      "industries": [
+        "payments"
+      ],
+      "ok": true,
+      "ms": 10675,
+      "count": 0,
+      "items": []
+    },
+    {
+      "id": "pymnts",
+      "name": "PYMNTS",
+      "kind": "rss",
+      "industries": [
+        "payments"
+      ],
+      "ok": true,
+      "ms": 1106,
+      "count": 10,
+      "items": [
+        {
+          "title": "Restaurant Franchisee Bankruptcies Eclipse COVID Numbers",
+          "url": "https://www.pymnts.com/economy/2026/restaurant-franchisee-bankruptcies-eclipse-covid-numbers/",
+          "publishedAt": "2026-12-29T16:51:55.000Z"
+        },
+        {
+          "title": "Shopify Shares Jump 45% in a Month as Merchants Win AI Shopping Agent Sales",
+          "url": "https://www.pymnts.com/commerce/ecommerce/2026/shopify-shares-jump-45percent-in-a-month-as-merchants-win-ai-shopping-agent-sales/",
+          "publishedAt": "2026-12-29T15:53:29.000Z"
+        },
+        {
+          "title": "South Korea Says North Korea Stole Record $6.9 Billion in Crypto",
+          "url": "https://www.pymnts.com/cybersecurity/2026/south-korea-says-north-korea-stole-record-6-9-billion-in-crypto/",
+          "publishedAt": "2026-12-29T15:24:34.000Z"
+        },
+        {
+          "title": "Ant Group’s Robbyant Raises $898 Million for Humanoid Robots",
+          "url": "https://www.pymnts.com/news/investment-tracker/2026/ant-groups-robbyant-raises-898-million-for-humanoid-robots/",
+          "publishedAt": "2026-12-29T13:59:42.000Z"
+        },
+        {
+          "title": "Maverick Payments Says Merchants Still Need Someone to Call",
+          "url": "https://www.pymnts.com/partnerships/2026/maverick-payments-says-merchants-still-need-someone-to-call/",
+          "publishedAt": "2026-12-29T09:03:54.000Z"
+        },
+        {
+          "title": "Sports Fans Trade Down on Seats to Stay in the Game",
+          "url": "https://www.pymnts.com/consumer-insights/2026/sports-fans-trade-down-on-seats-to-stay-in-the-game/",
+          "publishedAt": "2026-12-29T09:03:09.000Z"
+        },
+        {
+          "title": "AI Finds an Opening in Healthcare’s Waiting Room",
+          "url": "https://www.pymnts.com/healthcare/2026/ai-finds-an-opening-in-healthcares-waiting-room/",
+          "publishedAt": "2026-12-29T09:01:33.000Z"
+        },
+        {
+          "title": "Real-Time Payments Take Seconds, but Fraud Recovery Can Take Hours",
+          "url": "https://www.pymnts.com/cybersecurity/fraud-prevention/2026/real-time-payments-take-seconds-but-fraud-recovery-can-take-hours/",
+          "publishedAt": "2026-12-29T09:00:59.000Z"
+        },
+        {
+          "title": "Insurance Companies Field More Than Complaints When Payments Run Late",
+          "url": "https://www.pymnts.com/insurance/2026/insurance-companies-field-more-than-complaints-when-payments-run-late/",
+          "publishedAt": "2026-12-29T09:00:16.000Z"
+        },
+        {
+          "title": "Splitit CEO Sees Two Distinct Markets for Installment Payments",
+          "url": "https://www.pymnts.com/bnpl/2026/splitit-ceo-sees-two-distinct-markets-for-installment-payments/",
+          "publishedAt": "2026-12-29T09:00:11.000Z"
+        }
+      ]
+    },
+    {
+      "id": "rcr-wireless-news",
+      "name": "RCR Wireless News",
+      "kind": "rss",
+      "industries": [
+        "telecom"
+      ],
+      "ok": true,
+      "ms": 8408,
+      "count": 1,
+      "items": [
+        {
+          "title": "Let’s Get Digital Wrapped 2026",
+          "url": "https://rcrwireless.com/20261229/podcast/lets-get-digital-wrapped-2026",
+          "publishedAt": "2026-12-29T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "telef-nica",
+      "name": "Telefónica",
+      "kind": "rss",
+      "industries": [
+        "telecom"
+      ],
+      "ok": true,
+      "ms": 3664,
+      "count": 0,
+      "items": [],
+      "seenCount": 1,
+      "seen": [
+        {
+          "title": "AI Agents and Non-Human Identities: How to Regulate Their Autonomy and Cybersecurity",
+          "url": "https://www.telefonica.com/en/communication-room/blog/blog-ai-agents-non-human-identities-cybersecurity/",
+          "publishedAt": "2026-12-28T08:30:00.000Z",
+          "seenBefore": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "total-telecom",
+      "name": "Total Telecom",
+      "kind": "rss",
+      "industries": [
+        "telecom"
+      ],
+      "ok": true,
+      "ms": 6293,
+      "count": 0,
+      "items": []
+    },
+    {
+      "id": "mobiletime",
+      "name": "Mobile Time",
+      "kind": "rss",
+      "industries": [
+        "telecom",
+        "banking"
+      ],
+      "ok": true,
+      "ms": 6929,
+      "count": 0,
+      "items": []
+    },
+    {
+      "id": "dplnews",
+      "name": "DPL News",
+      "kind": "rss",
+      "industries": [
+        "telecom",
+        "banking",
+        "identity"
+      ],
+      "ok": true,
+      "ms": 6979,
+      "count": 10,
+      "items": [
+        {
+          "title": "República Dominicana | Indotel lleva internet gratuito a cuatro sedes judiciales del país",
+          "url": "https://dplnews.com/republica-dominicana-indotel-lleva-internet-gratuito-4-sedes-judiciales/",
+          "publishedAt": "2026-12-29T16:54:29.000Z"
+        },
+        {
+          "title": "Antel Uruguay multiplica hasta por cuatro la velocidad de subida de sus planes de fibra óptica",
+          "url": "https://dplnews.com/antel-multiplica-por-cuatro-velocidad-de-fibra-optica/",
+          "publishedAt": "2026-12-29T16:36:10.000Z"
+        },
+        {
+          "title": "Paraguay | Conectividad satelital para fortalecer la respuesta ante la emergencia por las inundaciones",
+          "url": "https://dplnews.com/paraguay-conectividad-satelital-fortalecer-respuesta-emergencia-inundaciones/",
+          "publishedAt": "2026-12-29T16:25:07.000Z"
+        },
+        {
+          "title": "Brasil | Em meio ao aumento de incidentes de segurança, ANPD publica Radar Tecnológico sobre ataques cibernéticos",
+          "url": "https://dplnews.com/brasil-em-meio-ao-aumento-de-incidentes-de-seguranca-anpd-publica-radar-tecnologico-sobre-ataques-ciberneticos/",
+          "publishedAt": "2026-12-29T16:20:05.000Z"
+        },
+        {
+          "title": "Brasil | Internet de alta velocidade já chega a 68,8% das escolas públicas do Amazonas",
+          "url": "https://dplnews.com/brasil-internet-de-alta-velocidade-ja-chega-a-688-das-escolas-publicas-do-amazonas/",
+          "publishedAt": "2026-12-29T16:18:06.000Z"
+        },
+        {
+          "title": "WOM Chile completa su proyecto 5G en la Región Ñuble",
+          "url": "https://dplnews.com/wom-completa-5g-en-region-nuble/",
+          "publishedAt": "2026-12-29T16:13:26.000Z"
+        },
+        {
+          "title": "Perú | Año Nuevo: usuarios viajeros pueden verificar la cobertura móvil de su destino con Checa tu señal del Osiptel",
+          "url": "https://dplnews.com/peru-ano-nuevo-usuarios-viajeros-pueden-verificar-la-cobertura-movil-de-su-destino-con-checa-tu-senal-del-osiptel/",
+          "publishedAt": "2026-12-29T16:07:39.000Z"
+        },
+        {
+          "title": "Colombia | Starlink de Elon Musk podría realizar pruebas en Colombia con nuevas antenas para ampliar cobertura y capacidad",
+          "url": "https://dplnews.com/colombia-starlink-de-elon-musk-podria-realizar-pruebas-en-colombia-con-nuevas-antenas-para-ampliar-cobertura-y-capacidad/",
+          "publishedAt": "2026-12-29T15:44:11.000Z"
+        },
+        {
+          "title": "Colombia | ANE define la estructura y el funcionamiento del Observatorio de Mecanismos Flexibles de Acceso y Uso del Espectro (ODE)",
+          "url": "https://dplnews.com/colombia-ane-define-la-estructura-y-el-funcionamiento-del-observatorio-de-mecanismos-flexibles-de-acceso-y-uso-del-espectro-ode/",
+          "publishedAt": "2026-12-29T15:40:04.000Z"
+        },
+        {
+          "title": "Ecuador | Ciberataque al Registro Civil puede afectar servicios públicos y privados, advierten exfuncionarios de ciberseguridad",
+          "url": "https://dplnews.com/ecuador-ciberataque-al-registro-civil-puede-afectar-servicios-publicos-y-privados-advierten-exfuncionarios-de-ciberseguridad/",
+          "publishedAt": "2026-12-29T15:31:23.000Z"
+        }
+      ]
+    },
+    {
+      "id": "telesemana",
+      "name": "TeleSemana",
+      "kind": "rss",
+      "industries": [
+        "telecom"
+      ],
+      "ok": true,
+      "ms": 6004,
+      "count": 5,
+      "items": [
+        {
+          "title": "TM Forum anticipa más responsabilidad operativa para las telcos por la IA, los satélites y la robótica en 2027",
+          "url": "https://www.telesemana.com/blog/2026/12/29/tm-forum-anticipa-mas-responsabilidad-operativa-para-las-telcos-por-la-ia-los-satelites-y-la-robotica-en-2027/",
+          "publishedAt": "2026-12-29T14:46:55.000Z"
+        },
+        {
+          "title": "GTD amplió su fibra en Perú y reforzó la interconexión de data centers en Chile durante 2026",
+          "url": "https://www.telesemana.com/blog/2026/12/29/gtd-amplio-su-fibra-en-peru-y-reforzo-la-interconexion-de-data-centers-en-chile-durante-2026/",
+          "publishedAt": "2026-12-29T14:42:04.000Z"
+        },
+        {
+          "title": "AT&T, MetTel, Orange Business y Lumen preparan servicios poscuánticos ante el Q-Day",
+          "url": "https://www.telesemana.com/blog/2026/12/29/att-mettel-orange-business-y-lumen-preparan-servicios-poscuanticos-ante-el-q-day/",
+          "publishedAt": "2026-12-29T14:38:42.000Z"
+        },
+        {
+          "title": "Chile prepara sus redes ante emergencias con gestión de tráfico y 24 estaciones móviles",
+          "url": "https://www.telesemana.com/blog/2026/12/29/chile-prepara-sus-redes-ante-emergencias-con-gestion-de-trafico-y-24-estaciones-moviles/",
+          "publishedAt": "2026-12-29T14:17:46.000Z"
+        },
+        {
+          "title": "Balance 2026: Las telcos de América Latina brindan por un año de recuperación y más de US$ 80.000 millones en ingresos",
+          "url": "https://www.telesemana.com/blog/2026/12/29/balance-2026-las-telcos-de-america-latina-brindan-por-un-ano-de-recuperacion-y-mas-de-us-80-000-millones-en-ingresos/",
+          "publishedAt": "2026-12-29T13:24:29.000Z"
+        }
+      ],
+      "seenCount": 5,
+      "seen": [
+        {
+          "title": "Colombia abre a consulta las alternativas para habilitar la conectividad directa entre satélites y celulares",
+          "url": "https://www.telesemana.com/blog/2026/12/28/colombia-abre-a-consulta-las-alternativas-para-habilitar-la-conectividad-directa-entre-satelites-y-celulares/",
+          "publishedAt": "2026-12-28T14:52:43.000Z",
+          "seenBefore": "2026-12-29"
+        },
+        {
+          "title": "Counterpoint prevé que Samsung lidere los ingresos por DRAM en 2026",
+          "url": "https://www.telesemana.com/blog/2026/12/28/counterpoint-preve-que-samsung-lidere-los-ingresos-por-dram-en-2026/",
+          "publishedAt": "2026-12-28T14:49:57.000Z",
+          "seenBefore": "2026-12-29"
+        },
+        {
+          "title": "Osiptel convoca a consulta pública sobre el apagado o la modernización de las redes 2G y 3G en Perú",
+          "url": "https://www.telesemana.com/blog/2026/12/28/osiptel-abre-consulta-sobre-el-apagado-o-la-modernizacion-de-las-redes-2g-y-3g-en-peru/",
+          "publishedAt": "2026-12-28T14:38:00.000Z",
+          "seenBefore": "2026-12-29"
+        },
+        {
+          "title": "La CRT invita a efectuar observaciones sobre una licitación de 483 bloques de espectro en México",
+          "url": "https://www.telesemana.com/blog/2026/12/28/la-crt-abre-consulta-sobre-una-licitacion-de-483-bloques-de-espectro-en-mexico/",
+          "publishedAt": "2026-12-28T14:32:49.000Z",
+          "seenBefore": "2026-12-29"
+        },
+        {
+          "title": "6G: ¿Estamos ante el umbral de una nueva revolución tecnológica y productiva?",
+          "url": "https://www.telesemana.com/blog/2026/12/28/estamos-ante-el-umbral-de-una-nueva-revolucion-tecnologica-y-productiva/",
+          "publishedAt": "2026-12-28T13:46:54.000Z",
+          "seenBefore": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "itweb",
+      "name": "ITWeb",
+      "kind": "rss",
+      "industries": [
+        "telecom",
+        "banking",
+        "identity"
+      ],
+      "ok": true,
+      "ms": 1980,
+      "count": 3,
+      "items": [
+        {
+          "title": "Spar pours R2.2bn into tech overhaul",
+          "url": "https://www.itweb.co.za/article/spar-pours-r22bn-into-tech-overhaul/xnklOvz16Llq4Ymz",
+          "publishedAt": "2026-12-29T05:26:27.000Z"
+        },
+        {
+          "title": "AI hogs chips Africa needs for cheap phones",
+          "url": "https://www.itweb.co.za/article/ai-hogs-chips-africa-needs-for-cheap-phones/raYAyqorLdyMJ38N",
+          "publishedAt": "2026-12-29T06:08:56.000Z"
+        },
+        {
+          "title": "SARS turns to facial recognition to fight tax fraud",
+          "url": "https://www.itweb.co.za/article/sars-turns-to-facial-recognition-to-fight-tax-fraud/JBwEr7n39ByM6Db2",
+          "publishedAt": "2026-12-29T04:35:07.000Z"
+        }
+      ],
+      "seenCount": 2,
+      "seen": [
+        {
+          "title": "SA among world's least prepared for AI apocalypse",
+          "url": "https://www.itweb.co.za/article/sa-among-worlds-least-prepared-for-ai-apocalypse/G98YdqLGexAMX2PD",
+          "publishedAt": "2026-12-28T06:28:36.000Z",
+          "seenBefore": "2026-12-29"
+        },
+        {
+          "title": "MTN Nigeria secures $540m Mafab spectrum deal",
+          "url": "https://www.itweb.co.za/article/mtn-nigeria-secures-540m-mafab-spectrum-deal/8OKdWqDX9YJqbznQ",
+          "publishedAt": "2026-12-28T10:53:24.000Z",
+          "seenBefore": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "comnews",
+      "name": "ComNews",
+      "kind": "rss",
+      "industries": [
+        "telecom"
+      ],
+      "ok": true,
+      "ms": 3221,
+      "count": 1,
+      "items": [
+        {
+          "title": "Платёжный терминал, принтер чеков и планшет: почему интеграции в общепите тестируют в ресторане",
+          "url": "https://www.comnews.ru/content/249126/2026-12-30/2026-w53/1013/platyozhnyy-terminal-printer-chekov-i-planshet-pochemu-integracii-obschepite-testiruyut-restorane",
+          "publishedAt": "2026-12-28T23:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "cbr-news",
+      "name": "Bank of Russia",
+      "kind": "rss",
+      "industries": [
+        "banking"
+      ],
+      "ok": true,
+      "ms": 2179,
+      "count": 18,
+      "items": [
+        {
+          "title": "Информационное письмо от 29.12.2026 № ИН-011-55/51",
+          "url": "https://www.cbr.ru/Crosscut/LawActs/File/12323",
+          "publishedAt": "2026-12-29T15:23:00.000Z"
+        },
+        {
+          "title": "Выпущенные на внутреннем рынке долговые ценные бумаги, включенные в сектор устойчивого развития",
+          "url": "https://www.cbr.ru/statistics/macro_itm/sec_st/#a_148398page",
+          "publishedAt": "2026-12-29T15:03:01.000Z"
+        },
+        {
+          "title": "Выпущенные на внутреннем рынке долговые ценные бумаги, включенные в сектор устойчивого развития",
+          "url": "https://www.cbr.ru/statistics/macro_itm/sec_st/#a_149409",
+          "publishedAt": "2026-12-29T15:01:47.000Z"
+        },
+        {
+          "title": "Информационное письмо от 29.12.2026 № ИН-02-28/49",
+          "url": "https://www.cbr.ru/Crosscut/LawActs/File/12322",
+          "publishedAt": "2026-12-29T14:53:00.000Z"
+        },
+        {
+          "title": "Информационное письмо от 29.12.2026 № ИН-08-43/50",
+          "url": "https://www.cbr.ru/Crosscut/LawActs/File/12321",
+          "publishedAt": "2026-12-29T14:47:00.000Z"
+        },
+        {
+          "title": "Информационное письмо от 29.12.2026 № ИН-08-43/48",
+          "url": "https://www.cbr.ru/Crosscut/LawActs/File/12320",
+          "publishedAt": "2026-12-29T14:45:00.000Z"
+        },
+        {
+          "title": "Решение Совета директоров Банка России о формировании КО резервов на возможные потери по ссудам, требованиям и УОКХ, предоставленным заемщикам (контрагентам) в целях осуществления ими деятельности на территории исторических регионов РФ",
+          "url": "https://www.cbr.ru/rbr/dir_decisions/rsd_2026-12-25_23_03/",
+          "publishedAt": "2026-12-29T14:24:11.000Z"
+        },
+        {
+          "title": "Решение Совета директоров Банка России о перечне информации о деятельности кредитных организаций, которую Банк России не раскрывает на своем официальном сайте",
+          "url": "https://www.cbr.ru/rbr/dir_decisions/rsd_2026-12-25_23_02/",
+          "publishedAt": "2026-12-29T14:24:11.000Z"
+        },
+        {
+          "title": "Решение Совета директоров Банка России о требованиях к раскрытию кредитными организациями (головными кредитными организациями банковских групп), головными организациями банковских холдингов отчетности и информации в 2027 году",
+          "url": "https://www.cbr.ru/rbr/dir_decisions/rsd_2026-12-25_23_01/",
+          "publishedAt": "2026-12-29T14:24:11.000Z"
+        },
+        {
+          "title": "Разработка проектов нормативных актов, регулирующих отчетность кредитных организаций",
+          "url": "https://www.cbr.ru/statistics/reporting/optimization/#a_159181",
+          "publishedAt": "2026-12-29T14:18:25.000Z"
+        },
+        {
+          "title": "Доля инвестиций нерезидентов в объеме выпусков облигаций федерального займа",
+          "url": "https://www.cbr.ru/statistics/macro_itm/external_sector/pofi/#a_164863",
+          "publishedAt": "2026-12-29T13:00:00.000Z"
+        },
+        {
+          "title": "Оперативные индикаторы потребительской и сберегательной активности: региональная специфика",
+          "url": "https://www.cbr.ru/ec_research/analitics/#a_201152file",
+          "publishedAt": "2026-12-29T12:26:43.000Z"
+        },
+        {
+          "title": "Стандарт от 29.12.2026 № СТО БР НПС-4.8-2026",
+          "url": "https://www.cbr.ru/Crosscut/LawActs/File/12318",
+          "publishedAt": "2026-12-29T11:42:00.000Z"
+        },
+        {
+          "title": "Информация об операциях РЕПО (13:38)",
+          "url": "https://www.cbr.ru/hd_base/repo/",
+          "publishedAt": "2026-12-29T10:38:19.000Z"
+        },
+        {
+          "title": "Итоги депозитных аукционов",
+          "url": "https://www.cbr.ru/hd_base/itogidepauct/",
+          "publishedAt": "2026-12-29T10:30:17.000Z"
+        },
+        {
+          "title": "Перечень КС к Указанию БР № 6871-У в ред. Указания БР № 7405-У",
+          "url": "https://www.cbr.ru/lk_uio/fcsm/programma-anketa/kontrol-nye-sootnosheniya/#a_201150file",
+          "publishedAt": "2026-12-29T10:28:32.000Z"
+        },
+        {
+          "title": "Перечень КС к Указанию БР № 6870-У в ред. Указания БР № 7378-У",
+          "url": "https://www.cbr.ru/lk_uio/fcsm/programma-anketa/kontrol-nye-sootnosheniya/#a_201149file",
+          "publishedAt": "2026-12-29T10:28:32.000Z"
+        },
+        {
+          "title": "Перечень КС к Указанию БР № 6316-У в ред. Указания БР № 7401-У",
+          "url": "https://www.cbr.ru/lk_uio/fcsm/programma-anketa/kontrol-nye-sootnosheniya/#a_201148file",
+          "publishedAt": "2026-12-29T10:28:32.000Z"
+        }
+      ],
+      "seenCount": 7,
+      "seen": [
+        {
+          "title": "Информация о ценных бумагах, принимаемых в обеспечение по кредитам Банка России на 30.12.2026",
+          "url": "https://www.cbr.ru/hd_base/BankPapers/",
+          "publishedAt": "2026-12-29T16:54:20.000Z",
+          "seenBefore": "2026-12-28"
+        },
+        {
+          "title": "Инсайдерская информация Банка России",
+          "url": "https://www.cbr.ru/analytics/insideinfo/",
+          "publishedAt": "2026-12-29T15:58:15.000Z",
+          "seenBefore": "2026-12-28"
+        },
+        {
+          "title": "Решения Банка России в отношении участников финансового рынка",
+          "url": "https://www.cbr.ru/rbr/rbr_fr/",
+          "publishedAt": "2026-12-29T15:15:54.000Z",
+          "seenBefore": "2026-12-28"
+        },
+        {
+          "title": "Вмененная ставка валютного свопа овернайт в юанях",
+          "url": "https://www.cbr.ru/hd_base/impliedratecny/",
+          "publishedAt": "2026-12-29T12:59:32.000Z",
+          "seenBefore": "2026-12-28"
+        },
+        {
+          "title": "Ставки группы MIACR",
+          "url": "https://www.cbr.ru/hd_base/mkr/mkr_base/",
+          "publishedAt": "2026-12-29T12:06:08.000Z",
+          "seenBefore": "2026-12-28"
+        },
+        {
+          "title": "Индекс и срочная версия RUONIA",
+          "url": "https://www.cbr.ru/hd_base/ruonia/sv_ruonia/",
+          "publishedAt": "2026-12-29T12:05:03.000Z",
+          "seenBefore": "2026-12-28"
+        },
+        {
+          "title": "Ставка RUONIA",
+          "url": "https://www.cbr.ru/hd_base/ruonia/",
+          "publishedAt": "2026-12-29T11:32:25.000Z",
+          "seenBefore": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "tahawultech",
+      "name": "TahawulTech",
+      "kind": "rss",
+      "industries": [
+        "telecom",
+        "identity",
+        "banking"
+      ],
+      "ok": true,
+      "ms": 5446,
+      "count": 1,
+      "items": [
+        {
+          "title": "New Cohesity Photon solution delivers up to 20x faster cyber recoveries",
+          "url": "https://www.tahawultech.com/industry/technology/new-cohesity-photon-solution-delivers-up-to-20x-faster-cyber-recoveries/",
+          "publishedAt": "2026-12-29T06:00:36.000Z"
+        }
+      ],
+      "seenCount": 2,
+      "seen": [
+        {
+          "title": "Oman’s e-invoicing transition demands early action to control compliance costs",
+          "url": "https://www.tahawultech.com/home-slide/omans-e-invoicing-transition-demands-early-action-to-control-compliance-costs/",
+          "publishedAt": "2026-12-28T16:42:02.000Z",
+          "seenBefore": "2026-12-29"
+        },
+        {
+          "title": "Amiviz teams up with Supermicro to power AI infrastructure build-outs across the region",
+          "url": "https://www.tahawultech.com/channel/amiviz-teams-up-with-supermicro-to-power-ai-infrastructure-build-outs-across-the-region/",
+          "publishedAt": "2026-12-28T06:00:56.000Z",
+          "seenBefore": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "ghanabusinessnews",
+      "name": "Ghana Business News",
+      "kind": "rss",
+      "industries": [
+        "telecom",
+        "banking"
+      ],
+      "ok": true,
+      "ms": 3434,
+      "count": 9,
+      "items": [
+        {
+          "title": "Customs seizes 6,000 gallons of smuggled cooking oil, warns importers",
+          "url": "https://www.ghanabusinessnews.com/2026/12/29/customs-seizes-6000-gallons-of-smuggled-cooking-oil-warns-importers/",
+          "publishedAt": "2026-12-29T10:19:06.000Z"
+        },
+        {
+          "title": "Beyond presidential praise: Ablakwa’s diplomatic footprints and the test of Mahama’s Africa ambition",
+          "url": "https://www.ghanabusinessnews.com/2026/12/29/beyond-presidential-praise-ablakwas-diplomatic-footprints-and-the-test-of-mahamas-africa-ambition/",
+          "publishedAt": "2026-12-29T10:14:52.000Z"
+        },
+        {
+          "title": "SSNIT’s real estate gamble: The World Trade Centre: A crisis of occupancy and a trail of unpaid rent",
+          "url": "https://www.ghanabusinessnews.com/2026/12/29/ssnits-real-estate-gamble-the-world-trade-centre-a-crisis-of-occupancy-and-a-trail-of-unpaid-rent/",
+          "publishedAt": "2026-12-29T09:18:21.000Z"
+        },
+        {
+          "title": "Ghana government outlines six mega projects scheduled to commence in 2027",
+          "url": "https://www.ghanabusinessnews.com/2026/12/29/ghana-government-outlines-six-mega-projects-scheduled-to-commence-in-2027/",
+          "publishedAt": "2026-12-29T08:37:39.000Z"
+        },
+        {
+          "title": "Ghana calls for restraint over US strikes on Cuba",
+          "url": "https://www.ghanabusinessnews.com/2026/12/29/ghana-calls-for-restraint-over-us-strikes-on-cuba/",
+          "publishedAt": "2026-12-29T08:29:34.000Z"
+        },
+        {
+          "title": "Tema West doubles property rate revenue – MCE",
+          "url": "https://www.ghanabusinessnews.com/2026/12/29/tema-west-doubles-property-rate-revenue-mce/",
+          "publishedAt": "2026-12-29T08:08:26.000Z"
+        },
+        {
+          "title": "Marginalised in education infrastructure: The plight of basic school learners in Karaga",
+          "url": "https://www.ghanabusinessnews.com/2026/12/29/marginalised-in-education-infrastructure-the-plight-of-basic-school-learners-in-karaga/",
+          "publishedAt": "2026-12-29T07:57:56.000Z"
+        },
+        {
+          "title": "Wizkid brings December in GH alive with dazzling performance at Taste the Culture festival",
+          "url": "https://www.ghanabusinessnews.com/2026/12/29/wizkid-brings-december-in-gh-alive-with-dazzling-performance-at-taste-the-culture-festival/",
+          "publishedAt": "2026-12-29T07:38:33.000Z"
+        },
+        {
+          "title": "Heritage Towers: SSNIT misses occupancy targets as GH¢4m in rent arrears and unresolved rehabilitation raise fresh questions over pension investment",
+          "url": "https://www.ghanabusinessnews.com/2026/12/28/heritage-towers-ssnit-misses-occupancy-targets-as-gh%c2%a24m-in-rent-arrears-and-unresolved-rehabilitation-raise-fresh-questions-over-pension-investment/",
+          "publishedAt": "2026-12-28T19:27:40.000Z"
+        }
+      ],
+      "seenCount": 1,
+      "seen": [
+        {
+          "title": "Medical emergencies account for 80% of cases at GAR Hospital",
+          "url": "https://www.ghanabusinessnews.com/2026/12/28/medical-emergencies-account-for-80-of-cases-at-gar-hospital/",
+          "publishedAt": "2026-12-28T12:14:56.000Z",
+          "seenBefore": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "techmoran",
+      "name": "TechMoran",
+      "kind": "rss",
+      "industries": [
+        "telecom",
+        "banking"
+      ],
+      "ok": true,
+      "ms": 6176,
+      "count": 0,
+      "items": []
+    },
+    {
+      "id": "fintechnews-sg",
+      "name": "Fintech News Singapore",
+      "kind": "rss",
+      "industries": [
+        "banking"
+      ],
+      "ok": false,
+      "ms": 4033,
+      "error": "期望 feed，实际返回 HTML (curl-fallback)"
+    },
+    {
+      "id": "fintechnews-hk",
+      "name": "Fintech News Hong Kong",
+      "kind": "rss",
+      "industries": [
+        "banking"
+      ],
+      "ok": false,
+      "ms": 4367,
+      "error": "期望 feed，实际返回 HTML (curl-fallback)"
+    },
+    {
+      "id": "fintechnews-id",
+      "name": "Fintech News Indonesia",
+      "kind": "rss",
+      "industries": [
+        "banking"
+      ],
+      "ok": false,
+      "ms": 4330,
+      "error": "期望 feed，实际返回 HTML (curl-fallback)"
+    },
+    {
+      "id": "telecom-review-asia",
+      "name": "Telecom Review Asia",
+      "kind": "rss",
+      "industries": [
+        "telecom"
+      ],
+      "ok": true,
+      "ms": 3509,
+      "count": 2,
+      "items": [
+        {
+          "title": "Japan Proposes JPY 34.3 Billion for Submarine Cable Protection",
+          "url": "https://www.telecomreviewasia.com/news/industry-news/31107-japan-proposes-jpy-34-3-billion-for-submarine-cable-protection/",
+          "publishedAt": "2026-12-29T08:26:57.000Z"
+        },
+        {
+          "title": "Geespace Completes First Phase of 72-Satellite IoT Constellation",
+          "url": "https://www.telecomreviewasia.com/news/network-news/31104-geespace-completes-first-phase-of-72-satellite-iot-constellation/",
+          "publishedAt": "2026-12-29T06:43:51.000Z"
+        }
+      ],
+      "seenCount": 5,
+      "seen": [
+        {
+          "title": "The Expanding Global Commercial Value of Upper 6 GHz",
+          "url": "https://www.telecomreviewasia.com/news/featured-articles/31092-the-expanding-global-commercial-value-of-upper-6-ghz/",
+          "publishedAt": "2026-12-28T11:44:33.000Z",
+          "seenBefore": "2026-12-29"
+        },
+        {
+          "title": "India Telecom Revenue to Grow 7.3% Annually Through 2030",
+          "url": "https://www.telecomreviewasia.com/news/industry-news/31101-india-telecom-revenue-to-grow-7-3-annually-through-2030/",
+          "publishedAt": "2026-12-28T10:39:09.000Z",
+          "seenBefore": "2026-12-29"
+        },
+        {
+          "title": "Vietnam Closes 2026 with Advances in Domestic 5G and Global Exports",
+          "url": "https://www.telecomreviewasia.com/news/industry-news/31098-vietnam-closes-2026-with-advances-in-domestic-5g-and-global-exports/",
+          "publishedAt": "2026-12-28T09:17:18.000Z",
+          "seenBefore": "2026-12-29"
+        },
+        {
+          "title": "Cloud and AI Drive Indonesia’s Enterprise ICT Market Growth",
+          "url": "https://www.telecomreviewasia.com/news/industry-news/31095-cloud-and-ai-drive-indonesias-enterprise-ict-market-growth/",
+          "publishedAt": "2026-12-28T07:57:19.000Z",
+          "seenBefore": "2026-12-29"
+        },
+        {
+          "title": "NCT Offshore Orders Two New Cable-Laying Vessels from VARD",
+          "url": "https://www.telecomreviewasia.com/news/industry-news/31089-nct-offshore-orders-two-new-cable-laying-vessels-from-vard/",
+          "publishedAt": "2026-12-28T06:51:07.000Z",
+          "seenBefore": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "telecom-review-africa",
+      "name": "Telecom Review Africa",
+      "kind": "rss",
+      "industries": [
+        "telecom"
+      ],
+      "ok": true,
+      "ms": 4351,
+      "count": 0,
+      "items": []
+    }
+  ]
+}
