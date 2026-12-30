@@ -1,5 +1,484 @@
 [
   {
+    "date": "2026-12-31",
+    "startedAt": "2026-12-31T02:31:13+08:00",
+    "durationMs": 4032698,
+    "fetched": 0,
+    "afterDedup": 86,
+    "passed": 1,
+    "published": 1,
+    "industries": {
+      "banking": {
+        "fetched": 0,
+        "afterDedup": 0,
+        "passed": 0,
+        "published": 0
+      },
+      "telecom": {
+        "fetched": 0,
+        "afterDedup": 0,
+        "passed": 0,
+        "published": 0
+      },
+      "identity": {
+        "fetched": 0,
+        "afterDedup": 86,
+        "passed": 1,
+        "published": 1
+      }
+    },
+    "regions": [
+      "apac"
+    ],
+    "missing": [
+      "cis",
+      "mena",
+      "europe",
+      "north-america",
+      "latam",
+      "africa"
+    ],
+    "candidates": 1,
+    "pooled": 0,
+    "fallback": false,
+    "conflicts": [],
+    "supplement": {
+      "triggered": false,
+      "items": 0,
+      "sources": []
+    },
+    "rejected": [
+      {
+        "title": "Hong Kong, China Opens CorpID Pilot With More Than 200 Online Services and Forms",
+        "reason": "范围门不通过：中国香港面向法人企业的 CorpID 试点属法人身份与在线服务入口，不是护照、身份证或 mDL 三类自然人凭证。",
+        "industry": "identity"
+      },
+      {
+        "title": "Singapore Pools Breach Exposes Identity Data on 494,000 People",
+        "reason": "范围门不通过：数据泄露事件，AGENTS.md 明确排除。",
+        "industry": "identity"
+      },
+      {
+        "title": "Kenya Clears Election Technology Tender to Proceed After Two Challenges",
+        "reason": "范围门不通过：选举技术采购的标的是选民登记与投票系统，非护照、身份证或 mDL 凭证链路。",
+        "industry": "identity"
+      },
+      {
+        "title": "Woolworths Pauses Facial Recognition Trial in Canberra After Cyberattacks",
+        "reason": "范围门不通过：零售门店防损人脸 trial，非三类凭证的签发或核验终端。",
+        "industry": "identity"
+      },
+      {
+        "title": "Incheon Airport to Add 16 Face Recognition Gates on Route to Shuttle Train",
+        "reason": "动作门不通过：16 台人脸闸机用于摆渡车引导而非出入境证件核验，且签约事件 12-24 超出 72 小时窗口。",
+        "industry": "identity"
+      },
+      {
+        "title": "Philippines Begins Testing 40 Immigration Gates at Cebu and Clark Airports",
+        "reason": "时效门与动作门不通过：40 台电子闸机运行测试始于 12-24，超出 72 小时窗口，且未披露闸机供应商与型号。",
+        "industry": "identity"
+      },
+      {
+        "title": "BI to roll out of 40 e-gates in Cebu, Clark airports by Q1 2027",
+        "reason": "时效门不通过：与宿务、克拉克 40 台闸机同事件，测试起点 12-24 已超 72 小时，12-29 仅为推广时间表。",
+        "industry": "identity"
+      },
+      {
+        "title": "Immigration eGates expand to Cebu and Clark airports",
+        "reason": "时效门不通过：同一 40 台闸机换源报道，事件锚点 12-24 超 72 小时。",
+        "industry": "identity"
+      },
+      {
+        "title": "Japan Says Mynaportal Intrusion May Have Exposed Data on 300,000 People",
+        "reason": "范围门不通过：政务门户入侵属数据安全事件。",
+        "industry": "identity"
+      },
+      {
+        "title": "Hong Kong, China Opens Enrollment for In-Car Face Checks at Bridge Crossing",
+        "reason": "duplicate-of-2026-12-29-identity-01：中国香港「智通行」车内人脸核验先导计划登记与 1 月 4 日启用已发布，本条为换源。",
+        "industry": "identity"
+      },
+      {
+        "title": "Hong Kong-Zhuhai-Macao Bridge Opens Face-Scan Car Lane on January 4. Here’s Who Qualifies",
+        "reason": "duplicate-of-2026-12-29-identity-01：同一中国香港「智通行」AUTOS 车内人脸核验先导计划，换源报道。",
+        "industry": "identity"
+      },
+      {
+        "title": "Suprema Plans January Rollout of Face Engine Tested Against 300 Spoofs",
+        "reason": "范围门不通过：物理门禁终端的人脸引擎升级，非护照、身份证或 mDL 核验终端，且认证 8 月已获。",
+        "industry": "identity"
+      },
+      {
+        "title": "Pakistan Sets January Deadline for Alternatives to Fingerprint Checks",
+        "reason": "动作门不通过：内政部行政指令要求提供替代核验方式，无承接方、版本号或规模等可核具体物。",
+        "industry": "identity"
+      },
+      {
+        "title": "Why digital credentials are only as trustworthy as their foundations",
+        "reason": "动作门不通过：观点评论，无九类动作与可核具体物。",
+        "industry": "identity"
+      },
+      {
+        "title": "TSA launches its own digital ID and expands access to biometric screening",
+        "reason": "duplicate-of-2026-12-30-identity-03：美国 TSA MyTSA PreCheck ID 与 65 座机场 Touchless ID 已发布，本条为换源。",
+        "industry": "identity"
+      },
+      {
+        "title": "GAO finds persistent gaps in US terrorist watchlist oversight and redress",
+        "reason": "范围门不通过：恐怖分子名单监督与救济审计，不涉及三类凭证载体或核验终端。",
+        "industry": "identity"
+      },
+      {
+        "title": "Entrust buys PlainID to add real-time authorization for AI agents",
+        "reason": "范围门不通过：标的是企业 AI 智能体运行时授权软件，与护照、身份证、mDL 凭证链路无关。",
+        "industry": "identity"
+      },
+      {
+        "title": "Entrust Acquires PlainID to Build the Enterprise Trust Layer for Agentic AI",
+        "reason": "范围门不通过：同一 Entrust 收购 PlainID 交易的换源，标的是 AI 智能体授权软件。",
+        "industry": "identity"
+      },
+      {
+        "title": "World pulls Orbs from Argentina as focus shifts from crypto rewards to enterprise",
+        "reason": "范围门不通过：加密项目虹膜设备运营调整，不涉及政府签发的三类凭证。",
+        "industry": "identity"
+      },
+      {
+        "title": "Assa Abloy completes HID’s PKI sale, increases stake in SwiftConnect",
+        "reason": "范围门不通过：出售的企业 PKI 与数字证书业务（IdenTrust、HydrantID、ZeroSSL）服务于企业与 AI 智能体，非护照、身份证或 mDL 链路。",
+        "industry": "identity"
+      },
+      {
+        "title": "Transline’s $46M IPO draws strong demand for Indian biometrics and surveillance firm",
+        "reason": "动作门不通过：IPO 募资与监控业务，既非改变控股权的并购，标的亦非三类凭证环节。",
+        "industry": "identity"
+      },
+      {
+        "title": "Attackers didn't break national digital ID in 2026. They went around it",
+        "reason": "动作门不通过：年度观点回顾，无九类动作。",
+        "industry": "identity"
+      },
+      {
+        "title": "Can Malaysia’s MyDigital ID lower barriers for smaller fintechs?",
+        "reason": "动作门不通过：讨论金融机构接入依赖方，非凭证载体或签发机制变化。",
+        "industry": "identity"
+      },
+      {
+        "title": "AI coding agents take on legacy government digital identity systems",
+        "reason": "动作门不通过：AI 编程工具应用讨论，无具体授标、标准或产品化节点。",
+        "industry": "identity"
+      },
+      {
+        "title": "Security researcher exposes identity theft risk in Germany’s d-you wallet ahead of launch",
+        "reason": "duplicate-of-2026-11-21-identity-02：德国 d-you 钱包同为既报项目，本次为安全研究披露而非形态或机制变化。",
+        "industry": "identity"
+      },
+      {
+        "title": "Seasonal biometrics – a look at what’s in store",
+        "reason": "动作门不通过：客座评论，无九类动作。",
+        "industry": "identity"
+      },
+      {
+        "title": "Japan’s digital ID breach puts data retention in the spotlight",
+        "reason": "范围门不通过：数据泄露与留存制度讨论，属安全事件。",
+        "industry": "identity"
+      },
+      {
+        "title": "Sri Lanka’s digital id project faces legal challenge following Infosys deal",
+        "reason": "duplicate-of-2026-12-10-identity-01：斯里兰卡 SLUDI 与 Infosys 协议既已发布，本次为诉讼进展换源。",
+        "industry": "identity"
+      },
+      {
+        "title": "Sony patent application combines depth sensing and AI to distinguish skin from masks",
+        "reason": "动作门不通过：专利申请而非可商用产品或认证，无九类动作。",
+        "industry": "identity"
+      },
+      {
+        "title": "$18.53B in identity deals: Who is buying, who is funding and why",
+        "reason": "动作门不通过：并购与融资统计盘点，非单笔可核交易事件。",
+        "industry": "identity"
+      },
+      {
+        "title": "Dutch court orders Meta to halt smart glasses sales over privacy violations",
+        "reason": "范围门不通过：消费级智能眼镜隐私诉讼，非三类凭证。",
+        "industry": "identity"
+      },
+      {
+        "title": "The new optical tech poised to rule the data center: NPO, CPO explained",
+        "reason": "范围门不通过：数据中心光模块技术解释，与身份凭证无关。",
+        "industry": "identity"
+      },
+      {
+        "title": "GTD amplió su fibra en Perú y reforzó la interconexión de data centers en Chile durante 2026",
+        "reason": "范围门不通过：光纤与数据中心互联，与身份凭证无关。",
+        "industry": "identity"
+      },
+      {
+        "title": "SARS turns to facial recognition to fight tax fraud",
+        "reason": "范围门不通过：税务 eFiling 账户登录保护，非护照、身份证或 mDL 的签发与核验链路。",
+        "industry": "identity"
+      },
+      {
+        "title": "SSNIT’s real estate gamble: The World Trade Centre: A crisis of occupancy and a trail of unpaid rent",
+        "reason": "范围门不通过：加纳社保基金房产租赁纠纷，与身份凭证无关。",
+        "industry": "identity"
+      },
+      {
+        "title": "Ghana calls for restraint over US strikes on Cuba",
+        "reason": "范围门不通过：国际政治表态，与身份凭证无关。",
+        "industry": "identity"
+      },
+      {
+        "title": "Marginalised in education infrastructure: The plight of basic school learners in Karaga",
+        "reason": "范围门不通过：教育基础设施报道，与身份凭证无关。",
+        "industry": "identity"
+      },
+      {
+        "title": "Wizkid brings December in GH alive with dazzling performance at Taste the Culture festival",
+        "reason": "范围门不通过：文娱演出报道，与身份凭证无关。",
+        "industry": "identity"
+      },
+      {
+        "title": "国家移民管理局关于扩大公民出入境证件全程网办政策实施范围的公告（2026年第10号）",
+        "reason": "动作门不通过：扩大线上受理渠道与申办范围，不改变证件载体、签发设备或核验机制。",
+        "industry": "identity"
+      },
+      {
+        "title": "出入境证件“全程网办”政策实施范围进一步扩大",
+        "reason": "动作门不通过：国家移民管理局第 10 号公告换源，仍属受理渠道扩张，无形态或机制变化。",
+        "industry": "identity"
+      },
+      {
+        "title": "国家移民管理局新推6项政策措施支持高标准建设海南自由贸易港",
+        "reason": "动作门不通过：免签扩围、快捷通道资格与证件服务码试点属通关便利与依赖方出示方式，无载体或核验机制变化。",
+        "industry": "identity"
+      },
+      {
+        "title": "日喀则市公安局桑珠孜分局户籍窗口智能一体机采集终端采购项目成交公告",
+        "reason": "duplicate-of-2026-12-30-identity-02：日喀则桑珠孜分局 18.8 万元成交已发布，本条为同事件。",
+        "industry": "identity"
+      },
+      {
+        "title": "Malaysia links foreign travelers’ biometrics to unique immigration IDs",
+        "reason": "动作门不通过：马来西亚 FDID 为可选用登录识别码，不替代护照与签证，且无卡量、终端量或供应商等可核具体物。",
+        "industry": "identity"
+      },
+      {
+        "title": "Children issued identity cards under birth-to-16 instruction entering force December 30",
+        "reason": "动作门不通过：科索沃第 18/2026 号指令仅调整申领年龄与受理地点，无卡体材料、芯片或供应商变化。",
+        "industry": "identity"
+      },
+      {
+        "title": "BI to roll out of 40 e-gates in Cebu, Clark airports by Q1 2027",
+        "reason": "时效门不通过：同一 40 台电子闸机测试事件 12-24 起已超 72 小时，且无闸机供应商与型号。",
+        "industry": "identity"
+      },
+      {
+        "title": "中华人民共和国丹东港出入境边防检查站专用设备购置采购项目（重新采购第3次）竞争性磋商公告（重复核对）",
+        "reason": "已采用为 2026-12-31-identity-01，重复项不计入草稿。",
+        "industry": "identity"
+      },
+      {
+        "title": "中华人民共和国山东出入境边防检查总站研判分析平台服务项目（二次）成交公告",
+        "reason": "范围门不通过：100 万元标的是大数据、海上雷达与情报研判服务，人像比对仅属后台分析，非证件核验终端或载体。",
+        "industry": "identity"
+      },
+      {
+        "title": "德阳市公安局经济技术开发区分局出入境专用设备购置项目中标（成交）结果公告",
+        "reason": "duplicate-of-2026-12-30-identity-01：德阳警方向步石志信采购六型出入境自助设备已发布。",
+        "industry": "identity"
+      },
+      {
+        "title": "中华人民共和国新疆出入境边防检查总站信息化系统及设备设施维保采购项目中标结果公告",
+        "reason": "范围门不通过：信息化系统与设备维保服务，无新证件载体或核验终端采购。",
+        "industry": "identity"
+      },
+      {
+        "title": "中华人民共和国港珠澳大桥出入境边防检查站2027年查验系统运维服务采购项目简易竞价公告",
+        "reason": "范围门不通过：查验系统运维服务，非新设备或形态变更。",
+        "industry": "identity"
+      },
+      {
+        "title": "上海市公安局出入境张江制证中心租赁费单一来源单一来源公示",
+        "reason": "范围门不通过：458.98 万元标的是制证中心场地租赁费，非制证设备或载体材料。",
+        "industry": "identity"
+      },
+      {
+        "title": "广西梧州市公安局出入境管理支队出入境自助拍照受理一体机和三合一自助发证机设备采购项目成交公告",
+        "reason": "duplicate-of-2026-12-25-identity-02：梧州公安 59.72 万元成交已发布，本条为同事件。",
+        "industry": "identity"
+      },
+      {
+        "title": "上海市公安局浦东分局综合窗口自助设备运维服务的竞争性磋商公告",
+        "reason": "范围门不通过：既有自助设备运维服务，非新终端授标或形态变化。",
+        "industry": "identity"
+      },
+      {
+        "title": "中华人民共和国聂拉木出入境边防检查站边境多源信息感知智能预警处置系统实施项目设计服务采购项目（二次）",
+        "reason": "范围门不通过：边境感知预警系统设计咨询，非证件核验终端。",
+        "industry": "identity"
+      },
+      {
+        "title": "温宿县第一中学采购高考考点作弊防控智能巡查系统及智能安检门和身份证认证系统项目中标(成交)结果公告",
+        "reason": "范围门不通过：114.95 万元标的清单以高考作弊防控、智能安检门与行为分析平台为主，身份证认证系统未单列型号数量，非三类凭证核验终端采购。",
+        "industry": "identity"
+      },
+      {
+        "title": "Purchase of IT Equipment for Directorate General Immigration & Passports, Islamabad",
+        "reason": "动作门不通过：12-30 公告仅写通用 IT 设备，未列证件制作、生物采集设备型号或数量预算，缺可核具体物。",
+        "industry": "identity"
+      },
+      {
+        "title": "实有人口信息采集服务项目的公开招标公告",
+        "reason": "范围门不通过：上海市浦东新区南汇新城镇 1284 万元实有人口信息采集属人口统计服务，非三类凭证载体或核验终端。",
+        "industry": "identity"
+      },
+      {
+        "title": "湖南省公安厅证件寄递服务采购项目采购更正公告（第一次）",
+        "reason": "范围门不通过：证件寄递物流服务，属分发渠道而非载体或签发设备。",
+        "industry": "identity"
+      },
+      {
+        "title": "广元市公安局利州区分局派出所案管室建设设备采购项目中标(成交)结果公告",
+        "reason": "范围门不通过：90.01 万元标的为案管自助终端、卷宗柜与监控设备，属执法办案装备。",
+        "industry": "identity"
+      },
+      {
+        "title": "黑龙江省公安厅硬件设备(2620092)(二次)中标(成交)结果公告",
+        "reason": "范围门不通过：87.68 万元标的为分析服务器、档案柜、刻录与 OCR 设备，非证件签发或核验终端。",
+        "industry": "identity"
+      },
+      {
+        "title": "石家庄市公安局情报指挥中心联勤值守专用设备采购项目成交公告",
+        "reason": "范围门不通过：73.9 万元标的为坐席编解码节点与分布式管理平台，非证件核验设备。",
+        "industry": "identity"
+      },
+      {
+        "title": "武邑县中心城区限行管控设施建设项目结果公告",
+        "reason": "范围门不通过：40.88 万元标的为交通限行人脸抓拍单元，属执法监控而非三类凭证核验。",
+        "industry": "identity"
+      },
+      {
+        "title": "上饶市公安局广丰分局5G执法记录仪设备采购项目结果公示",
+        "reason": "范围门不通过：执法记录仪，属执法装备而非证件链路。",
+        "industry": "identity"
+      },
+      {
+        "title": "电子行驶证国标发布 增设授权使用机制",
+        "reason": "范围门不通过：国标标的为机动车行驶证，非护照、身份证或 mDL，且发布日期仅写「近日」。",
+        "industry": "identity"
+      },
+      {
+        "title": "“这就完成了?”令人惊喜的通关速度快在哪里",
+        "reason": "时效门不通过：皇岗口岸新口岸于 2026-10-12 已正式启用「一地两检」，12-30 为回顾报道，超出 72 小时窗口。",
+        "industry": "identity"
+      },
+      {
+        "title": "United Kingdom airports where your face can now replace a passport scan",
+        "reason": "duplicate-of-2026-12-07-identity-01：英国 12 座机场非接触 eGate 扩至 Gatwick 与 Manchester 已发布，本条为换源。",
+        "industry": "identity"
+      },
+      {
+        "title": "Australians can now skip passport scans at London Heathrow",
+        "reason": "duplicate-of-2026-12-07-identity-01：同一英国非接触 eGate 部署，按旅客国籍角度换源。",
+        "industry": "identity"
+      },
+      {
+        "title": "Texas to Use Facial Biometrics for Virtual Driver’s License Renewals",
+        "reason": "duplicate-of-2026-12-24-identity-01：得州 TexasDLDirect 虚拟换证已发布。",
+        "industry": "identity"
+      },
+      {
+        "title": "India to require biometrics for first-time OCI card applicants in the US",
+        "reason": "duplicate-of-2026-12-24-identity-02：印度驻美首次 OCI 卡强制采集生物特征已发布。",
+        "industry": "identity"
+      },
+      {
+        "title": "NADRA warns against AI-generated, edited photos for ID cards and passports",
+        "reason": "动作门不通过：NADRA 与护照局联合消费提示，属申领材料合规警示，无九类动作与可核具体物。",
+        "industry": "identity"
+      },
+      {
+        "title": "NADRA Issues Strict Ban on AI and Altered Photos for Identity Documents",
+        "reason": "动作门不通过：同一 NADRA 照片警示换源，非标准版本或认证体系。",
+        "industry": "identity"
+      },
+      {
+        "title": "Population register: seven new centres in Mauritania, civil-status extracts now fully digital",
+        "reason": "动作门不通过：毛里塔尼亚 ANRPTS 新增受理中心与民事证明电子化属受理点扩张，未给设备台数、供应商或载体形态变化。",
+        "industry": "identity"
+      },
+      {
+        "title": "Saudi Arabia's Riyadh Airport Introduces Biometric E-Passport Gates for Seamless Travel",
+        "reason": "动作门不通过：利雅得机场电子护照闸机原文无可核发布日期、闸机数量与供应商，无法核定 72 小时窗口与具体物。",
+        "industry": "identity"
+      },
+      {
+        "title": "Fingerprint, photo mandatory to obtain passports for children aged 12 years and above",
+        "reason": "动作门不通过：沙特护照局要求 12 岁以上儿童采指纹属申领资格与材料要求，非形态或机制变化。",
+        "industry": "identity"
+      },
+      {
+        "title": "Albania State Police AFIS Papillon 9 biometric stations tender appeal",
+        "reason": "范围门不通过：警察刑侦 AFIS 指纹库与现场执法采集终端，非三类公民凭证的签发或核验链路，且未核到申诉裁决日期。",
+        "industry": "identity"
+      },
+      {
+        "title": "Despite Disputes: How Did West Africa Get Ahead of the Maghreb on Freedom of Movement?",
+        "reason": "时效门不通过：西共体生物身份证跨境通行决定锚点 12-13 峰会，已超 72 小时，且为评论梳理。",
+        "industry": "identity"
+      },
+      {
+        "title": "State Secretary Sofiane Chaib Details Consular Modernization and Support for Diaspora",
+        "reason": "动作门不通过：阿尔及利亚领事两年换发超百万本生物护照属服务量盘点，无载体形态或设备变化。",
+        "industry": "identity"
+      },
+      {
+        "title": "UK airports where your face can now replace a passport scan (thebusinessinvestor)",
+        "reason": "duplicate-of-2026-12-07-identity-01：英国 12 机场非接触 eGate 换源。",
+        "industry": "identity"
+      },
+      {
+        "title": "Pick Persona for App IDV, Entrust for Browser Onboarding",
+        "reason": "动作门不通过：采购比较指南与价格盘点，非新的标准发布或认证等级新增事件。",
+        "industry": "identity"
+      },
+      {
+        "title": "Closure of the Keesing Platform",
+        "reason": "时效门不通过：Keesing Platform 关停公告发布于 12-23，已超 72 小时，且非凭证形态事件。",
+        "industry": "identity"
+      },
+      {
+        "title": "IDEMIA Secure Transactions wins Best eSIM Solution at MVNO Nation Global Awards 2026",
+        "reason": "范围门与时效门不通过：eSIM 奖项归电信链路，且发布 12-23 超窗。",
+        "industry": "identity"
+      },
+      {
+        "title": "NIST Initiates Effort to Help Distinguish Deepfakes From Real Evidence",
+        "reason": "范围门与时效门不通过：司法证据深伪鉴别项目，12-17 发布超窗且非三类凭证规范。",
+        "industry": "identity"
+      },
+      {
+        "title": "CBP Seeks Cameras That Can Photograph Passengers in Three Rows at Land Exits",
+        "reason": "动作门不通过：CBP 征集供应商意见（RFI）非授标，且发布 12-22 超窗。",
+        "industry": "identity"
+      },
+      {
+        "title": "Japan Suspends Online Passport Applications After Unauthorized Access",
+        "reason": "范围门不通过：未经授权访问导致线上申请暂停属安全事件，且 12-22 超窗。",
+        "industry": "identity"
+      },
+      {
+        "title": "Entrust buys PlainID for $250M (估算报道)",
+        "reason": "范围门不通过：同一 AI 智能体授权软件并购，标的与护照、身份证、mDL 链路无关。",
+        "industry": "identity"
+      }
+    ],
+    "failedSources": [],
+    "costUsd": 0,
+    "migrated": false
+  },
+  {
     "date": "2026-12-30",
     "startedAt": "2026-12-30T02:30:45+08:00",
     "durationMs": 260960,
