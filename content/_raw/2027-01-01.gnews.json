@@ -1,0 +1,44 @@
+{
+  "fetchedAt": "2026-12-31T17:50:42.724Z",
+  "fetchedFor": "2027-01-01",
+  "proxy": "http://127.0.0.1:7897",
+  "note": "线索级数据：gnewsLink 不是原文 URL，sourceHost 只是站点域名。补位任务须自行定位原文再 WebFetch 核对，时效以事件发生时间为准。",
+  "stats": {
+    "queries": 6,
+    "ok": 0,
+    "failed": 6,
+    "parsed": 0,
+    "kept": 0,
+    "pruned": 0,
+    "deduped": 0,
+    "windowHours": 72,
+    "items": 0
+  },
+  "items": [],
+  "errors": [
+    {
+      "query": "telecom operator acquisition OR merger when:7d",
+      "error": "Command failed: curl -sSL --compressed --max-time 20 -x http://127.0.0.1:7897 -A Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36 https://news.google.com/rss/search?q=telecom+operator+acquisition+OR+merger+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen\ncurl: (35) schannel: failed to receive handshake, SSL/TLS connection failed\r\n"
+    },
+    {
+      "query": "\"SIM card\" supply OR tender OR award when:7d",
+      "error": "Command failed: curl -sSL --compressed --max-time 20 -x http://127.0.0.1:7897 -A Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36 https://news.google.com/rss/search?q=%22SIM+card%22+supply+OR+tender+OR+award+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen\ncurl: (35) schannel: failed to receive handshake, SSL/TLS connection failed\r\n"
+    },
+    {
+      "query": "eSIM OR RSP launch operator when:7d",
+      "error": "Command failed: curl -sSL --compressed --max-time 20 -x http://127.0.0.1:7897 -A Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36 https://news.google.com/rss/search?q=eSIM+OR+RSP+launch+operator+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen\ncurl: (35) schannel: failed to receive handshake, SSL/TLS connection failed\r\n"
+    },
+    {
+      "query": "operator regulatory approval OR deal eSIM when:7d",
+      "error": "Command failed: curl -sSL --compressed --max-time 20 -x http://127.0.0.1:7897 -A Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36 https://news.google.com/rss/search?q=operator+regulatory+approval+OR+deal+eSIM+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen\ncurl: (35) schannel: failed to receive handshake, SSL/TLS connection failed\r\n"
+    },
+    {
+      "query": "card issuing OR acquiring contract awarded when:7d",
+      "error": "Command failed: curl -sSL --compressed --max-time 20 -x http://127.0.0.1:7897 -A Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36 https://news.google.com/rss/search?q=card+issuing+OR+acquiring+contract+awarded+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen\ncurl: (35) schannel: failed to receive handshake, SSL/TLS connection failed\r\n"
+    },
+    {
+      "query": "national ID OR passport tender awarded when:7d",
+      "error": "Command failed: curl -sSL --compressed --max-time 20 -x http://127.0.0.1:7897 -A Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36 https://news.google.com/rss/search?q=national+ID+OR+passport+tender+awarded+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen\ncurl: (35) schannel: failed to receive handshake, SSL/TLS connection failed\r\n"
+    }
+  ]
+}

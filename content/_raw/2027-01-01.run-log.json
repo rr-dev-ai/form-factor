@@ -1,0 +1,211 @@
+{
+  "fetchedFor": "2027-01-01",
+  "startedAt": "2027-01-01T01:50:33+08:00",
+  "finishedAt": "2027-01-01T01:55:11+08:00",
+  "gate": {
+    "index": "content/_raw/2027-01-01.index.json",
+    "fetchedFor": "2027-01-01",
+    "itemCount": 107,
+    "passed": true,
+    "checkedAt": "2027-01-01T01:50:33+08:00"
+  },
+  "matrix": {
+    "counted": 0,
+    "dropped": {
+      "published": 0,
+      "outOfWindow": 0,
+      "noDate": 15,
+      "lowConfidence": 92
+    },
+    "gap": [
+      "apac",
+      "cis",
+      "mena",
+      "europe",
+      "north-america",
+      "latam",
+      "africa"
+    ],
+    "cellGap": [],
+    "industryGap": [
+      "banking",
+      "telecom",
+      "identity"
+    ],
+    "industryGapDetail": "banking 7/7、telecom 7/7、identity 7/7 区域为空",
+    "note": "matrix.json 未落盘，三层缺口以 build-matrix.mjs stdout 为准",
+    "at": "2027-01-01T01:50:42+08:00"
+  },
+  "dedup": {
+    "indexUrlsChecked": 107,
+    "recentPublishedHeadlines": [
+      "2026-12-28-banking-01 央行34号公告重构预付卡发行与受理规则",
+      "2026-12-28-telecom-01 stc 以 5.75 亿美元收购约旦运营商 Umniah 96% 股权",
+      "2026-12-29-identity-01 中国香港口岸开放「智通行」登记，车内人脸核验 1 月启用",
+      "2026-12-30-identity-01 德阳警方 49.98 万元采购六型出入境自助受理与发证设备",
+      "2026-12-30-identity-02 日喀则桑珠孜警方 18.8 万元成交户籍窗口采集终端",
+      "2026-12-30-identity-03 美国 TSA 推出手机 PreCheck 数字证件，无感通道扩至 65 座机场",
+      "2026-12-31-identity-01 丹东港边检站限价 84.45 万元采购证件阅读机与生物采集终端"
+    ],
+    "recentSupplementsChecked": [
+      "2026-12-29.supplement.json（1 条）",
+      "2026-12-30.supplement.json（7 条）",
+      "2026-12-31.supplement.json 不存在"
+    ],
+    "droppedAsDuplicate": [
+      "TSA MyTSA PreCheck ID（2026-12-30 已发布）",
+      "SEPCO 90900 张 M2M SIM 框架协议（2026-12-30.supplement.json 已收）",
+      "广州市 2026 年度社保卡制作发行结果公告（2026-12-26 已处理）",
+      "中国香港 CorpID 试点（2026-12-31 index 已标注且已发）",
+      "菲律宾 40 台电子闸机、韩国仁川 16 台人脸识别闸机（2026-12-30 已发 / 已排除）",
+      "马来西亚 FDID 外国旅客生物识别编号（2026-12-30.supplement.json 已收同线）"
+    ]
+  },
+  "phases": [
+    {
+      "phase": "R0-gnews",
+      "queryCount": 1,
+      "queries": [
+        "node scripts/fetch-gnews.mjs 2027-01-01"
+      ],
+      "basedOn": "R0 固定轮，不看缺口",
+      "result": "6 组 Google News RSS 全部因代理 TLS 握手失败（curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed，代理 127.0.0.1:7897），written items=0，gnewsLink 未写入任何候选 url。按任务规则跳过，不阻断。",
+      "at": "2027-01-01T01:50:52+08:00"
+    },
+    {
+      "phase": "R0-telco-watchlist",
+      "queryCount": 6,
+      "queries": [
+        "运营商并购与监管批准（2026-12-29 至 2027-01-01）",
+        "实体 SIM 卡采购 / 供货订单 / 招标预告（含补货）",
+        "eSIM 与 RSP 平台商用、SGP.32 落地",
+        "运营商与卡商集采中标",
+        "卡商与运营方长期供货协议",
+        "替代材料 SIM（纸基 / 再生料）规模替换"
+      ],
+      "basedOn": "R0 固定轮电信主题清单，必执行项，不因缺口变化而跳过；会话压缩后按主题回溯记账，未保留逐字 query 文本",
+      "result": "电信主题定向检索，剔除旅游 eSIM、SIM-only 资费、频谱与光纤资产、渠道合作、纯 ESG 统计及近三天已发/已收事件线。R0 线索上限 30 条内，最终 0 条入选 supplement。",
+      "at": "2027-01-01T01:51:12+08:00"
+    },
+    {
+      "phase": "R1",
+      "queryCount": 6,
+      "queries": [
+        "按 gaps 七区 + 链路环节产品词的区域锚定检索（分组 1）",
+        "按 gaps 七区 + 链路环节产品词的区域锚定检索（分组 2）",
+        "按 gaps 七区 + 链路环节产品词的区域锚定检索（分组 3）",
+        "按 gaps 七区 + 链路环节产品词的区域锚定检索（分组 4）",
+        "按 gaps 七区 + 链路环节产品词的区域锚定检索（分组 5）",
+        "按 gaps 七区 + 链路环节产品词的区域锚定检索（分组 6）"
+      ],
+      "basedOn": "build-matrix.mjs 输出 gaps 七区（apac/cis/mena/europe/north-america/latam/africa），cellGaps 为空，按区发 query；会话压缩后按主题回溯记账，未保留逐字 query 文本",
+      "result": "跨三行业区域锚定摸底，元旦假期导致窗内一手事件稀少；多数命中为聚合站旧文、旅游 eSIM、资费促销或已在 index 标注条目。0 条入选。",
+      "at": "2027-01-01T01:51:22+08:00"
+    },
+    {
+      "phase": "R2",
+      "queryCount": 5,
+      "queries": [
+        "监管机构与国有运营商定向检索",
+        "本地收单与制卡厂、证件局、芯片厂定向检索",
+        "发卡处理商（CorServ / Velera / Marqeta / Fiserv / FIME / Enfuce）定向检索",
+        "通稿发布页（PRNewswire / BusinessWire / GlobeNewswire）一手项目落地稿",
+        "GlobalFinTechSeries / Finopotamus 长尾卡项目落地稿"
+      ],
+      "basedOn": "R1 按区域+产品词盲区明显，改按具体主体与发卡处理商/通稿发布页检索；会话压缩后按主题回溯记账，未保留逐字 query 文本",
+      "result": "捞到年度回顾与通稿类线索，其中 Handwave 掌纹支付平台进入后续深挖；TSA 数字证件已发布剔除。1 条最终入选（Handwave）。",
+      "at": "2027-01-01T01:51:32+08:00"
+    },
+    {
+      "phase": "R3",
+      "queryCount": 6,
+      "queries": [
+        "licitación / adjudicación（西班牙语采购术语）",
+        "licitação / edital（葡语采购术语）",
+        "مناقصة / ترسية（阿拉伯语采购术语）",
+        "appel d'offres / marché（法语采购术语）",
+        "тендер / закупка（俄语采购术语）",
+        "Ausschreibung / Vergabe / Tenders Electronic Daily（德语与 TED）"
+      ],
+      "basedOn": "R1/R2 显示英文商业媒体窗内一手采购稿稀少，转入当地语言官方采购术语；会话压缩后按主题回溯记账，未保留逐字 query 文本",
+      "result": "波兰波兹南 TED 909146-2026 SIM/eSIM 招标、奇瑞智科 W17EV TBox SIM 采购、SEPCO 90900 张 M2M SIM（已收）等进入候选；多数为超窗或聚合页。2 条最终入选。",
+      "at": "2027-01-01T01:51:44+08:00"
+    },
+    {
+      "phase": "R4",
+      "queryCount": 3,
+      "queries": [
+        "biometricupdate / idtechwire / paymentscardsandmobile 独家与深度报道",
+        "mobileworldlive / telecomreview* / dplnews / mobiletime 独家与深度报道",
+        "fintechnews* / paymentsindustryintelligence 独家与深度报道"
+      ],
+      "basedOn": "R3 官方采购面仅覆盖电信与部分身份，转向行业垂直媒体找独家或深度报道；另 WebFetch 直读 3 个归档页；会话压缩后按主题回溯记账，未保留逐字 query 文本",
+      "result": "归档页与垂直媒体报道多为 12-28 及更早，或已发布/已排除事件线（香港 CorpID、菲律宾 40 闸机、仁川 16 闸机、Kenya Miru 选举技术）。0 条直接入选。",
+      "at": "2027-01-01T01:51:59+08:00"
+    },
+    {
+      "phase": "R5",
+      "queryCount": 3,
+      "queries": [
+        "\"30 December 2026\" OR \"31 December 2026\" \"SGP.32\" OR \"iSIM\" OR \"eIM\" OR \"eSIM orchestration\"",
+        "\"30 December 2026\" OR \"31 December 2026\" \"mDL issuance\" OR \"verifiable credential\" OR \"age assurance\" OR \"quantum-safe card\"",
+        "\"30 December 2026\" OR \"31 December 2026\" \"PCI MPoC\" OR \"SoftPOS\" certification OR \"eco-SIM\" OR \"paper-based SIM\""
+      ],
+      "basedOn": "R4 垂直媒体缺少新兴形态与认证节点，改用尚未成为通用词的表述检索；第三组 WebSearch 返回空结果",
+      "result": "主要返回 SGP.32 指南页、NIST VDC 博客、Federal Reserve FAQ、后量子匿名凭证论文、SoftPOS/MPoC 科普页，无窗内硬命中。0 条入选。",
+      "at": null,
+      "note": "会话压缩发生在本轮结束计时调用处，未捕获 R5 结束的实测时刻；不估时间。"
+    },
+    {
+      "phase": "R6",
+      "queryCount": 4,
+      "queries": [
+        "\"30 de diciembre de 2026\" OR \"31 de diciembre de 2026\" licitación OR adjudicación \"tarjetas SIM\" OR eSIM OR \"tarjetas bancarias\" OR DNI",
+        "\"30 ديسمبر 2026\" OR \"31 ديسمبر 2026\" مناقصة OR ترسية \"بطاقات SIM\" OR \"بطاقات بنكية\" OR \"الهوية الرقمية\"",
+        "\"30 декабря 2026\" OR \"31 декабря 2026\" тендер OR закупка \"SIM-карт\" OR \"банковских карт\" OR \"удостоверений личности\"",
+        "\"30. Dezember 2026\" OR \"31. Dezember 2026\" Ausschreibung OR Vergabe \"SIM-Karten\" OR eSIM OR Personalausweise OR \"Kartenzahlung\""
+      ],
+      "basedOn": "R1–R5 在 cis、mena、africa 与拉美本地媒体结果薄弱，R6 换本地语言与本地媒体重试，未原样重发",
+      "result": "命中埃及 NTRA 海外 eSIM（ArabHardware + Maspero 原文核对）、波兰 TED、奇瑞 TBox SIM 与若干采购聚合页；印度 PIB SIM binding 发布于 12-10 超窗，巴基斯坦 PTA SIM 核验 12-18 超窗且非形态变化，PhilGEPS BARMM SIM 12-05 超窗，SEPCO 已收。1 条首次入选（埃及 NTRA），另 2 条采购与 R3 候选重合。",
+      "at": "2027-01-01T01:53:27+08:00"
+    },
+    {
+      "phase": "deep-dive",
+      "queryCount": 6,
+      "queries": [
+        "\"December 30, 2026\" OR \"December 31, 2026\" \"mDL\" OR \"digital ID\" OR \"passport\" OR \"e-gate\" OR \"biometric\" issuance OR contract OR deployment",
+        "\"December 30, 2026\" OR \"December 31, 2026\" \"card issuing\" OR \"card personalization\" OR \"EMV\" OR \"SoftPOS\" OR \"POS terminal\" launch OR contract OR certification",
+        "\"30 de diciembre de 2026\" OR \"31 de diciembre de 2026\" OR \"29 de diciembre de 2026\" \"emisión de tarjetas\" OR \"personalización de tarjetas\" OR \"terminales POS\" OR \"adquirencia\"",
+        "\"30 December 2026\" OR \"31 December 2026\" OR \"29 December 2026\" \"card issuance\" OR \"issuing processor\" OR \"acquiring\" OR \"payment terminal\" OR \"tokenisation\" bank",
+        "\"Disitrek\" \"IN Smart Identity\" pasaporte México 2026 Contrato",
+        "\"Dec. 30, 2026\" OR \"Dec. 31, 2026\" \"PRNewswire\" OR \"Business Wire\" card issuing OR EMV OR tokenization OR \"digital ID\" OR eSIM OR SIM"
+      ],
+      "basedOn": "R6 与 R2/R4 已露出墨西哥电子护照、Visa/EMV 受理、ID Tech Digest 三条方向，逐条 WebFetch 打开原文核对日期、数字与涉及方",
+      "result": "WebFetch 核验并采纳 La Jornada + El CEO（墨西哥 SRE 电子护照授标）、Maspero + ArabHardware（埃及 NTRA eSIM）、eutenders.initask.com（TED 909146-2026）、youzhicai.com（奇瑞 W17EV TBox SIM）、PRNewswire UK（Handwave）。核验后剔除：CBN 尼日利亚发卡/收单份额上限（原文 12-18、原始通函 6-15）、Mastercard SCOF 替代 M4M（Checkout 支持页 3 months ago）、Suprema PAD Level 2（原文 12-28 且认证 7-16）、NADRA 指纹替代期限（原文 12-28、表态 12-27）、DigiYatra 1.25 亿次服务量盘点、SEALSQ 通用后量子芯片、Metaplanet/BASIS 加密卡营销。",
+      "at": "2027-01-01T01:55:11+08:00"
+    }
+  ],
+  "supplement": {
+    "file": "content/_raw/2027-01-01.supplement.json",
+    "itemCount": 5,
+    "byIndustry": {
+      "telecom": 3,
+      "identity": 1,
+      "banking": 1
+    },
+    "byRegion": {
+      "mena": 1,
+      "europe": 2,
+      "apac": 1,
+      "latam": 1
+    },
+    "uncoveredGaps": {
+      "regions": [
+        "cis",
+        "north-america",
+        "africa"
+      ],
+      "industryRegions": "banking 在 apac/cis/mena/latam/africa 仍空；identity 在 apac/cis/mena/europe/north-america/africa 仍空；telecom 在 cis/north-america/africa 仍空"
+    }
+  }
+}
