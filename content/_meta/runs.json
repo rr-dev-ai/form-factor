@@ -1,5 +1,727 @@
 [
   {
+    "date": "2027-01-02",
+    "startedAt": "2027-01-02T02:32:41+08:00",
+    "durationMs": 5331742,
+    "fetched": 21,
+    "afterDedup": 129,
+    "passed": 5,
+    "published": 5,
+    "industries": {
+      "banking": {
+        "fetched": 6,
+        "afterDedup": 26,
+        "passed": 0,
+        "published": 0
+      },
+      "telecom": {
+        "fetched": 8,
+        "afterDedup": 59,
+        "passed": 2,
+        "published": 2
+      },
+      "identity": {
+        "fetched": 4,
+        "afterDedup": 44,
+        "passed": 3,
+        "published": 3
+      }
+    },
+    "regions": [
+      "apac",
+      "europe",
+      "africa"
+    ],
+    "missing": [
+      "cis",
+      "mena",
+      "north-america",
+      "latam"
+    ],
+    "candidates": 5,
+    "pooled": 0,
+    "fallback": false,
+    "conflicts": [],
+    "supplement": {
+      "triggered": true,
+      "items": 4,
+      "sources": [
+        "apac",
+        "cis",
+        "mena",
+        "europe",
+        "north-america",
+        "latam",
+        "africa"
+      ]
+    },
+    "rejected": [
+      {
+        "title": "Will 2027 be a tipping point for biometrics?",
+        "reason": "归 identity 且为生物识别年度展望观点，无卡栈动作与可核具体物，本行业不收。",
+        "industry": "banking"
+      },
+      {
+        "title": "Ecuador cyberattack halts national ID and passport issuance as registry denies data breach",
+        "reason": "归 identity，系国家身份证与护照签发系统网络攻击，属数据泄露与签发中断，范围门不通过。",
+        "industry": "banking"
+      },
+      {
+        "title": "Snap agrees to assess Snapchat users’ ages in 39 US jurisdictions",
+        "reason": "归 identity，属社交平台年龄核验和解，不在支付凭证链路。",
+        "industry": "banking"
+      },
+      {
+        "title": "Opinion: 'No signal'? No problem! Satellite phones are killing a favorite suspense movie gimmick",
+        "reason": "归 telecom 且为卫星电话评论，不涉及支付凭证链路。",
+        "industry": "banking"
+      },
+      {
+        "title": "2026 in Review: SpaceX disrupts like no other",
+        "reason": "归 telecom 且为年度回顾，不涉及支付凭证链路。",
+        "industry": "banking"
+      },
+      {
+        "title": "Deep AI Rollouts Expose Readiness Gaps Locked in Before 2022",
+        "reason": "AI 部署准备度观点稿，无卡体、发卡系统、受理终端或卡组织规则变化，范围门与动作门均不通过。",
+        "industry": "banking"
+      },
+      {
+        "title": "Businesses Look to Turn Everyday Payments Into New Revenue in 2027",
+        "reason": "2027 年支付创收趋势展望，无具名主体与可核事件，动作门不通过。",
+        "industry": "banking"
+      },
+      {
+        "title": "New AI Tools Could Cut Bank Costs and Speed Up Security Fixes",
+        "reason": "银行 AI 降本观点稿，不触及发卡、制卡、令牌化或受理机制，范围门不通过。",
+        "industry": "banking"
+      },
+      {
+        "title": "CFOs Put Customer Demand Ahead of Internal Wish Lists",
+        "reason": "CFO 调研与观点稿，无凭证链路具体物，范围门不通过。",
+        "industry": "banking"
+      },
+      {
+        "title": "FinTechs Like Credit Unions More Than Their Onboarding Process",
+        "reason": "信用社入会流程体验评论，不涉及卡体或支付受理机制，范围门不通过。",
+        "industry": "banking"
+      },
+      {
+        "title": "Florida Tells Local Governments to Accept Electronic Payments",
+        "reason": "WebFetch 核实：佛州 2026 年第 169 号法自 1 月 1 日要求地方政府接受电子付款，主体是政府收款渠道与对账，未改变卡体、发卡、令牌化或受理终端形态，范围门不通过；文中转引的 Visa 美国服务费新规原公告为 2026-11-13，另按超窗拦。",
+        "industry": "banking"
+      },
+      {
+        "title": "NYC Puts Curbs on Debt Collector Contact With Borrowers",
+        "reason": "债务催收接触限制属信贷催收监管，不在支付凭证链路，范围门不通过。",
+        "industry": "banking"
+      },
+      {
+        "title": "New Unemployment Claims Creep Up but Remain Near Historic Low",
+        "reason": "美国失业申请宏观统计，与凭证载体无关，范围门不通过。",
+        "industry": "banking"
+      },
+      {
+        "title": "Anthropic Blocks Breaches Resembling Hack at Google",
+        "reason": "AI 安全事件，不涉及支付凭证载体或受理机制，范围门不通过。",
+        "industry": "banking"
+      },
+      {
+        "title": "AI Hardware Devices Could Take Center Stage in 2027",
+        "reason": "AI 硬件趋势展望，无支付卡或收单终端具体物，范围门不通过。",
+        "industry": "banking"
+      },
+      {
+        "title": "FCC autoriza a Starcloud desplegar un Centro de Datos en el espacio",
+        "reason": "归 telecom，FCC 批准太空数据中心，与支付凭证链路无关。",
+        "industry": "banking"
+      },
+      {
+        "title": "Ghana’s 2026 macro stability good, government must improve living standards – PIED",
+        "reason": "加纳宏观经济与民生评论，与凭证载体无关，范围门不通过。",
+        "industry": "banking"
+      },
+      {
+        "title": "GTA to introduce electronic licensing for tourism establishments in 2027",
+        "reason": "归 identity，属旅游经营电子牌照，不在支付凭证链路。",
+        "industry": "banking"
+      },
+      {
+        "title": "Property rate collection goes cashless in 2027 – Ministry",
+        "reason": "加纳地方政府 12-29 指令要求 2027 年房产税经各区议会指定电子平台（Mobile Money／银行转账）缴纳、停收现金；改的是税费收缴渠道，批准平台与操作细则要到 2027 年 1 月才公布，未改变卡体、发卡、令牌化或受理终端形态，范围门不通过。",
+        "industry": "banking"
+      },
+      {
+        "title": "How SAFE4ALL is strengthening climate resilience in Africa",
+        "reason": "气候韧性项目报道，与支付凭证载体无关，范围门不通过。",
+        "industry": "banking"
+      },
+      {
+        "title": "The gold that built confidence, and a cedi that found its footing: Ghana’s economic story",
+        "reason": "加纳黄金与塞地宏观经济评论，与凭证载体无关，范围门不通过。",
+        "industry": "banking"
+      },
+      {
+        "title": "内蒙古电力鄂尔多斯供电分公司2027年SIM卡租赁服务框架协议采购（二次）成交结果公示",
+        "reason": "属 telecom 的实体 SIM 卡采购与框架租赁，按 AGENTS.md「采购与订单」归电信编辑，本行业不收。",
+        "industry": "banking"
+      },
+      {
+        "title": "保定市社会保障卡居民服务「一卡通」特色民生服务与一体化保障项目中标候选人公示",
+        "reason": "WebFetch 核实原文发布于 2026-12-29 15:08:45，早于 72 小时窗口下界 2026-12-30 02:30；且仅为第一中标候选人（河北广电网络集团保定有限公司 1040 万元）而非最终定标，标的主要是四项「一卡通」民生场景信息化建设加 1 年发卡技术服务，无卡量、卡型或制卡设备，补位 gateNote 预警按默认刷。",
+        "industry": "banking"
+      },
+      {
+        "title": "Generic Identity Verification Service (GIDV)（英国内政部 1.75 亿英镑生物识别身份验证服务意向征集）",
+        "reason": "归 identity，且属意向征集（EOI）而非授标，无承接方与最低业务量，本行业不收。",
+        "industry": "banking"
+      },
+      {
+        "title": "ASSA ABLOY Completes Sale of HID’s PKI Business to Vista Equity Partners",
+        "reason": "归 identity，标的为 IdenTrust/HydrantID/ZeroSSL 数字证书 PKI 业务，非支付凭证载体或制卡环节，本行业不收。",
+        "industry": "banking"
+      },
+      {
+        "title": "Updates to Visa service fee requirements for consumer debit and prepaid cards for US-based merchants",
+        "reason": "Visa 美国消费税/服务费规则（单笔固定不超过 10 美元，2027-01-23 税务类、2027-04-30 其余类别生效）虽落在卡组织规则范围，但摩根大通客户通告 P2026.2419 显示原公告发布于 2026-11-13，早于窗口下界 2026-12-30 02:30；PYMNTS 12-31 仅为二次提及，按超窗拦。",
+        "industry": "banking"
+      },
+      {
+        "title": "Will 2027 be a tipping point for biometrics?",
+        "reason": "范围门不过：生物识别年度展望评论，不落三条凭证链路的载体、签发、分发或受理；当日已由身份行业池同期处理。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Ecuador cyberattack halts national ID and passport issuance as registry denies data breach",
+        "reason": "范围门不过：身份证与护照签发系统受网络攻击，属身份链路与数据泄露，非电信 SIM/eSIM 载体或鉴权机制；已由身份行业池处理。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Snap agrees to assess Snapchat users' ages in 39 US jurisdictions",
+        "reason": "范围门不过：社交平台年龄评估司法和解，不属凭证载体或受理终端形态变化；已由身份行业池处理。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Opinion: 'No signal'? No problem! Satellite phones are killing a favorite suspense movie gimmick",
+        "reason": "范围门与动作门不过：卫星电话影视角色的观点评论，无 SIM 载体、RSP 或鉴权机制变化。",
+        "industry": "telecom"
+      },
+      {
+        "title": "2026 in Review: SpaceX disrupts like no other",
+        "reason": "范围门与动作门不过：SpaceX 年度回顾评论，星座与发射运力不落凭证载体环节，无可核动作。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Deep AI Rollouts Expose Readiness Gaps Locked in Before 2022",
+        "reason": "范围门不过：银行 AI 落地准备度评论，非发卡、收单或令牌化机制；已由银行业池同期处理。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Businesses Look to Turn Everyday Payments Into New Revenue in 2027",
+        "reason": "范围门不过：支付增值收入展望，无 POS、发卡或清算规则变化；已由银行业池处理。",
+        "industry": "telecom"
+      },
+      {
+        "title": "New AI Tools Could Cut Bank Costs and Speed Up Security Fixes",
+        "reason": "范围门不过：银行 AI 安全工具综述；已由银行业池处理。",
+        "industry": "telecom"
+      },
+      {
+        "title": "CFOs Put Customer Demand Ahead of Internal Wish Lists",
+        "reason": "范围门不过：CFO 调查评论，与凭证载体无关；已由银行业池处理。",
+        "industry": "telecom"
+      },
+      {
+        "title": "FinTechs Like Credit Unions More Than Their Onboarding Process",
+        "reason": "范围门不过：信用社开户流程评论；已由银行业池处理。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Florida Tells Local Governments to Accept Electronic Payments",
+        "reason": "范围门不过：地方政府电子支付要求，不落发卡、收单终端或清算规则；已由银行业池处理。",
+        "industry": "telecom"
+      },
+      {
+        "title": "NYC Puts Curbs on Debt Collector Contact With Borrowers",
+        "reason": "范围门不过：债务催收联络限制，与凭证载体无关；已由银行业池处理。",
+        "industry": "telecom"
+      },
+      {
+        "title": "New Unemployment Claims Creep Up but Remain Near Historic Low",
+        "reason": "范围门不过：宏观经济数据；已由银行业池处理。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Anthropic Blocks Breaches Resembling Hack at Google",
+        "reason": "范围门不过：AI 安全事件，与凭证载体无关；已由银行业池处理。",
+        "industry": "telecom"
+      },
+      {
+        "title": "AI Hardware Devices Could Take Center Stage in 2027",
+        "reason": "范围门不过：AI 硬件趋势预测；已由银行业池处理。",
+        "industry": "telecom"
+      },
+      {
+        "title": "FCC autoriza a Starcloud desplegar un Centro de Datos en el espacio",
+        "reason": "范围门不过：FCC 批准太空数据中心部署，属轨道与算力设施，非 SIM/eSIM 载体或鉴权链。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Ghana’s 2026 macro stability good, government must improve living standards – PIED",
+        "reason": "范围门不过：宏观经济与民生政策点评；已由银行业池处理。",
+        "industry": "telecom"
+      },
+      {
+        "title": "GTA to introduce electronic licensing for tourism establishments in 2027",
+        "reason": "范围门不过：旅游经营牌照电子化，非三条凭证链路；已由身份行业池处理。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Property rate collection goes cashless in 2027 – Ministry",
+        "reason": "范围门不过：房产税无现金征收，不落发卡或收单终端机制；已由银行业池处理。",
+        "industry": "telecom"
+      },
+      {
+        "title": "How SAFE4ALL is strengthening climate resilience in Africa",
+        "reason": "范围门不过：气候韧性项目成果；已由银行业池处理。",
+        "industry": "telecom"
+      },
+      {
+        "title": "The gold that built confidence, and a cedi that found its footing: Ghana’s economic story",
+        "reason": "范围门不过：加纳经济年度回顾；已由银行业池处理。",
+        "industry": "telecom"
+      },
+      {
+        "title": "保定市社会保障卡居民服务「一卡通」特色民生服务与一体化保障项目中标候选人公示",
+        "reason": "已由银行业池同期处理：标的为社保卡「一卡通」场景建设与 1 年发卡技术服务，非 SIM 载体；12-29 发布且仅中标候选人公示，超 72 小时。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Generic Identity Verification Service (GIDV)（英国内政部 1.75 亿英镑生物识别身份验证服务意向征集）",
+        "reason": "已由身份行业池同期处理：EOI 意向征集无承接方与最低业务量，且非电信链路。",
+        "industry": "telecom"
+      },
+      {
+        "title": "ASSA ABLOY Completes Sale of HID’s PKI Business to Vista Equity Partners",
+        "reason": "已由身份行业池同期处理：标的为数字证书 PKI 业务，非电信 SIM/eSIM 载体。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Axtel founder regains control after nearly 86% of shares tendered in takeover bid",
+        "reason": "范围门不过：Controladora Axtel 与 Axtel 主营企业光纤与 ICT 网络服务（5.5 万公里光纤、Alestra/Axnet），2018–19 年已出售住宅移动业务，标的不落 SIM/eSIM 载体、签发、分发或受理环节；虽控制权易手且价格可核，仍按范围门拦。",
+        "industry": "telecom"
+      },
+      {
+        "title": "PT Telkom Indonesia Form 6-K: Signing of Merger Agreement Between PT Telkom Akses and PT Infrastruktur Telekomunikasi Indonesia",
+        "reason": "范围门不过：12-31 签署的合并协议标的为接入网、铁塔、IP 无线与海缆基础设施子公司，不属凭证载体或运营商发卡分发环节；延续 12-31 同口径。",
+        "industry": "telecom"
+      },
+      {
+        "title": "MTN Nigeria acquisition of MAFAB Communications spectrum licences (N754bn)",
+        "reason": "范围门不过：标的为 2.1GHz FDD 与 3.5GHz TDD 全国频谱牌照（NCC 12-30 最终批准），频谱事项不落凭证载体。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Croatian Telecom absorbs HT holding after Zagreb court entry",
+        "reason": "并购门不过：12-31 萨格勒布法院登记是同一集团内部控股层吸收合并，控制权未易手；无交易金额或监管批准节点，仅 250 万移动用户规模一项可核。",
+        "industry": "telecom"
+      },
+      {
+        "title": "西班牙电信完成物流业务部门出售 交易估值约1亿欧元",
+        "reason": "范围门不过：Zeleris 是为手机、路由器与 SIM 卡提供物流分销、回收与售后的服务商，标的是物流公司而非运营商、卡商或 RSP，不属凭证载体本身。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Etisalat斥资8500万美元入股伊拉克运营商iQ",
+        "reason": "并购门不过：仅认购 25% 少数股权、控制权未易手，增持至 51% 为 2028 年看涨期权；12-17 已按同口径拦下。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Egypt to offer eSIMs to citizens abroad through carrier apps",
+        "reason": "动作门不过：NTRA 12-30 措施拟经运营商 App 向海外埃及人发 eSIM，但未给具名运营商、生效日、卡型与资费，数据套餐仍在研究；01-01 已按同口径拦。",
+        "industry": "telecom"
+      },
+      {
+        "title": "国内首家！汇顶eSIM方案获全球双安全认证，赋能万物智联安全基石",
+        "reason": "时效门与动作门不过：页面 12-31 为聚合站更新时间，汇顶官网获奖稿 12-17 已发布同一 GSMA eSA 与 SOGIS CC EAL5+ 双认证，超 72 小时；12-30 已按同事件拦。",
+        "industry": "telecom"
+      },
+      {
+        "title": "T2 connects Atom EVs with eSim services",
+        "reason": "时效门不过：T2 与 Kama Atom 电动车 eSIM 集成原始节点为 2026-03-31，12-30 属旧稿再分发；12-25 已拦同 URL。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Safaricom Enables Digital eSIM Activation via OneApp Platform",
+        "reason": "动作门不过：12-31 Safaricom 在社交平台回复确认既有 OneApp 线上 eSIM 办理渠道，无新机制、规范版本、卡型或规模变化。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Semtech launches SGP.32 multi-profile eSIM for global IoT deployments",
+        "reason": "duplicate-of-2026-11-10-telecom-04：Semtech Smart Connectivity Premium 迁至 SGP.32、单一 SKU 配本地运营商 profile 已于 11-10 发布，12-30 页面为换源重发。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Beeline Kazakhstan extends Starlink Mobile access to iPhone users",
+        "reason": "范围门与动作门不过：D2D 服务扩展至 iOS 27.3 的 iPhone 13+ 属终端侧服务适配，未改 SIM 载体或网络鉴权链；01-01 已按同口径拦。",
+        "industry": "telecom"
+      },
+      {
+        "title": "India plans mandatory SIM binding for WhatsApp and Telegram by December 2026",
+        "reason": "duplicate-of-2026-11-17-telecom-01：印度 DoT 2025-11-28 SIM 绑定指令的 12-31 合规节点换源报道，核心机制未变。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Russia to Mandate Biometrics for Online SIM Sales",
+        "reason": "duplicate-of-2026-11-17-telecom-02：俄数字发展部远程开卡生物识别与合格电子签名要求的 12-31 运营商系统改造期限报道，属同一政策延续。",
+        "industry": "telecom"
+      },
+      {
+        "title": "叙利亚SIM卡、eSIM与上网：游客实用指南（2027年）",
+        "reason": "duplicate-of-2026-12-25-telecom-01：12-28 叙利亚通信部宣布 Zain Syria 于 2027-01-01 接管 MTN Syria，属 12-25 已发布 Zain 中标并接管 MTN 用户同一交易的服务起始节点，且该页为旅游指南。",
+        "industry": "telecom"
+      },
+      {
+        "title": "2026年奇瑞智科W17EV项目TBox的SIM卡采购项目采购公告",
+        "reason": "范围门不过：采购范围实为车联网流量池管理、TBox 与 TSP 平台集成及流量结算服务，无卡量与金额，SIM 非实体卡集采本体；01-01 已拦同源公告。",
+        "industry": "telecom"
+      },
+      {
+        "title": "灵铝电信流量卡询价公告",
+        "reason": "时效门与规模不过：12-28 发布、12-31 报价截止，需求仅 4 张 NanoSIM 且无成交供应商。",
+        "industry": "telecom"
+      },
+      {
+        "title": "山东省福利彩票发行中心销售场所专线通讯项目（无线物联卡通讯费）结果公告（采购包1）",
+        "reason": "时效门与范围门不过：12-29 12:12 发布早于 72 小时截止，且主标的是专线通讯项目下的无线物联卡通讯费服务，SIM 非集采本体。",
+        "industry": "telecom"
+      },
+      {
+        "title": "常州市公安局2027年互联网流量采购项目中标(成交)结果公告",
+        "reason": "范围门不过：90 元/月为现有办公号码采购 2027 全年移动办公流量服务，非实体 SIM 卡集采本体。",
+        "industry": "telecom"
+      },
+      {
+        "title": "采购结果公示（2027年短信通道服务采购项目（自有码号重庆电信落地））",
+        "reason": "范围门不过：标的为自有码号在重庆电信落地的短信通道直连服务（0.036 元/条），不属 SIM 载体、RSP 或网络鉴权机制。",
+        "industry": "telecom"
+      },
+      {
+        "title": "网格化移动终端网络套餐服务项目中标公告",
+        "reason": "时效门与范围门不过：12-16 中标、12-31 仅为合同公告；1139 套手机卡流量套餐配套终端与定制 APP，主标的是套餐与终端服务。",
+        "industry": "telecom"
+      },
+      {
+        "title": "2027年合肥市公安局物联网卡流量租赁中标(成交)结果公告",
+        "reason": "时效门不过：12-24 发布早于 72 小时窗口，且标的为物联网卡流量租赁服务。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Pre-order Beside Wireless, the eSIM phone plan",
+        "reason": "范围门不过：每月 99 美元的 eSIM 手机资费套餐与 AI 代接服务，2027 年 1 月开服，未改变 eSIM 载体或 RSP 机制，属资费与产品服务。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Sona Business launches GoLinko, a privacy-first travel eSIM, as a full MVNO on PortaBilling",
+        "reason": "时效门与范围门不过：12-01 发布超 72 小时，核心为旅行 eSIM 零售与白标伙伴分销，12-03 已按渠道与资费拦。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Korea travel eSIM use reached 39% as providers add booking services",
+        "reason": "范围门与动作门不过：12-30 旅行 eSIM 使用率调查（39% 对漫游 32%）与旅游预订服务扩展，属渠道与资费，01-01 已拦。",
+        "industry": "telecom"
+      },
+      {
+        "title": "手机无卡化通信渐行渐近",
+        "reason": "动作门不过：12-26 商用试验满一年复盘与专家解读，为既有试验成果盘点，未含新规范、新合同或新落地；01-01 已判同口径。",
+        "industry": "telecom"
+      },
+      {
+        "title": "CMHK 網店年終優惠逐個睇 拆解 5G 轉台､家居寬頻回贈與外遊 eSIM 優惠",
+        "reason": "范围门不过：12-29 旅游 eSIM 与储值卡渠道折扣促销；01-01 已拦。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Keysight launches certification platform for EU CRA compliance",
+        "reason": "范围门不过：EU Cyber Resilience Act 通用合规认证机构，非 GSMA eSA、SGP 系列规范或认证体系。",
+        "industry": "telecom"
+      },
+      {
+        "title": "KT introduces 'app slicing' to keep work apps safe",
+        "reason": "范围门不过：面向企业 5G 网络分片与应用分流，未改 SIM 载体、profile 下载或网络鉴权方式。",
+        "industry": "telecom"
+      },
+      {
+        "title": "AzInTelecom to cooperate with Uzbekistan on identifying illegal phones",
+        "reason": "范围门不过：阿塞拜疆与乌兹别克斯坦交换克隆、被盗手机 IMEI 识别信息，属终端设备监管，非 SIM 载体或鉴权链。",
+        "industry": "telecom"
+      },
+      {
+        "title": "eSA Certified Products",
+        "reason": "时效门不过：GSMA eSA 证书表最近发证日为 2026-12-14（恒宝 Oberon 0005），窗口内无新发证；12-23/12-25 已判同口径。",
+        "industry": "telecom"
+      },
+      {
+        "title": "筑牢智联安全底座，助力eSIM产业高质量发展！汇顶科技荣获ICT产业「2026年度eSIM芯片领航企业」",
+        "reason": "时效门与动作门不过：12 月中旬获奖通稿，重复既有的 GSE20 eSE+eSIM 与双认证宣传，无新发证日、客户订单或量产节点；12-22/12-30 已判。",
+        "industry": "telecom"
+      },
+      {
+        "title": "UK Weekly - Week 53",
+        "reason": "范围门不过：周报综述；其中 Fibrus 与 Ogi 合并标的是固网光纤 altnet（约 60 万覆盖住户），不落凭证链路。",
+        "industry": "telecom"
+      },
+      {
+        "title": "SGP.32 is ready. Here is what IoT buyers should ask before they switch",
+        "reason": "动作门不过：Com4 署名的 SGP.32 采购科普与观点文章，无新规范版本、产品发布或客户订单。",
+        "industry": "telecom"
+      },
+      {
+        "title": "Will 2027 be a tipping point for biometrics?",
+        "reason": "范围门与动作门不通过：年度观点评论，无九类动作与可核具体物。",
+        "industry": "identity"
+      },
+      {
+        "title": "Ecuador cyberattack halts national ID and passport issuance as registry denies data breach",
+        "reason": "范围门不通过：网络攻击导致签发停摆与数据泄露争议，非载体、设备或规范形态变化。",
+        "industry": "identity"
+      },
+      {
+        "title": "Snap agrees to assess Snapchat users’ ages in 39 US jurisdictions",
+        "reason": "范围门不通过：社交账号年龄评估，标的物不是护照、身份证或 mDL 及其核验终端。",
+        "industry": "identity"
+      },
+      {
+        "title": "Opinion: 'No signal'? No problem! Satellite phones are killing a favorite suspense movie gimmick",
+        "reason": "范围门不通过：卫星电话评论，与身份凭证链路无关。",
+        "industry": "identity"
+      },
+      {
+        "title": "2026 in Review: SpaceX disrupts like no other",
+        "reason": "范围门不通过：电信年度回顾，与身份凭证链路无关。",
+        "industry": "identity"
+      },
+      {
+        "title": "Deep AI Rollouts Expose Readiness Gaps Locked in Before 2022",
+        "reason": "范围门不通过：企业 AI 部署评论，与身份凭证链路无关。",
+        "industry": "identity"
+      },
+      {
+        "title": "Businesses Look to Turn Everyday Payments Into New Revenue in 2027",
+        "reason": "范围门不通过：支付商业化趋势稿，不属 identity 链路。",
+        "industry": "identity"
+      },
+      {
+        "title": "New AI Tools Could Cut Bank Costs and Speed Up Security Fixes",
+        "reason": "范围门不通过：银行 AI 工具与漏洞修复，与身份凭证载体无关。",
+        "industry": "identity"
+      },
+      {
+        "title": "CFOs Put Customer Demand Ahead of Internal Wish Lists",
+        "reason": "范围门不通过：财务高管调查，与身份凭证链路无关。",
+        "industry": "identity"
+      },
+      {
+        "title": "FinTechs Like Credit Unions More Than Their Onboarding Process",
+        "reason": "范围门不通过：信用合作社开户流程体验稿，非三类凭证载体或规范。",
+        "industry": "identity"
+      },
+      {
+        "title": "Florida Tells Local Governments to Accept Electronic Payments",
+        "reason": "范围门不通过：地方政府电子支付行政令，属支付受理非身份凭证。",
+        "industry": "identity"
+      },
+      {
+        "title": "NYC Puts Curbs on Debt Collector Contact With Borrowers",
+        "reason": "范围门不通过：债务催收监管，与身份凭证链路无关。",
+        "industry": "identity"
+      },
+      {
+        "title": "New Unemployment Claims Creep Up but Remain Near Historic Low",
+        "reason": "范围门不通过：宏观经济数据，与身份凭证链路无关。",
+        "industry": "identity"
+      },
+      {
+        "title": "Anthropic Blocks Breaches Resembling Hack at Google",
+        "reason": "范围门不通过：AI 安全事件，与身份凭证链路无关。",
+        "industry": "identity"
+      },
+      {
+        "title": "AI Hardware Devices Could Take Center Stage in 2027",
+        "reason": "范围门不通过：AI 硬件展望，与身份凭证链路无关。",
+        "industry": "identity"
+      },
+      {
+        "title": "FCC autoriza a Starcloud desplegar un Centro de Datos en el espacio",
+        "reason": "范围门不通过：太空数据中心许可，属电信与云基础设施。",
+        "industry": "identity"
+      },
+      {
+        "title": "Ghana’s 2026 macro stability good, government must improve living standards – PIED",
+        "reason": "范围门不通过：宏观经济评论，与身份凭证链路无关。",
+        "industry": "identity"
+      },
+      {
+        "title": "GTA to introduce electronic licensing for tourism establishments in 2027",
+        "reason": "范围门不通过：旅游经营场所电子许可，非护照、身份证或 mDL。",
+        "industry": "identity"
+      },
+      {
+        "title": "Property rate collection goes cashless in 2027 – Ministry",
+        "reason": "范围门不通过：物业税无现金征收，属缴费渠道非身份凭证。",
+        "industry": "identity"
+      },
+      {
+        "title": "How SAFE4ALL is strengthening climate resilience in Africa",
+        "reason": "范围门不通过：气候韧性项目，与身份凭证链路无关。",
+        "industry": "identity"
+      },
+      {
+        "title": "The gold that built confidence, and a cedi that found its footing: Ghana’s economic story",
+        "reason": "范围门不通过：宏观经济回顾，与身份凭证链路无关。",
+        "industry": "identity"
+      },
+      {
+        "title": "内蒙古电力鄂尔多斯供电分公司2027年SIM卡租赁服务框架协议采购（二次）成交结果公示",
+        "reason": "已由 telecom 行业处理；SIM 卡采购订单一律归电信行业，本行业不收。",
+        "industry": "identity"
+      },
+      {
+        "title": "保定市社会保障卡居民服务「一卡通」特色民生服务与一体化保障项目中标候选人公示",
+        "reason": "时效门与动作门不通过：12 月 29 日发布超 72 小时，且仅中标候选人公示、偏社保卡信息化服务，非三类凭证载体或核验终端。",
+        "industry": "identity"
+      },
+      {
+        "title": "Generic Identity Verification Service (GIDV)（英国内政部 1.75 亿英镑生物识别身份验证服务意向征集）",
+        "reason": "动作门不通过：EOI 意向征集而非授标，无承接方、无最低业务量，预计 2027 年 12 月才作授标决定；gateNote 明示可能被终审刷掉，按默认刷处理。",
+        "industry": "identity"
+      },
+      {
+        "title": "ASSA ABLOY Completes Sale of HID’s PKI Business to Vista Equity Partners",
+        "reason": "范围门不通过：标的为 IdenTrust/HydrantID/ZeroSSL 数字证书 PKI 业务，仅附带智能卡凭证管理工具，非实体凭证载体或制卡设备；gateNote 明示范围门可能被刷，按默认刷处理。",
+        "industry": "identity"
+      },
+      {
+        "title": "France Suspends ID and Passport Portal After Security Breach",
+        "reason": "范围门不通过：France Titres 申请门户因数据泄露下线，属安全事件，非载体或核验机制变化。",
+        "industry": "identity"
+      },
+      {
+        "title": "France’s national ID agency breached for second time in nine months, portal taken offline",
+        "reason": "范围门不通过：国家身份机构数据泄露与门户停摆，与上一信源为同一安全事件。",
+        "industry": "identity"
+      },
+      {
+        "title": "中国台湾 MyData 泄露后免费换发国民身份证",
+        "reason": "范围门不通过：数据泄露后的免费补发措施，非载体形态或签发核验机制变化。",
+        "industry": "identity"
+      },
+      {
+        "title": "Intruder Used Lender Credentials to Access Equifax Australia Credit Files",
+        "reason": "范围门不通过：征信机构数据泄露事件。",
+        "industry": "identity"
+      },
+      {
+        "title": "CommSec Warns Trading Customers of Passport Exposure in AU10TIX Breach",
+        "reason": "范围门不通过：第三方核验服务商数据泄露导致证件影像外泄，属安全事件。",
+        "industry": "identity"
+      },
+      {
+        "title": "DC Secures $1.6 Million in Snap Deal With New Age Checks",
+        "reason": "范围门不通过：社交平台账号年龄核验和解，非三类凭证及受理终端。",
+        "industry": "identity"
+      },
+      {
+        "title": "Brazil Extends Use of Older Biometric Records for Benefits to June 2028",
+        "reason": "动作门不通过：福利资格沿用既有驾照生物记录延期，无载体、设备或规范变化，属服务规则延期。",
+        "industry": "identity"
+      },
+      {
+        "title": "Sierra Leone links digital farmer registry to national ID infrastructure",
+        "reason": "范围门与动作门不通过：农民登记试点接入国家身份库，2,000 人登记属服务量，无载体形态或采购授标。",
+        "industry": "identity"
+      },
+      {
+        "title": "Remote document fraud exposes a weakness in biometric identity verification",
+        "reason": "动作门不通过：围绕远程证件欺诈测试的访谈评论，无九类动作与可核具体物。",
+        "industry": "identity"
+      },
+      {
+        "title": "Facial recognition has become routine in the US. Has oversight caught up?",
+        "reason": "范围门不通过：执法与移民人脸识别使用量盘点及监督评论，非三类凭证链路。",
+        "industry": "identity"
+      },
+      {
+        "title": "德国 d-you 钱包命名与 1 月 2 日上线安排",
+        "reason": "duplicate-of-2026-11-21-identity-02：联邦参议院批准数字身份法、d-you 1 月 2 日上线与约 40 家伙伴此前已发布，本次仅 12 月 30 日剥离银行开户属新变化，另立一条。",
+        "industry": "identity"
+      },
+      {
+        "title": "中国香港「智通行」登记与车内人脸核验",
+        "reason": "duplicate-of-2026-12-29-identity-01：同一登记与口岸人脸核验安排，换源重写不算新事件。",
+        "industry": "identity"
+      },
+      {
+        "title": "TSA Launches Mobile PreCheck ID and Drops Separate Touchless ID Enrollment",
+        "reason": "duplicate-of-2026-12-30-identity-03：美国 TSA 手机 PreCheck 数字证件同为 12 月 30 日已发布事件。",
+        "industry": "identity"
+      },
+      {
+        "title": "LatAm Digital Trust Radar, 31 Dec 2026: Mexico passport award",
+        "reason": "duplicate-of-2027-01-01-identity-01：墨西哥外交部授标 Disitrek 联合体承制电子护照至 2030 年已发布；同文危地马拉 12 月 18 日护照合同与巴西 CIN 生物特征盘点亦超窗或不符合口径。",
+        "industry": "identity"
+      },
+      {
+        "title": "中华人民共和国丹东港出入境边防检查站专用设备购置采购项目(重新采购第3次)竞争性磋商公告",
+        "reason": "duplicate-of-2026-12-31-identity-01：丹东港证件阅读机与生物采集终端 84.454 万元限价磋商公告已发布。",
+        "industry": "identity"
+      },
+      {
+        "title": "德阳市公安局经济技术开发区分局出入境专用设备购置项目中标(成交)结果公告",
+        "reason": "duplicate-of-2026-12-30-identity-01：德阳警方 49.98 万元采购六型出入境自助受理与发证设备已发布。",
+        "industry": "identity"
+      },
+      {
+        "title": "梧州市公安局出入境管理支队出入境自助拍照受理一体机和三合一自助发证机设备采购项目成交公告",
+        "reason": "duplicate-of-2026-12-25-identity-02：梧州 59.72 万元自助受理与发证设备成交已发布，超 72 小时窗口。",
+        "industry": "identity"
+      },
+      {
+        "title": "ISO/IEC CD TS 18013-6 Edition 3（mDL 测试方法委员会草案）",
+        "reason": "动作门不通过：12 月 24 日仅进入委员会草案征求意见阶段（30.20），未发布规范版本，无发证方可核的正式认证。",
+        "industry": "identity"
+      },
+      {
+        "title": "Passport Photocard - Printing, Storage and Delivery (IRCC / DATA communications Management)",
+        "reason": "时效门不通过：加拿大护照照片卡印刷合同授标日为 2026 年 11 月 27 日，虽 12 月 30 日刊载仍超出 72 小时事件窗口。",
+        "industry": "identity"
+      },
+      {
+        "title": "无锡市公安局“生物识别”认证设备采购项目中标公告",
+        "reason": "时效门与范围门不通过：中标结果 12 月 25 日已公布超窗，12 月 30 日合同公告非新事件，且标的为 18514 个客户端软件许可而非核验终端硬件。",
+        "industry": "identity"
+      },
+      {
+        "title": "中华人民共和国西藏出入境边防检查总站聂拉木边检站7公里通道和无人机机场建设设计服务采购项目成交结果公告",
+        "reason": "范围门不通过：通道与无人机机场工程设计服务，标的非证件载体或核验终端。",
+        "industry": "identity"
+      },
+      {
+        "title": "中华人民共和国大麦屿出入境边防检查站大麦屿边检站船艇运行管理服务项目成交公告",
+        "reason": "范围门不通过：边检船艇船员与运行管理服务，与身份凭证链路无关。",
+        "industry": "identity"
+      },
+      {
+        "title": "扬州市公安局通用设备采购项目中标公告",
+        "reason": "范围门不通过：1588.86 万元通用设备采购，公告未披露证件采集、阅读或制证类标的。",
+        "industry": "identity"
+      }
+    ],
+    "failedSources": [],
+    "costUsd": 0,
+    "migrated": false
+  },
+  {
     "date": "2027-01-01",
     "startedAt": "2027-01-01T02:30:17+08:00",
     "durationMs": 4021260,

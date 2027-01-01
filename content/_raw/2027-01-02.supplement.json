@@ -1,0 +1,65 @@
+{
+  "fetchedAt": "2027-01-02T01:57:33+08:00",
+  "fetchedFor": "2027-01-02",
+  "gap": [
+    "apac",
+    "cis",
+    "mena",
+    "europe",
+    "north-america",
+    "latam",
+    "africa"
+  ],
+  "cellGap": [],
+  "industryGap": [
+    "banking",
+    "telecom",
+    "identity"
+  ],
+  "items": [
+    {
+      "title": "内蒙古电力鄂尔多斯供电分公司2027年SIM卡租赁服务框架协议采购（二次）成交结果公示",
+      "url": "https://nmgcqjy.ejy365.com/Purchase/detail?id=93538",
+      "publishedAt": "2026-12-30T09:05:22+08:00",
+      "industry": "telecom",
+      "region": "apac",
+      "actionType": "授标",
+      "gateNote": "采购方、标的类型与成交供应商三项可核，命中「采购与订单」口径；但原文未披露 SIM 卡数量、卡型与计价口径，238.00/239.00 元无法核实为单卡价格，属框架租赁服务而非大额供货，离标准「授标」的规模要件差一截；终审可能按「金额过小、无卡量」收紧。",
+      "discoveredBy": "telco-watchlist:实体 SIM 卡采购 / 供货订单 / 招标预告（含补货）",
+      "note": "落在实体 SIM 卡的分发环节。内蒙古电力（集团）鄂尔多斯供电分公司物资供应处 12 月 30 日公示 2027 年 SIM 卡租赁服务框架协议采购（二次）成交结果，中国联通鄂尔多斯市分公司与移动内蒙古鄂尔多斯分公司分别以 238.00 元、239.00 元成交，服务期满足采购文件要求。机制上仅是既有电力通信用卡的分年度供应商确定，未涉及卡体材料或 profile 变化。原文未给卡量、卡型、报价计价单位与是否含物联网流量，也未列全部候选报价。"
+    },
+    {
+      "title": "保定市社会保障卡居民服务「一卡通」特色民生服务与一体化保障项目中标候选人公示",
+      "url": "http://ssl.hebpr.gov.cn/hbggfwpt/jydt/003001/003001002/003001002003/20261229/bf7e818d-5860-41b4-bacf-f61a6626dd58.html",
+      "publishedAt": "2026-12-29T15:08:45+08:00",
+      "industry": "banking",
+      "region": "apac",
+      "actionType": "授标",
+      "gateNote": "仅有第一中标候选人（河北广电网络集团保定有限公司、1040 万元）而非最终中标结果，且发布于 12 月 29 日、距当日已超 72 小时，仅公示期延至 01-04；标的主要是「一卡通」场景建设加 1 年发卡技术服务，离「授标」差定标节点与卡量/卡型。终审可能按超窗或偏信息化服务收紧。",
+      "discoveredBy": "R1: apac + banking 社保卡制卡与发卡服务（区域缺口驱动）",
+      "note": "落在社保卡签发与个人化服务环节。保定市 12 月 29 日公示「一卡通」特色民生服务与一体化保障项目中标候选人，第一候选人河北广电网络集团保定有限公司报价 1040 万元，开标 12 月 28 日，公示至 2027 年 1 月 4 日；建设类要求 45 日历日内完成，并含 1 年一卡通发卡技术服务周期。原文未披露制卡数量、卡体材料、芯片型号与具体发卡机具，也未明确最终定标结果，工作量以民生场景建设为主。"
+    },
+    {
+      "title": "Generic Identity Verification Service (GIDV)（英国内政部 1.75 亿英镑生物识别身份验证服务意向征集）",
+      "url": "https://www.find-tender.service.gov.uk/Notice/122702-2026",
+      "publishedAt": "2026-12-30T18:01:00+00:00",
+      "industry": "identity",
+      "region": "europe",
+      "actionType": "无",
+      "gateNote": "属意向征集（EOI，2027-01-26 截止）而非授标，预计 2027-12-01 才作授标决定、2028-01-03 启动，且无最低业务量保证、无承接方；虽含证件采集核验与生物识别/活体检测（CPV 35125110），落在身份核验范围，但离「授标」「联合部署」均差承接方与落地。参照 12-22 Home Office IABS RFI 剔除先例，终审可能刷掉。",
+      "discoveredBy": "R4-deep: idtechwire 归档直读 → Find a Tender 122702-2026",
+      "note": "落在身份文件采集核验与生物识别/活体检测环节。英国内政部 12 月 30 日在 Find a Tender 发布 GIDV 意向征集，预算 1.75 亿英镑（不含 VAT；含税 2.1 亿），计划 2028 年 1 月至 2033 年 1 月、可延至 2035 年，覆盖证件采集核验、人脸比对、活体与呈现攻击防护，并接入数字化申请流程。原文未给承接方、最低业务量与是否有实体证件或受理终端形态变化，EOI 于 1 月 26 日截止。"
+    },
+    {
+      "title": "ASSA ABLOY Completes Sale of HID’s PKI Business to Vista Equity Partners（ASSA ABLOY 完成出售 HID PKI 业务）",
+      "url": "https://idtechwire.com/assa-abloy-completes-sale-of-hids-pki-business-to-vista-equity-partners/",
+      "publishedAt": "2026-12-30T00:00:00-05:00",
+      "industry": "identity",
+      "region": "north-america",
+      "actionType": "收购与并购",
+      "gateNote": "控股权易手且两项可核：ASSA ABLOY 预计四季度录得约 8.5 亿瑞典克朗（约 8100 万美元）税前收益、标的上年销售 5800 万美元，监管批准与交割条件均已完成；但购买价未披露。标的为 IdenTrust/HydrantID/ZeroSSL 数字证书 PKI 业务，仅附带智能卡凭证管理工具而非实体载体或制卡设备，范围门可能被终审按「PKI 软件、偏离凭证链路」收紧；region 按标的北美主要运营市场记 north-america。",
+      "discoveredBy": "R4: idtechwire 归档直读",
+      "note": "落在身份凭证签发与证书管理环节。ASSA ABLOY 12 月 30 日宣布完成将 HID 旗下 PKI 业务（IdenTrust、HydrantID、ZeroSSL）出售给 Vista Equity Partners，交易经监管批准与交割条件后落地；集团预计四季度录得约 8.5 亿瑞典克朗税前收益，标的上年销售额 5800 万美元。业务组合含组织本地签发与管理数字证书及智能卡凭证的工具。原文未披露购买价、客户规模与后续产品路线，也未说明实体证卡业务是否随之转移。"
+    }
+  ]
+}

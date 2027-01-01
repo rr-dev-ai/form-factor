@@ -1,0 +1,87 @@
+{
+  "id": "2027-01-02-identity-03",
+  "slug": "germany-d-you-bank-opening-pulled-from-launch",
+  "industry": "identity",
+  "region": "europe",
+  "regions": [],
+  "tags": [
+    "mobile-id",
+    "verification"
+  ],
+  "status": "published",
+  "publishedAt": "2027-01-02T04:19:49+08:00",
+  "ingestedAt": "2027-01-02T03:10:00+08:00",
+  "originalLang": "en",
+  "sources": [
+    {
+      "name": "ID Tech",
+      "url": "https://idtechwire.com/germanys-d-you-wallet-wont-support-bank-account-opening-at-launch/",
+      "lang": "en",
+      "publishedAt": "2026-12-30T00:00:00Z"
+    },
+    {
+      "name": "Heise Online",
+      "url": "https://www.heise.de/news/d-you-EUDI-Wallet-erstmal-ohne-Banken-aber-mit-aktivem-Telemetriedienst-11573393.html"
+    },
+    {
+      "name": "SAVIS Group",
+      "url": "https://savis-group.com/insights/radar-eu-digital-id-2026-12-31",
+      "lang": "en",
+      "publishedAt": "2026-12-31T00:00:00Z"
+    }
+  ],
+  "title": {
+    "zh": "德国 d-you 钱包上线前暂停银行开户，BSI 有条件放行",
+    "en": "Germany pulls bank account opening from d-you wallet launch",
+    "es": "Alemania retira la apertura de cuentas bancarias del lanzamiento de d-you"
+  },
+  "summary": {
+    "zh": "德国联邦数字部 12 月 30 日确认，国家数字身份钱包 d-you 在 1 月 2 日上线时不支持银行开户，金融业仍需额外监管批准；联邦信息安全局仅对实质保证等级用例给出附条件放行，联邦金融监管局以反洗钱要求为由暂缓银行接入。约 40 家伙伴按缩减后的范围参与首发。",
+    "en": "Germany's digital ministry confirmed on 30 December that the d-you national digital identity wallet will launch on 2 January without bank account opening, as the financial sector still needs additional regulatory approval. The Federal Office for Information Security gave only conditional clearance for substantial-assurance use cases, while BaFin held back banking access on anti-money-laundering grounds. Around 40 partners remain in the narrowed launch.",
+    "es": "El ministerio digital de Alemania confirmó el 30 de diciembre que la cartera nacional de identidad digital d-you se lanzará el 2 de enero sin apertura de cuentas bancarias, porque el sector financiero aún necesita autorizaciones adicionales. La oficina federal de seguridad de la información concedió solo un visto bueno condicionado para casos de uso con nivel sustancial, y BaFin frenó el acceso bancario por normas antiblanqueo. Unos 40 socios participan en el lanzamiento reducido."
+  },
+  "body": [
+    {
+      "kind": "p",
+      "text": {
+        "zh": "德国联邦数字与州现代化部在回复 Heise Online 时确认，d-you 钱包 1 月 2 日上线时不提供开立银行账户功能，理由是金融业还需要额外监管批准，相关流程仍在进行，未给出新的时间表。德国储蓄银行协会此前已把 Sparkassen 集团列为上线伙伴，计划用 d-you 覆盖包括开立银行与证券账户在内的十项身份核验，并表示待批准到位即可启用。",
+        "en": "The Federal Ministry for Digital and State Modernisation told Heise Online that d-you will not support opening bank accounts at its 2 January launch because the financial sector requires further regulatory approvals still in progress, with no new timeline. The German Savings Banks Association had named the Sparkassen group as a launch partner for ten identity checks including bank and securities account opening, and says it is ready once approvals arrive.",
+        "es": "El Ministerio Federal de Transformación Digital y Modernización del Estado confirmó a Heise Online que d-you no permitirá abrir cuentas bancarias el 2 de enero porque el sector financiero requiere autorizaciones adicionales aún en trámite, sin nueva fecha. La Asociación de Cajas de Ahorros alemana había incluido al grupo Sparkassen como socio de lanzamiento para diez verificaciones de identidad, incluida la apertura de cuentas bancarias y de valores, y afirma estar lista cuando lleguen las autorizaciones."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "联邦信息安全局（BSI）12 月 30 日发布的正式表态对 d-you 在实质保证等级（substantial）下的用例给出无异议结论，但把该结论定为临时性，要求全部条件按时完整落实、由数字部正式承担剩余风险，且不为后续钱包版本创立先例。联邦金融监管局（BaFin）则认为现有实现尚未满足德国《反洗钱法》要求，因而阻止银行开户功能随首发上线。",
+        "en": "In its formal statement dated 30 December, the Federal Office for Information Security (BSI) raised no objection to d-you going live for use cases at the substantial assurance level, but made the assessment provisional: all conditions must be implemented fully and on time, the ministry must formally accept residual risk, and the clearance sets no precedent for later wallet versions. The Federal Financial Supervisory Authority (BaFin) found the app does not yet meet Germany's Money Laundering Act and blocked bank account opening at launch.",
+        "es": "En su declaración formal del 30 de diciembre, la Oficina Federal de Seguridad de la Información (BSI) no objetó el lanzamiento de d-you para casos de uso de nivel de garantía sustancial, pero lo condicionó a que se cumplan todas las condiciones en plazo, a la aceptación formal del riesgo residual por el ministerio y a que no siente precedente para versiones futuras. El regulador financiero BaFin consideró que la aplicación aún no cumple la Ley de Blanqueo de Capitales alemana y bloqueó la apertura de cuentas en el estreno."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "首发受理方转向零售、彩票、雇主与高校等场景。Redcare Pharmacy 将用 d-you 核验新客户身份，Lotto Thüringen 用于在线彩票账户，Lissi 用于新员工入职，吕讷堡 LUH 大学用于学籍证明，石勒苏益格-荷尔斯泰因州居民可用其登录州在线服务，健康保险公司 Techniker Krankenkasse 计划 1 月 4 日起接受该数字证件。",
+        "en": "Acceptance at launch shifts to retail, lottery, employer and university use cases. Redcare Pharmacy will verify new customers with d-you, Lotto Thüringen will identify online lottery account holders, Lissi plans to use it for onboarding staff, Leuphana University Lüneburg for enrolment proof, and residents of Schleswig-Holstein for state online services. Health insurer Techniker Krankenkasse is due to accept the digital ID from 4 January.",
+        "es": "La aceptación en el lanzamiento se concentra en comercio, lotería, empleo y universidades. Redcare Pharmacy verificará a clientes nuevos con d-you, Lotto Thüringen identificará a titulares de cuentas de lotería en línea, Lissi lo empleará para la incorporación de personal, la Universidad de Leuphana Lüneburg para acreditar la matrícula y los residentes de Schleswig-Holstein para acceder a servicios estatales en línea. La aseguradora Techniker Krankenkasse prevé aceptar el documento digital desde el 4 de enero."
+      }
+    },
+    {
+      "kind": "p",
+      "text": {
+        "zh": "用户设置 d-you 仍需启用在线身份证功能的德国身份证或电子居留许可、六位 PIN 以及支持 NFC 的手机，操作系统最低要求为 iOS 26.4 或 Android 14，并须满足钱包的安全特性要求。联邦突破性创新署（SPRIND）同时说明，钱包把凭证存储在手机本地，但会记录应用访问的网络地址、请求时间与响应码用于故障诊断，签名数字身份证的独立安全服务器则处理 IP 地址等连接数据。",
+        "en": "Setting up d-you still requires a German ID card or electronic residence permit with the online ID function enabled, its six-digit PIN, and an NFC-capable phone running at least iOS 26.4 or Android 14 with the wallet's required security features. The Federal Agency for Breakthrough Innovation (SPRIND) also clarified that credentials stay on the phone while it logs contacted network addresses, request times and response codes for fault diagnosis; a separate security server involved in signing processes connection data such as IP addresses.",
+        "es": "Configurar d-you sigue exigiendo un documento de identidad alemán o permiso de residencia electrónico con la función de identificación en línea activada, su PIN de seis dígitos y un teléfono con NFC que ejecute al menos iOS 26.4 o Android 14 y cumpla los requisitos de seguridad de la cartera. La Agencia Federal de Innovación Revolucionaria (SPRIND) aclaró además que las credenciales permanecen en el teléfono, mientras registra direcciones de red, horas de solicitud y códigos de respuesta para diagnóstico; un servidor de seguridad independiente procesa datos de conexión como direcciones IP."
+      }
+    }
+  ],
+  "whyItMatters": {
+    "zh": "德国把银行开户从国家钱包首发功能中拿掉，说明 eIDAS 钱包能否进入受理侧不只看安全评估，还取决于反洗钱监管对远程开户的认定。对依赖方而言，BSI 的附条件无异议把实质保证等级写成可用边界，同时也意味着上线后仍要面对独立测试与风险归属问题；Sparkassen 等银行暂缓接入，会让钱包在 1 月 2 日失去最高频的商业核验场景。对钱包开发商与身份核验供应商，接下来要盯的是 BaFin 批准路径与活跃遥测服务的合规解释，这两项决定金融业何时真正接入。",
+    "en": "Removing bank account opening from Germany's national wallet launch shows that eIDAS wallet acceptance depends on anti-money-laundering supervision as much as on security clearance. For relying parties, BSI's conditional no-objection sets the substantial assurance level as the usable boundary while leaving residual risk and post-launch independent testing unresolved; holding back Sparkassen removes the wallet's highest-frequency commercial verification use case on day one. Wallet developers and verification vendors should track BaFin's approval path and the compliance treatment of active telemetry, since both determine when banking actually connects.",
+    "es": "Retirar la apertura de cuentas bancarias del lanzamiento de la cartera nacional alemana demuestra que la aceptación de las carteras eIDAS depende tanto de la supervisión antiblanqueo como de la evaluación de seguridad. Para las partes que verifican, el visto bueno condicionado de BSI fija el nivel de garantía sustancial como frontera operativa y deja pendientes el riesgo residual y las pruebas independientes posteriores; frenar a Sparkassen priva a la cartera de su caso comercial más frecuente el primer día. Los desarrolladores y proveedores de verificación deben seguir la vía de aprobación de BaFin y el tratamiento de la telemetría activa, que determinarán cuándo se conecta realmente la banca."
+  },
+  "confidence": 0.58,
+  "ai": {
+    "model": "hunyuan-hy",
+    "promptVersion": "2027-01-02-identity-editor"
+  }
+}

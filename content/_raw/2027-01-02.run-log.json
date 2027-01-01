@@ -1,0 +1,219 @@
+{
+  "fetchedFor": "2027-01-02",
+  "startedAt": "2027-01-02T01:50:48+08:00",
+  "finishedAt": "2027-01-02T01:57:33+08:00",
+  "gate": {
+    "index": "content/_raw/2027-01-02.index.json",
+    "fetchedFor": "2027-01-02",
+    "itemCount": 21,
+    "passed": true,
+    "checkedAt": "2027-01-02T01:50:48+08:00",
+    "note": "index 落盘 01:50，fetchedFor 与站点时区日期一致，items 非空，一次通过；未等待、未退回昨日 index"
+  },
+  "matrix": {
+    "counted": 0,
+    "dropped": {
+      "published": 0,
+      "outOfWindow": 0,
+      "noDate": 2,
+      "lowConfidence": 19
+    },
+    "gap": [
+      "apac",
+      "cis",
+      "mena",
+      "europe",
+      "north-america",
+      "latam",
+      "africa"
+    ],
+    "cellGap": [],
+    "industryGap": [
+      "banking",
+      "telecom",
+      "identity"
+    ],
+    "industryGapDetail": "banking 7/7、telecom 7/7、identity 7/7 区域为空",
+    "note": "matrix.json 未落盘，三层缺口以 build-matrix.mjs stdout 为准；cellGaps 被七区全零吸收",
+    "at": "2027-01-02T01:50:56+08:00"
+  },
+  "dedup": {
+    "indexUrlsChecked": 21,
+    "recentPublishedHeadlines": [
+      "2026-12-29-identity-01 中国香港口岸开放「智通行」登记，车内人脸核验 1 月启用",
+      "2026-12-30-identity-01 美国 TSA 推出手机 PreCheck 数字证件，无感通道扩至 65 座机场",
+      "2026-12-30-identity-02 德阳警方 49.98 万元采购六型出入境自助受理与发证设备",
+      "2026-12-30-identity-03 日喀则桑珠孜警方 18.8 万元成交户籍窗口采集终端",
+      "2026-12-31-identity-01 丹东港边检站限价 84.45 万元采购证件阅读机与生物采集终端",
+      "2027-01-01-identity-01 墨西哥外交部授标 Disitrek 联合体承制电子护照至 2030 年"
+    ],
+    "recentSupplementsChecked": [
+      "2026-12-30.supplement.json（7 条）",
+      "2026-12-31.supplement.json（0 条或不存在）",
+      "2027-01-01.supplement.json（5 条）"
+    ],
+    "droppedAsDuplicate": [
+      "中国香港 CorpID 试点（2026-12-31 index 已标注，2027-01-01 run-log 已记为重复剔除）",
+      "波兰波兹南 8 家市属单位 SIM/eSIM 招标（2027-01-01.supplement.json 已收）",
+      "奇瑞智科 W17EV TBox SIM 采购（2027-01-01.supplement.json 已收）",
+      "埃及 NTRA 海外 eSIM（2027-01-01.supplement.json 已收）",
+      "墨西哥 Disitrek 电子护照授标（2027-01-01-identity-01 已发，index/近三天 supplement 均已处理）",
+      "美国 TSA Mobile PreCheck ID（2026-12-30-identity-01 已发）",
+      "科索沃儿童身份证指令（2026-12-30.supplement.json 已收）",
+      "广州市 2026 社保卡制作发行结果（2026-12-26 已处理）",
+      "浙江省公安厅居民身份证制作中心 2027 维保（2026-12-20.supplement.json 已收）",
+      "SEPCO 90900 张 M2M SIM 框架协议（2026-12-30.supplement.json 已收，本日 EPADS 原始招标文件再次撞出）",
+      "珠海 2027 第三代社保卡制卡及配送中标结果（2026-11-30 发布，超窗；12-16 合同公告亦超窗）"
+    ]
+  },
+  "phases": [
+    {
+      "phase": "R0-gnews",
+      "queryCount": 1,
+      "queries": [
+        "node scripts/fetch-gnews.mjs 2027-01-02"
+      ],
+      "basedOn": "R0 固定轮，不看缺口",
+      "result": "6 组 Google News RSS 全部因代理 TLS 握手失败（curl: (35) schannel: failed to receive handshake, SSL/TLS connection failed，代理 http://127.0.0.1:7897），written items=0；未把 gnewsLink 写入任何候选 url。按任务规则跳过，不阻断后续链路。",
+      "at": "2027-01-02T01:51:38+08:00"
+    },
+    {
+      "phase": "R0-telco-watchlist",
+      "queryCount": 6,
+      "queries": [
+        "运营商并购与监管批准（2026-12-30 至 2027-01-02）",
+        "实体 SIM 卡采购 / 供货订单 / 招标预告（含补货）",
+        "eSIM 与 RSP 平台商用、SGP.32 落地",
+        "运营商与卡商集采中标",
+        "卡商与运营方长期供货协议",
+        "替代材料 SIM（纸基 / 再生料）规模替换"
+      ],
+      "basedOn": "R0 固定轮电信主题清单，必执行项，不因缺口变化而跳过；会话压缩后按主题回溯记账，未保留逐字 query 文本",
+      "result": "线索上限 30 条内。剔除旅游 eSIM、SIM-only 资费、频谱与卫星表态、渠道合作与已收事件线；鄂尔多斯 SIM 卡租赁成交进入深挖并最终入选，IESCO 巴基斯坦与越南 BIDV 因原文不可核剔除。",
+      "at": "2027-01-02T01:51:38+08:00"
+    },
+    {
+      "phase": "R1",
+      "queryCount": 7,
+      "queries": [
+        "按 gaps 七区 + 链路环节产品词的区域锚定检索（分组 1-7，含 apac 社保卡制卡与发卡服务）",
+        "按 gaps 七区 + 链路环节产品词的区域锚定检索（分组 1-7，含 europe 生物识别与证件核验采购）",
+        "按 gaps 七区 + 链路环节产品词的区域锚定检索（分组 1-7，其余区域与三行业组合）"
+      ],
+      "basedOn": "build-matrix.mjs 输出 gaps 七区（apac/cis/mena/europe/north-america/latam/africa）、cellGaps 空，按区发 query；会话压缩后按主题回溯记账，未保留逐字 query 文本",
+      "result": "主要返回采购聚合页、旅游 eSIM 与假期营销稿；保定社保卡「一卡通」中标候选人公示、英国 Home Office GIDV 线索进入深挖。",
+      "at": "2027-01-02T01:51:59+08:00"
+    },
+    {
+      "phase": "R2",
+      "queryCount": 6,
+      "queries": [
+        "监管机构与国有运营商定向检索",
+        "本地收单与制卡厂、证件局、芯片厂定向检索",
+        "发卡处理商（CorServ / Velera / Marqeta / Fiserv / FIME / Enfuce）定向检索",
+        "通稿发布页（PRNewswire / BusinessWire / GlobeNewswire）一手项目落地稿",
+        "GlobalFinTechSeries / Finopotamus 长尾卡项目落地稿",
+        "卡项目与发卡处理商聚合站定向检索"
+      ],
+      "basedOn": "R1 区域+产品词盲区明显，改按具体主体与发卡处理商/通稿发布页检索；会话压缩后按主题回溯记账，未保留逐字 query 文本",
+      "result": "多为年度回顾、融资与财报类噪音；中国香港 CorpID 被去重基线挡下，无新增入选。",
+      "at": "2027-01-02T01:52:17+08:00"
+    },
+    {
+      "phase": "R3",
+      "queryCount": 6,
+      "queries": [
+        "licitación / adjudicación（西班牙语采购术语）",
+        "licitação / edital（葡语采购术语）",
+        "مناقصة / ترسية（阿拉伯语采购术语）",
+        "appel d'offres / marché（法语采购术语）",
+        "тендер / закупка（俄语采购术语）",
+        "Ausschreibung / Vergabe / Tenders Electronic Daily（德语与 TED）"
+      ],
+      "basedOn": "R1/R2 英文商业媒体窗内一手采购稿稀少，转入当地语言官方采购术语；会话压缩后按主题回溯记账，未保留逐字 query 文本",
+      "result": "命中巴基斯坦 IESCO 蜂窝服务与 SIM 明细招标、越南 BIDV 国际卡空白卡招标、波兰 TED 旧公告；三者的原文正文或一手链接均不可核，按硬排除未入选。",
+      "at": "2027-01-02T01:52:32+08:00"
+    },
+    {
+      "phase": "R4",
+      "queryCount": 3,
+      "archiveReads": [
+        "https://idtechwire.com/",
+        "https://www.biometricupdate.com/202701",
+        "https://www.paymentsindustryintelligence.com/"
+      ],
+      "queries": [
+        "biometricupdate / paymentscardsandmobile 独家与深度报道",
+        "mobileworldlive / telecomreview* / dplnews / mobiletime 独家与深度报道",
+        "fintechnews* / paymentsindustryintelligence 独家与深度报道"
+      ],
+      "basedOn": "R3 官方采购面集中在电信与身份边缘，转向行业垂直媒体与归档页找独家报道；归档页直读补充 3 次",
+      "result": "idtechwire 归档页给出 ASSA ABLOY 出售 HID PKI、英国 Home Office GIDV 两条可用线索；biometricupdate /202701 与 paymentsindustryintelligence 多为年度观点、安全事件或已标注/已发条目。2 条最终入选。",
+      "at": "2027-01-02T01:53:00+08:00"
+    },
+    {
+      "phase": "R5",
+      "queryCount": 3,
+      "queries": [
+        "\"December 30, 2026\" OR \"December 31, 2026\" \"SGP.32\" OR \"iSIM\" OR \"eIM\" OR \"eSIM orchestration\"",
+        "\"December 30, 2026\" OR \"December 31, 2026\" \"mDL issuance\" OR \"verifiable credential\" OR \"age assurance\" OR \"quantum-safe card\"",
+        "\"December 30, 2026\" OR \"December 31, 2026\" \"PCI MPoC\" OR \"SoftPOS\" certification OR \"eco-SIM\" OR \"paper-based SIM\""
+      ],
+      "basedOn": "R4 垂直媒体缺少新兴形态与认证节点，改用尚未成为通用词的表述检索",
+      "result": "主要返回 SGP.32/iSIM 综述、后量子通用芯片、年龄核验与 SoftPOS 科普页，无窗内硬命中。0 条入选。",
+      "at": "2027-01-02T01:53:11+08:00"
+    },
+    {
+      "phase": "R6",
+      "queryCount": 4,
+      "queries": [
+        "\"30 de diciembre de 2026\" OR \"31 de diciembre de 2026\" licitación OR adjudicación \"tarjetas SIM\" OR eSIM OR \"tarjetas bancarias\" OR DNI",
+        "\"30 ديسمبر 2026\" OR \"31 ديسمبر 2026\" مناقصة OR ترسية \"بطاقات SIM\" OR \"بطاقات بنكية\" OR \"الهوية الرقمية\"",
+        "\"30 декабря 2026\" OR \"31 декабря 2026\" тендер OR закупка \"SIM-карт\" OR \"банковских карт\" OR \"удостоверений личности\"",
+        "\"30. Dezember 2026\" OR \"31. Dezember 2026\" Ausschreibung OR Vergabe \"SIM-Karten\" OR eSIM OR Personalausweise OR \"Kartenzahlung\""
+      ],
+      "basedOn": "R1-R5 在 cis、mena、africa 与拉美本地媒体结果薄弱，R6 换本地语言与本地媒体重试，未原样重发",
+      "result": "多数组返回空输出或聚合页旧公告；没有新增入选条目。",
+      "at": null,
+      "note": "会话压缩发生在本轮结束计时调用处，未捕获 R6 结束的实测时刻；不估时间。"
+    },
+    {
+      "phase": "deep-dive",
+      "queryCount": 7,
+      "queries": [
+        "\"December 31, 2026\" OR \"January 1, 2027\" SIM card OR eSIM OR \"card personalization\" OR \"passport\" contract OR tender OR award",
+        "\"2026年12月31日\" OR \"2027年1月1日\" SIM卡 OR 社保卡 OR 居民身份证 OR 制卡 中标 OR 成交 OR 采购",
+        "非洲 / 西语 / NTRA-SAMA 定向深挖（3 组，返回空输出）",
+        "Visa / Mastercard 拉美卡项目深挖（1 组，返回空输出）",
+        "\"2027年度珠海市第三代社会保障卡制卡及配送项目中标结果公告\" 金邦达 东信和平 日期"
+      ],
+      "basedOn": "R6 与 R4 已露出鄂尔多斯 SIM 租赁、保定社保卡、英国 GIDV、ASSA ABLOY HID PKI 四条方向，逐条 WebFetch 打开原文核对日期、数字与涉及方；另补 3 组区域/产品词确认无遗漏",
+      "result": "共 12 次 WebFetch（含 2 次归档页直读）。采纳鄂尔多斯供电 SIM 租赁成交、保定「一卡通」中标候选人公示、英国 GIDV EOI、ASSA ABLOY 出售 HID PKI 四条；核验后剔除：中国香港 CorpID（去重基线）、IESCO 巴基斯坦（官方 e-PADS 正文打不开、聚合页硬排除）、越南 BIDV 卡空白卡（Tenderspedia 登录受锁、无一手原文与数量金额）、辽宁身份证制证信息服务平台「6 小时前」（反查为 2026-04 单一来源与 05-28 成交旧事件）、法国 ANTS 门户暂停与厄瓜多尔身份系统瘫痪（安全事件，非凭证载体或机制变化）、珠海 2027 社保卡中标结果（2026-11-30 超窗）、中国银行上海分行新版社保卡空白卡成交（12-29 超窗且为天眼查二次转述）、巴西延长既有生物记录使用（政策延期，无凭证载体机制变化）、DC×Snap 年龄核验（软件合规和解）、德国 d-you Wallet 不支持开户（数字钱包功能说明）。",
+      "at": "2027-01-02T01:57:33+08:00"
+    }
+  ],
+  "supplement": {
+    "file": "content/_raw/2027-01-02.supplement.json",
+    "itemCount": 4,
+    "byIndustry": {
+      "telecom": 1,
+      "banking": 1,
+      "identity": 2
+    },
+    "byRegion": {
+      "apac": 2,
+      "europe": 1,
+      "north-america": 1
+    },
+    "uncoveredGaps": {
+      "regions": [
+        "cis",
+        "mena",
+        "latam",
+        "africa"
+      ],
+      "industryRegions": "banking 在 cis/mena/europe/north-america/latam/africa 仍空；telecom 在 cis/mena/europe/north-america/latam/africa 仍空；identity 在 cis/mena/latam/africa 仍空",
+      "windowNote": "鄂尔多斯落地 apac/telecom、保定落地 apac/banking、英国 GIDV 落地 europe/identity、ASSA ABLOY HID PKI 落地 north-america/identity；其中保定已发时间超 72h（公示期覆盖），英国 GIDV 与 ASSA ABLOY 存在终审范围门/动作门收紧风险"
+    }
+  }
+}
